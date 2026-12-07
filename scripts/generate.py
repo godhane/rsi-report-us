@@ -3,7 +3,7 @@
 """
 RSI Report (US edition) data generation script
 
-- Screens US stocks with the TradingView scanner (daily RSI(14) <= 20)
+- Screens US stocks with the TradingView scanner (daily RSI(14) <= 25)
   Filters: type=stock, exchange in NASDAQ/NYSE/AMEX (OTC excluded),
   market cap >= $100M, price >= $1. Sorted by RSI ascending, max 100 stocks.
 - Fetches daily/weekly price history from the Yahoo Finance chart API
@@ -19,6 +19,7 @@ GitHub Actions.
 import html
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -76,7 +77,7 @@ def http_json(url, payload=None, timeout=25):
 def fetch_screen():
     payload = {
         "filter": [
-            {"left": "RSI", "operation": "less", "right": 20.001},
+            {"left": "RSI", "operation": "less", "right": 25.001},
             {"left": "type", "operation": "equal", "right": "stock"},
             {"left": "exchange", "operation": "in_range",
              "right": ["NASDAQ", "NYSE", "AMEX"]},
@@ -214,7 +215,9 @@ def band_of(rsi):
         return "<=10"
     if rsi <= 15:
         return "10-15"
-    return "15-20"
+    if rsi <= 20:
+        return "15-20"
+    return "20-25"
 
 
 # ---------------------------------------------------------------------------
@@ -297,9 +300,12 @@ def attach_rebound_series(rebounds, stocks):
 # SEO: sitemap.xml generation and a static snapshot embedded in index.html
 # (so search/AI crawlers that do not run JS can still read the stock list)
 # ---------------------------------------------------------------------------
-BAND_TITLES = [("<=10", "RSI ≤10"), ("10-15", "RSI 10–15"), ("15-20", "RSI 15–20")]
+BAND_TITLES = [("<=10", "Stocks with RSI ≤ 10"), ("10-15", "Stocks with RSI 10–15"),
+               ("15-20", "Stocks with RSI 15–20"), ("20-25", "Stocks with RSI 20–25")]
 SNAPSHOT_START = "<!-- SEO_SNAPSHOT_START -->"
 SNAPSHOT_END = "<!-- SEO_SNAPSHOT_END -->"
+SUMMARY_START = "<!-- SUMMARY_START -->"
+SUMMARY_END = "<!-- SUMMARY_END -->"
 
 
 def write_sitemap(report_date):
@@ -373,7 +379,113 @@ def _band_tables_html(stocks):
     return parts
 
 
-def update_seo_snapshot(stocks, report_date, generated_at):
+def _previous_report_codes(report_date, history):
+    """Return the previous trading day's final report tickers.
+
+    history.json accumulates stocks across same-day re-runs, so the final
+    list is taken from archives.json codes first, then the daily archive
+    HTML. history.json entries are only a fallback.
+    """
+    archives = [e for e in load_archives() if e.get("date") and e["date"] < report_date]
+    previous_date = None
+    if archives:
+        previous = max(archives, key=lambda e: e["date"])
+        previous_date = previous["date"]
+        codes = previous.get("codes")
+        if isinstance(codes, list) and codes:
+            return previous_date, {str(code) for code in codes}
+        archive_path = os.path.join(REPORT_DIR, f"{previous_date}.html")
+        if os.path.exists(archive_path):
+            with open(archive_path, encoding="utf-8") as f:
+                codes = re.findall(r"<tr><td>([^<]+)</td>", f.read())
+            if codes:
+                return previous_date, set(codes)
+
+    entries = (history or {}).get("entries", [])
+    previous_dates = sorted({e.get("date") for e in entries if e.get("date") and e["date"] < report_date})
+    if not previous_dates:
+        return None, set()
+    previous_date = previous_date or previous_dates[-1]
+    return previous_date, {e["code"] for e in entries if e.get("date") == previous_date}
+
+
+def build_daily_summary(stocks, report_date, history):
+    """One-paragraph summary of today's result, written for search/AI citation."""
+    en_date = _en_date(report_date)
+    if not stocks:
+        return f"As of {en_date}, no US stocks have an RSI(14) of 25 or below."
+
+    sentences = [f"As of {en_date}, {_stocks(len(stocks))} have an RSI(14) of 25 or below."]
+
+    rsi_values = [st["rsi"] for st in stocks if st.get("rsi") is not None]
+    if rsi_values:
+        lowest = min(rsi_values)
+        lowest_stocks = [st for st in stocks if st.get("rsi") == lowest]
+        tickers = [str(st["code"]) for st in lowest_stocks]
+        if len(tickers) == 1:
+            sentences.append(f"The lowest RSI is {tickers[0]} ({lowest:.1f}).")
+        else:
+            joined = ", ".join(tickers[:-1]) + f" and {tickers[-1]}"
+            sentences.append(f"The lowest RSI is shared by {joined} ({lowest:.1f} each).")
+
+    le10_count = sum(1 for st in stocks if st.get("band") == "<=10")
+    le20_count = sum(1 for st in stocks if st.get("rsi") is not None and st["rsi"] <= 20)
+    sentences.append(
+        f"{_stocks(le10_count)} {'is' if le10_count == 1 else 'are'} at RSI 10 or below, "
+        f"and {_stocks(le20_count)} {'is' if le20_count == 1 else 'are'} deeply oversold at RSI 20 or below."
+    )
+
+    previous_date, previous_codes = _previous_report_codes(report_date, history)
+    if previous_date and previous_codes:
+        current_codes = {st["code"] for st in stocks}
+        diff = len(current_codes) - len(previous_codes)
+        previous_label = _en_date(previous_date)
+        if diff > 0:
+            comparison = f"That is {diff} more than the previous trading day ({previous_label})"
+        elif diff < 0:
+            comparison = f"That is {abs(diff)} fewer than the previous trading day ({previous_label})"
+        else:
+            comparison = f"That matches the previous trading day ({previous_label})"
+
+        new_stocks = [st for st in stocks if st["code"] not in previous_codes]
+        if new_stocks:
+            shown = [str(st["code"]) for st in new_stocks[:5]]
+            names = ", ".join(shown)
+            if len(new_stocks) > len(shown):
+                names += f" and {len(new_stocks) - len(shown)} others"
+            sentences.append(f"{comparison}, with new additions including {names}.")
+        else:
+            sentences.append(f"{comparison}, with no new additions.")
+
+    return " ".join(sentences)
+
+
+def update_daily_summary(summary_text):
+    """Embed the summary where it is visible in the normal (JS) view, idempotently."""
+    if not os.path.exists(INDEX_PATH):
+        print("  [warn] index.html not found; skipping daily summary", file=sys.stderr)
+        return
+    with open(INDEX_PATH, encoding="utf-8") as f:
+        page = f.read()
+    if SUMMARY_START not in page or SUMMARY_END not in page:
+        print("  [warn] daily summary markers not found; skipping", file=sys.stderr)
+        return
+
+    section = (
+        '<section class="daily-summary">\n'
+        "    <h2>Today's summary</h2>\n"
+        f"    <p>{html.escape(summary_text)}</p>\n"
+        "  </section>"
+    )
+    head, rest = page.split(SUMMARY_START, 1)
+    _, tail = rest.split(SUMMARY_END, 1)
+    new_page = head + SUMMARY_START + "\n  " + section + "\n  " + SUMMARY_END + tail
+    with open(INDEX_PATH, "w", encoding="utf-8") as f:
+        f.write(new_page)
+    print("  daily summary embedded into index.html")
+
+
+def update_seo_snapshot(stocks, report_date, generated_at, summary_text=""):
     if not os.path.exists(INDEX_PATH):
         print("  [warn] index.html not found; skipping snapshot", file=sys.stderr)
         return
@@ -389,7 +501,9 @@ def update_seo_snapshot(stocks, report_date, generated_at):
     summary = " / ".join(f"{title}: {_stocks(len(by_band.get(key, [])))}" for key, title in BAND_TITLES)
 
     parts = ['<section class="seo-snapshot">']
-    parts.append(f"<h2>Report for {report_date} (RSI ≤20, {len(stocks)} stocks)</h2>")
+    parts.append(f"<h2>Report for {report_date} (RSI ≤25, {len(stocks)} stocks)</h2>")
+    if summary_text:
+        parts.append(f"<p>{html.escape(summary_text)}</p>")
     gen_str = generated_at.replace("T", " ")[:16]
     parts.append(f"<p>Generated: {gen_str} (ET). {html.escape(summary)}. "
                  "Risk badges are rule-based assessments from financial metrics only; "
@@ -438,8 +552,8 @@ def _page_head(title, description, canonical):
 def write_archive_page(report_date, stocks):
     os.makedirs(REPORT_DIR, exist_ok=True)
     en = _en_date(report_date)
-    title = f"RSI Report for {en} | US stocks with RSI(14) at or below 20"
-    desc = (f"RSI Report for {en}. {len(stocks)} US stocks whose daily RSI(14) was at or below 20, "
+    title = f"RSI Report for {en} | US stocks with RSI(14) at or below 25"
+    desc = (f"RSI Report for {en}. {len(stocks)} US stocks whose daily RSI(14) was at or below 25, "
             "with risk badges and chart-shape badges. Archive page.")
     canonical = SITE_URL + f"report/{report_date}.html"
 
@@ -456,7 +570,7 @@ def write_archive_page(report_date, stocks):
     parts.append("</header>")
     parts.append("<main>")
     parts.append('<section class="seo-snapshot">')
-    parts.append(f"<h2>Report for {en} (RSI ≤20, {len(stocks)} stocks)</h2>")
+    parts.append(f"<h2>Report for {en} (RSI ≤25, {len(stocks)} stocks)</h2>")
     parts.append(f"<p>This page is the archive of the {en} report. {html.escape(summary)}. "
                  "Risk badges are rule-based assessments from financial metrics only; "
                  "shape badges are computed mechanically from daily closes. "
@@ -481,10 +595,17 @@ def load_archives():
     return []
 
 
-def update_archives(report_date, count):
-    """Add/update today's entry in archives.json, keeping newest first."""
+def update_archives(report_date, count, codes=None):
+    """Add/update today's entry in archives.json, keeping newest first.
+
+    The ticker list is stored as the canonical record of the day's final
+    report, used for previous-day comparisons in the daily summary.
+    """
     archives = [e for e in load_archives() if e.get("date") != report_date]
-    archives.append({"date": report_date, "count": count})
+    entry = {"date": report_date, "count": count}
+    if codes is not None:
+        entry["codes"] = codes
+    archives.append(entry)
     archives.sort(key=lambda x: x["date"], reverse=True)
     with open(ARCHIVES_PATH, "w", encoding="utf-8") as f:
         json.dump(archives, f, ensure_ascii=False, indent=1)
@@ -495,7 +616,7 @@ def update_archives(report_date, count):
 def update_archive_index():
     archives = load_archives()
     title = "RSI Report Archive | Past daily reports"
-    desc = ("Daily archive of RSI Report. US stocks whose daily RSI(14) was at or below 20, "
+    desc = ("Daily archive of RSI Report. US stocks whose daily RSI(14) was at or below 25, "
             "published as static pages day by day.")
     canonical = SITE_URL + "report/"
     parts = [_page_head(title, desc, canonical)]
@@ -507,7 +628,7 @@ def update_archive_index():
     parts.append("<main>")
     parts.append('<section class="article">')
     parts.append("<h2>Archive</h2>")
-    parts.append("<p>Pick a date to see that day's list of US stocks with RSI(14) at or below 20. "
+    parts.append("<p>Pick a date to see that day's list of US stocks with RSI(14) at or below 25. "
                  "See the <a href=\"../\">top page</a> for the latest report.</p>")
     parts.append("<ul>")
     for e in archives:
@@ -530,7 +651,7 @@ def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     print("Fetching screening results...")
     screened = fetch_screen()
-    print(f"  RSI<=20: {len(screened)} stocks")
+    print(f"  RSI<=25: {len(screened)} stocks")
 
     stocks, daily_by_code = [], {}
     latest_dates = []
@@ -551,7 +672,7 @@ def main():
             "close": s.get("close"), "change": round(s["change"], 2) if s.get("change") is not None else None,
             "rsi": round(s["RSI"], 1) if s.get("RSI") is not None else None,
             "volume": s.get("volume"), "market_cap": s.get("market_cap_basic"),
-            "band": band_of(s["RSI"]) if s.get("RSI") is not None else "15-20",
+            "band": band_of(s["RSI"]) if s.get("RSI") is not None else "20-25",
             "risk": judge_risk(s),
             "shape": judge_shape(daily_full),
             "daily": [[d, c, v] for d, c, v in daily],
@@ -580,10 +701,13 @@ def main():
     rebounds, tracking_count = compute_rebounds(history, daily_by_code, today)
     attach_rebound_series(rebounds, stocks)
 
+    summary_text = build_daily_summary(stocks, report_date, history)
+
     out = {
         "generated_at": datetime.now(ET).isoformat(timespec="seconds"),
         "report_date": report_date,
         "count": len(stocks),
+        "summary": summary_text,
         "stocks": stocks,
         "rebounds": rebounds,
         "tracking_count": tracking_count,
@@ -591,10 +715,11 @@ def main():
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     write_archive_page(report_date, stocks)
-    update_archives(report_date, len(stocks))
+    update_archives(report_date, len(stocks), [st["code"] for st in stocks])
     update_archive_index()
     write_sitemap(report_date)
-    update_seo_snapshot(stocks, report_date, out["generated_at"])
+    update_daily_summary(summary_text)
+    update_seo_snapshot(stocks, report_date, out["generated_at"], summary_text)
     print(f"Done: data.json ({len(stocks)} stocks, {len(rebounds)} rebounds, tracking {tracking_count}, report_date={report_date})")
 
 
