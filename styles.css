@@ -58,6 +58,9 @@ canvas.spark{width:120px;height:36px}
 .intro h2{font-size:17px;margin:0 0 8px}
 .intro p{font-size:14px;line-height:1.8;margin:0}
 .intro a{color:var(--accent)}
+.daily-summary{background:#eef4ff;border:1px solid #c7d7f8;border-radius:10px;padding:16px 18px;margin-top:14px}
+.daily-summary h2{font-size:17px;margin:0 0 8px}
+.daily-summary p{font-size:15px;line-height:1.85;margin:0}
 .seo-snapshot{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:18px;overflow-x:auto}
 .seo-snapshot h2{font-size:17px;margin:0 0 8px}
 .seo-snapshot h3{font-size:15px;margin:18px 0 6px}

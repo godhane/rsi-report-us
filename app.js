@@ -1,9 +1,10 @@
 "use strict";
 
 const BANDS = [
-  { key: "<=10", title: "RSI ≤10", id: "band-le10" },
-  { key: "10-15", title: "RSI 10–15", id: "band-10-15" },
-  { key: "15-20", title: "RSI 15–20", id: "band-15-20" },
+  { key: "<=10", title: "Stocks with RSI ≤ 10", id: "band-le10" },
+  { key: "10-15", title: "Stocks with RSI 10–15", id: "band-10-15" },
+  { key: "15-20", title: "Stocks with RSI 15–20", id: "band-15-20" },
+  { key: "20-25", title: "Stocks with RSI 20–25", id: "band-20-25" },
 ];
 
 function fmtVol(v) {

@@ -24,7 +24,39 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Noto+Sans+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207-1">
+<link rel="stylesheet" href="styles.css?v=20261207-2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does an RSI below 30 mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An RSI(14) below 30 is the conventional oversold reading: over the last 14 trading days, losses clearly outweighed gains. It describes how far and how fast a stock has fallen, not what happens next. Oversold stocks can keep falling when earnings or business conditions are deteriorating, so a low RSI alone is not a buy signal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does this site use 25 instead of 30?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RSI 30 catches many mild pullbacks. On December 4, 2026, for example, 184 US stocks screened at RSI 30 or below under this site's liquidity filters, versus 41 at 25 or below and only 9 at 20 or below. Using 25 keeps the list focused on genuinely oversold names, while stocks at 20 or below are marked as deeply oversold."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after RSI falls below 20?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Below 20 is deeply oversold territory. Some stocks rebound sharply from such levels, but many keep falling because the decline reflects real problems such as weak earnings. This site tracks every listed stock for two weeks from its bottom and records those that rebound 5% or more, so the outcomes can be checked rather than assumed. A low RSI never guarantees a rebound."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header class="site-header">
@@ -37,11 +69,11 @@
   <article class="article">
     <h2>What is RSI?</h2>
     <p>RSI (Relative Strength Index) is a technical indicator that measures overbought and oversold conditions by comparing the size of recent gains to recent losses. This site uses the standard 14-day RSI, RSI(14). In simplified terms, it compares the total gains over the last 14 days with the total losses — gains ÷ (gains + losses) × 100 — producing a value between 0 and 100. The lower the value, the more losses dominated the period.</p>
-    <p>RSI is commonly read as overbought at 70 or above and oversold at 30 or below. This site uses a stricter threshold and lists only stocks at 20 or below.</p>
+    <p>RSI is commonly read as overbought at 70 or above and oversold at 30 or below. This site uses a stricter threshold and lists only stocks at 25 or below, marking stocks at 20 or below as deeply oversold.</p>
     <p>RSI is often used as a contrarian signal, but it comes with a caveat: a low RSI only states the fact that a stock has fallen — it does not guarantee a rebound. Many low-RSI stocks keep falling because of deteriorating earnings or business problems. That is why this site shows financial risk badges and chart shapes alongside the RSI value.</p>
 
     <h2>Screening methodology</h2>
-    <p>Coverage is US stocks listed on NASDAQ, NYSE, and AMEX (OTC stocks are excluded). Using the TradingView Scanner's daily RSI(14), the site lists stocks at 20 or below, sorted by RSI ascending, up to 100 stocks. As a minimum liquidity floor, only stocks with a market cap of at least $100 million and a price of at least $1 are included. The report is regenerated automatically after each US trading day's close (weekdays 22:00 UTC) and results are grouped into three bands: RSI ≤10, 10–15, and 15–20.</p>
+    <p>Coverage is US stocks listed on NASDAQ, NYSE, and AMEX (OTC stocks are excluded). Using the TradingView Scanner's daily RSI(14), the site lists stocks at 25 or below, sorted by RSI ascending, up to 100 stocks. As a minimum liquidity floor, only stocks with a market cap of at least $100 million and a price of at least $1 are included. The report is regenerated automatically after each US trading day's close (weekdays 22:00 UTC) and results are grouped into four bands: RSI ≤10, 10–15, 15–20, and 20–25. The 25 threshold is stricter than the conventional oversold line of 30; within the list, stocks at 20 or below are treated as deeply oversold.</p>
 
     <h2>Risk badge definitions</h2>
     <p>Risk badges are rule-based assessments computed mechanically from financial metrics only (net income, ROE, debt/equity, current ratio, EPS, and market cap). They do not incorporate news, earnings-call commentary, or other qualitative information. Unlike the Japanese edition of this site — which also checks an exchange supervision list — the US edition does <strong>not</strong> apply any exchange delisting or deficiency watchlist, so a stock facing a listing-compliance issue can still receive a mild badge here. Treat the badges as a first-pass financial filter, not a complete risk review.</p>
@@ -56,7 +88,15 @@
     <p>Chart shapes are computed mechanically from daily closing prices. Sharp drop = down 8% or more over the last 5 days / Bottoming rebound = up 5% or more from the 20-day low with a positive 5-day change / Recovering = up 3% or more over 20 days / Stabilizing = down 5% or more over 20 days but within ±2% over the last 5 / Sideways = within ±3% over both 20 and 5 days / Downtrend = any other decline.</p>
 
     <h2>Rebound tracking</h2>
-    <p>Stocks that appear in a report at RSI ≤20 are tracked for two weeks (14 days) from their bottom — the lowest close recorded while appearing in reports. Stocks that rebound 5% or more from the bottom are listed under "Rebounds after appearing" with the bottom date and price, the RSI at the time, the highest close in the window, and the maximum rise. Stocks that never reach +5% are not listed.</p>
+    <p>Stocks that appear in a report at RSI ≤25 are tracked for two weeks (14 days) from their bottom — the lowest close recorded while appearing in reports. Stocks that rebound 5% or more from the bottom are listed under "Rebounds after appearing" with the bottom date and price, the RSI at the time, the highest close in the window, and the maximum rise. Stocks that never reach +5% are not listed.</p>
+
+    <h2>Frequently asked questions</h2>
+    <h3>What does an RSI below 30 mean?</h3>
+    <p>An RSI(14) below 30 is the conventional oversold reading: over the last 14 trading days, losses clearly outweighed gains. It describes how far and how fast a stock has fallen, not what happens next. Oversold stocks can keep falling when earnings or business conditions are deteriorating, so a low RSI alone is not a buy signal.</p>
+    <h3>Why does this site use 25 instead of 30?</h3>
+    <p>RSI 30 catches many mild pullbacks. On December 4, 2026, for example, 184 US stocks screened at RSI 30 or below under this site's liquidity filters, versus 41 at 25 or below and only 9 at 20 or below. Using 25 keeps the list focused on genuinely oversold names, while stocks at 20 or below are marked as deeply oversold.</p>
+    <h3>What happens after RSI falls below 20?</h3>
+    <p>Below 20 is deeply oversold territory. Some stocks rebound sharply from such levels, but many keep falling because the decline reflects real problems such as weak earnings. This site tracks every listed stock for two weeks from its bottom and records those that rebound 5% or more, so the outcomes can be checked rather than assumed. A low RSI never guarantees a rebound.</p>
 
     <h2>Data sources and known limitations</h2>
     <p>Data sources are the TradingView Scanner (RSI and financial metrics) and Yahoo Finance (price history). Known limitations: price history cannot be retrieved for some tickers, in which case charts and shape badges are unavailable (shown as "No data"). Data timing depends on the providers, so figures may differ from official exchange data. Risk badges use financial metrics only, as described above.</p>
