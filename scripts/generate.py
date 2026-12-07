@@ -35,6 +35,7 @@ HISTORY_PATH = os.path.join(DATA_DIR, "history.json")
 OUT_PATH = os.path.join(DATA_DIR, "data.json")
 INDEX_PATH = os.path.join(ROOT, "index.html")
 STATS_PATH = os.path.join(ROOT, "stats.html")
+ABOUT_PATH = os.path.join(ROOT, "about.html")
 SITEMAP_PATH = os.path.join(ROOT, "sitemap.xml")
 SITE_URL = "https://godhane.github.io/rsi-report-us/"
 REPORT_DIR = os.path.join(ROOT, "report")
@@ -435,7 +436,7 @@ def _root_page_head(title, description, canonical):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Noto+Sans+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207-5">
+<link rel="stylesheet" href="styles.css?v=20261207-7">
 {ga_block}</head>"""
 
 
@@ -605,6 +606,8 @@ SNAPSHOT_START = "<!-- SEO_SNAPSHOT_START -->"
 SNAPSHOT_END = "<!-- SEO_SNAPSHOT_END -->"
 SUMMARY_START = "<!-- SUMMARY_START -->"
 SUMMARY_END = "<!-- SUMMARY_END -->"
+ABOUT_SUMMARY_START = "<!-- ABOUT_SUMMARY_START -->"
+ABOUT_SUMMARY_END = "<!-- ABOUT_SUMMARY_END -->"
 
 
 def write_sitemap(report_date):
@@ -818,6 +821,130 @@ def update_seo_snapshot(stocks, report_date, generated_at, summary_text=""):
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
         f.write(new_page)
     print(f"  SEO snapshot embedded into index.html ({len(stocks)} stocks)")
+
+
+def _sparkline_svg(daily, points=60):
+    """Inline SVG sparkline from daily closes (static, no JS needed).
+
+    Uses the last `points` closes; returns "" when fewer than two usable
+    closes exist so cards for stocks without price history simply omit it.
+    """
+    closes = [row[1] for row in (daily or [])
+              if isinstance(row, (list, tuple)) and len(row) >= 2
+              and isinstance(row[1], (int, float))]
+    closes = closes[-points:]
+    if len(closes) < 2:
+        return ""
+    lo, hi = min(closes), max(closes)
+    span = (hi - lo) or 1.0
+    width, height, pad = 120.0, 36.0, 2.0
+    step = (width - 2 * pad) / (len(closes) - 1)
+    coords = []
+    for i, c in enumerate(closes):
+        x = pad + i * step
+        y = pad + (hi - c) / span * (height - 2 * pad)
+        coords.append(f"{x:.1f},{y:.1f}")
+    color = "#059669" if closes[-1] >= closes[0] else "#dc2626"
+    return (f'<svg class="sparkline" viewBox="0 0 {width:.0f} {height:.0f}" '
+            f'preserveAspectRatio="none" aria-hidden="true">'
+            f'<polyline points="{" ".join(coords)}" fill="none" '
+            f'stroke="{color}" stroke-width="1.6" '
+            f'stroke-linejoin="round" stroke-linecap="round"/></svg>')
+
+
+def update_about_card(stocks, report_date):
+    """Embed a "Today's most oversold stocks" card grid at the top of
+    about.html, idempotently.
+
+    Search visitors often land on about.html first; the card grid shows
+    today's five lowest-RSI stocks with sparklines and routes them to the
+    top page instead of bouncing.
+    """
+    if not os.path.exists(ABOUT_PATH):
+        print("  [warn] about.html not found; skipping about card", file=sys.stderr)
+        return
+    with open(ABOUT_PATH, encoding="utf-8") as f:
+        page = f.read()
+    if ABOUT_SUMMARY_START not in page or ABOUT_SUMMARY_END not in page:
+        print("  [warn] about card markers not found; skipping", file=sys.stderr)
+        return
+
+    en_date = _en_date(report_date)
+    if not stocks:
+        summary = f"As of {en_date}, no US stocks have an RSI(14) of 25 or below."
+    else:
+        sentences = [f"As of {en_date}, {_stocks(len(stocks))} have an RSI(14) of 25 or below."]
+        rsi_values = [st["rsi"] for st in stocks if st.get("rsi") is not None]
+        if rsi_values:
+            lowest = min(rsi_values)
+            tickers = [str(st["code"]) for st in stocks if st.get("rsi") == lowest]
+            if len(tickers) == 1:
+                sentences.append(f"The lowest RSI is {tickers[0]} ({lowest:.1f}).")
+            else:
+                joined = ", ".join(tickers[:-1]) + f" and {tickers[-1]}"
+                sentences.append(f"The lowest RSI is shared by {joined} ({lowest:.1f} each).")
+        le20_count = sum(1 for st in stocks if st.get("rsi") is not None and st["rsi"] <= 20)
+        sentences.append(
+            f"{_stocks(le20_count)} {'is' if le20_count == 1 else 'are'} "
+            "deeply oversold at RSI 20 or below."
+        )
+        summary = " ".join(sentences)
+
+    parts = ['<section class="today-card">',
+             "    <h2>Today's most oversold stocks</h2>",
+             f'    <p class="today-summary">{html.escape(summary)}</p>']
+    top5 = sorted(stocks, key=lambda st: (st.get("rsi") is None, st.get("rsi") or 0))[:5]
+    if top5:
+        parts.append('    <div class="stock-cards">')
+        for st in top5:
+            code = html.escape(str(st["code"]))
+            name = html.escape(str(st.get("name") or ""))
+            rsi_str = _fmt_num(st.get("rsi"), 1)
+            price_str = _fmt_num(st.get("close"), 2)
+            chg = st.get("change")
+            if chg is None:
+                chg_html = ""
+            else:
+                chg_cls = "down" if chg < 0 else "up"
+                chg_html = f' <span class="change {chg_cls}">{chg:+.2f}%</span>'
+            risk = st.get("risk") or {}
+            risk_html = (f'<span class="badge {html.escape(str(risk.get("level") or ""))}">'
+                         f'{html.escape(str(risk.get("label") or ""))}</span>'
+                         if risk.get("label") else "")
+            shape = st.get("shape") or {}
+            shape_html = (f'<span class="badge shape">{html.escape(str(shape.get("label")))}</span>'
+                          if shape.get("label") else "")
+            badges = " ".join(b for b in (risk_html, shape_html) if b)
+            spark = _sparkline_svg(st.get("daily"))
+            card = [
+                '      <a class="stock-card" href="./">',
+                f'        <span class="sc-code">{code}</span>',
+            ]
+            if name:
+                card.append(f'        <span class="sc-name">{name}</span>')
+            card.append(f'        <span class="sc-rsi">{rsi_str}<small>RSI</small></span>')
+            card.append(f'        <span class="sc-price">${price_str}{chg_html}</span>')
+            if spark:
+                card.append(f"        {spark}")
+            if badges:
+                card.append(f'        <span class="sc-badges">{badges}</span>')
+            card.append("      </a>")
+            parts.extend(card)
+        parts.append("    </div>")
+    if stocks:
+        cta = f"See all {_stocks(len(stocks))} and charts →"
+    else:
+        cta = "See today's report →"
+    parts.append(f'    <p class="today-cta"><a class="cta-btn" href="./">{cta}</a></p>')
+    parts.append("  </section>")
+    card = "\n".join(parts)
+
+    head, rest = page.split(ABOUT_SUMMARY_START, 1)
+    _, tail = rest.split(ABOUT_SUMMARY_END, 1)
+    new_page = head + ABOUT_SUMMARY_START + "\n  " + card + "\n  " + ABOUT_SUMMARY_END + tail
+    with open(ABOUT_PATH, "w", encoding="utf-8") as f:
+        f.write(new_page)
+    print(f"  about card embedded into about.html ({len(stocks)} stocks)")
 
 
 # ---------------------------------------------------------------------------
@@ -1041,6 +1168,7 @@ def main():
     write_sitemap(report_date)
     update_daily_summary(summary_text)
     update_seo_snapshot(stocks, report_date, out["generated_at"], summary_text)
+    update_about_card(stocks, report_date)
     print(f"Done: data.json ({len(stocks)} stocks, {len(rebounds)} rebounds, tracking {tracking_count}, report_date={report_date})")
 
 
