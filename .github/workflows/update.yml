@@ -1,0 +1,64 @@
+name: RSI Report auto update
+
+on:
+  schedule:
+    # Weekdays 22:00 UTC — after the US market close in both
+    # daylight saving time (16:00 EDT = 20:00 UTC) and standard time (16:00 EST = 21:00 UTC)
+    - cron: "0 22 * * 1-5"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    # Deploy automatically only when code changes.
+    # data/*.json is excluded, so the nightly data commit does not re-trigger this workflow.
+    paths:
+      - "index.html"
+      - "app.js"
+      - "styles.css"
+      - "scripts/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate data
+        run: python scripts/generate.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/data.json data/history.json data/archives.json index.html sitemap.xml report
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "data: RSI Report auto update"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
