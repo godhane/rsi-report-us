@@ -435,7 +435,7 @@ def _root_page_head(title, description, canonical):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Noto+Sans+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207-2">
+<link rel="stylesheet" href="styles.css?v=20261207-5">
 {ga_block}</head>"""
 
 
