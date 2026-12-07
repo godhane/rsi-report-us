@@ -165,23 +165,124 @@ function stockDetail(s) {
   return `<h4>Risk assessment: ${s.risk.label}</h4><p>${s.risk.basis}</p>${shape}${chart}`;
 }
 
-function render(data) {
-  document.getElementById("meta").textContent =
-    `Report date: ${data.report_date} / ${data.count} stocks / Generated: ${data.generated_at.replace("T", " ").slice(0, 16)} ET`;
-  const wrap = document.getElementById("bands");
-  wrap.innerHTML = "";
-  for (const band of BANDS) {
-    const list = data.stocks.filter(s => s.band === band.key);
-    if (!list.length) continue;
-    const sec = document.createElement("section");
-    sec.className = "band";
-    sec.id = band.id;
-    sec.innerHTML = `<h2>${band.title} <span class="count">${list.length} stocks</span></h2>`;
-    for (const s of list) {
-      const el = document.createElement("div");
-      el.className = "stock";
-      const shapeBadge = s.shape ? `<span class="badge shape">${s.shape.label}</span>` : "";
-      el.innerHTML = `
+const RISK_FILTERS = [
+  { value: "all", label: "All", level: "all" },
+  { value: "No major red flags", label: "No major red flags", level: "ok" },
+  { value: "Financial caution", label: "Financial caution", level: "caution" },
+  { value: "Weak earnings", label: "Weak earnings", level: "bad" },
+  { value: "Survival risk", label: "Survival risk", level: "delist" },
+];
+const SHAPE_FILTERS = [
+  { value: "all", label: "All", level: "all" },
+  { value: "Sharp drop", label: "Sharp drop", level: "shape" },
+  { value: "Downtrend", label: "Downtrend", level: "shape" },
+  { value: "Stabilizing", label: "Stabilizing", level: "shape" },
+  { value: "Bottoming rebound", label: "Bottoming rebound", level: "shape" },
+  { value: "Recovering", label: "Recovering", level: "shape" },
+  { value: "Sideways", label: "Sideways", level: "shape" },
+];
+const RISK_RANK = { "No major red flags": 0, "Financial caution": 1, "Weak earnings": 2, "Survival risk": 3 };
+const SORT_LABELS = { rsi: "RSI", change: "Change %", volume: "Volume", risk: "Risk" };
+
+let allData = null;
+const viewState = { risk: "all", shape: "all", sort: "rsi" };
+
+function matchesFilters(s) {
+  if (viewState.risk !== "all" && s.risk.label !== viewState.risk) return false;
+  if (viewState.shape !== "all" && (!s.shape || s.shape.label !== viewState.shape)) return false;
+  return true;
+}
+
+function sortStocks(list) {
+  const arr = list.slice();
+  const num = (v, fallback) => (v == null ? fallback : v);
+  if (viewState.sort === "change") {
+    arr.sort((a, b) => num(a.change, Infinity) - num(b.change, Infinity) || a.rsi - b.rsi);
+  } else if (viewState.sort === "volume") {
+    arr.sort((a, b) => num(b.volume, -1) - num(a.volume, -1) || a.rsi - b.rsi);
+  } else if (viewState.sort === "risk") {
+    arr.sort((a, b) => (RISK_RANK[a.risk.label] ?? 9) - (RISK_RANK[b.risk.label] ?? 9) || a.rsi - b.rsi);
+  } else {
+    arr.sort((a, b) => a.rsi - b.rsi);
+  }
+  return arr;
+}
+
+function buildChips(containerId, defs, stateKey, countOf) {
+  const box = document.getElementById(containerId);
+  box.innerHTML = "";
+  for (const def of defs) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "chip" + (viewState[stateKey] === def.value ? " active" : "");
+    btn.dataset.value = def.value;
+    btn.dataset.level = def.level;
+    btn.setAttribute("aria-pressed", viewState[stateKey] === def.value ? "true" : "false");
+    btn.textContent = `${def.label} (${countOf(def.value)})`;
+    btn.addEventListener("click", () => {
+      viewState[stateKey] = def.value;
+      box.querySelectorAll(".chip").forEach(c => {
+        const on = c.dataset.value === def.value;
+        c.classList.toggle("active", on);
+        c.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      renderBands();
+    });
+    box.appendChild(btn);
+  }
+}
+
+function updateFilterButton(shown) {
+  const label = document.getElementById("filters-toggle-label");
+  const btn = document.getElementById("filters-toggle");
+  const parts = [];
+  if (viewState.risk !== "all") parts.push(viewState.risk);
+  if (viewState.shape !== "all") parts.push(viewState.shape);
+  let text = parts.length
+    ? `Filters: ${parts.join(" × ")} (${shown} ${shown === 1 ? "stock" : "stocks"})`
+    : "Filters & Sort";
+  if (viewState.sort !== "rsi") text += ` · Sort: ${SORT_LABELS[viewState.sort]}`;
+  label.textContent = text;
+  btn.classList.toggle("has-active", parts.length > 0 || viewState.sort !== "rsi");
+}
+
+function resetFilters() {
+  viewState.risk = "all";
+  viewState.shape = "all";
+  viewState.sort = "rsi";
+  for (const id of ["risk-chips", "shape-chips"]) {
+    document.getElementById(id).querySelectorAll(".chip").forEach(c => {
+      const on = c.dataset.value === "all";
+      c.classList.toggle("active", on);
+      c.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+  document.getElementById("sort-select").value = "rsi";
+  renderBands();
+}
+
+function buildControls(data) {
+  buildChips("risk-chips", RISK_FILTERS, "risk",
+    v => v === "all" ? data.stocks.length : data.stocks.filter(s => s.risk.label === v).length);
+  buildChips("shape-chips", SHAPE_FILTERS, "shape",
+    v => v === "all" ? data.stocks.length : data.stocks.filter(s => s.shape && s.shape.label === v).length);
+  const sel = document.getElementById("sort-select");
+  sel.value = viewState.sort;
+  sel.addEventListener("change", () => { viewState.sort = sel.value; renderBands(); });
+  const toggle = document.getElementById("filters-toggle");
+  const panel = document.getElementById("filters-panel");
+  toggle.addEventListener("click", () => {
+    const open = panel.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  document.getElementById("filters-reset").addEventListener("click", resetFilters);
+}
+
+function buildStockEl(s) {
+  const el = document.createElement("div");
+  el.className = "stock";
+  const shapeBadge = s.shape ? `<span class="badge shape">${s.shape.label}</span>` : "";
+  el.innerHTML = `
         <button class="stock-row" aria-expanded="false">
           <span class="code">${s.code}</span>
           <span class="name">${s.name}</span>
@@ -194,18 +295,54 @@ function render(data) {
           <span class="caret">▾</span>
         </button>
         <div class="detail">${stockDetail(s)}</div>`;
-      const row = el.querySelector(".stock-row");
-      const detail = el.querySelector(".detail");
-      row.addEventListener("click", () => {
-        const open = detail.classList.toggle("open");
-        row.setAttribute("aria-expanded", open);
-        el.querySelector(".caret").textContent = open ? "▴" : "▾";
-        if (open) setupChart(el, s);
-      });
-      sec.appendChild(el);
+  const row = el.querySelector(".stock-row");
+  const detail = el.querySelector(".detail");
+  row.addEventListener("click", () => {
+    const open = detail.classList.toggle("open");
+    row.setAttribute("aria-expanded", open);
+    el.querySelector(".caret").textContent = open ? "▴" : "▾";
+    if (open) setupChart(el, s);
+  });
+  return el;
+}
+
+function renderBands() {
+  const data = allData;
+  const wrap = document.getElementById("bands");
+  wrap.innerHTML = "";
+  let shown = 0;
+  for (const band of BANDS) {
+    const bandAll = data.stocks.filter(s => s.band === band.key);
+    if (!bandAll.length) continue;
+    const list = sortStocks(bandAll.filter(matchesFilters));
+    shown += list.length;
+    const sec = document.createElement("section");
+    sec.className = "band";
+    sec.id = band.id;
+    const countLabel = list.length === bandAll.length
+      ? `${list.length} stocks`
+      : `${list.length} of ${bandAll.length} stocks`;
+    sec.innerHTML = `<h2>${band.title} <span class="count">${countLabel}</span></h2>`;
+    if (!list.length) {
+      const empty = document.createElement("div");
+      empty.className = "empty no-matches";
+      empty.textContent = "No matches for the selected filters.";
+      sec.appendChild(empty);
     }
+    for (const s of list) sec.appendChild(buildStockEl(s));
     wrap.appendChild(sec);
   }
+  document.getElementById("showing").textContent =
+    `Showing ${shown} of ${data.stocks.length} stocks`;
+  updateFilterButton(shown);
+}
+
+function render(data) {
+  allData = data;
+  document.getElementById("meta").textContent =
+    `Report date: ${data.report_date} / ${data.count} stocks / Generated: ${data.generated_at.replace("T", " ").slice(0, 16)} ET`;
+  buildControls(data);
+  renderBands();
   renderRebounds(data);
 }
 
