@@ -13,6 +13,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://godhane.github.io/rsi-report-us/stats.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://godhane.github.io/rsi-report-us/report/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>

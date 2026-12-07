@@ -5,287 +5,369 @@
    "name": "AMERISAFE, Inc.",
    "date": "2026-12-04",
    "close": 17.74,
-   "rsi": 18.1
+   "rsi": 18.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "AUB/PA",
    "name": "Atlantic Union Bankshares Corporation Depositary Shares each representing a 1/400th ownership interest in a share of 6.875% Perpetual Non-Cumulative Preferred S",
    "date": "2026-12-04",
    "close": 20.4,
-   "rsi": 22.9
+   "rsi": 22.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "BOKF",
    "name": "BOK Financial Corporation",
    "date": "2026-12-04",
    "close": 117.31,
-   "rsi": 22.7
+   "rsi": 22.7,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "CENT",
    "name": "Central Garden & Pet Company",
    "date": "2026-12-04",
    "close": 35.31,
-   "rsi": 21.5
+   "rsi": 21.5,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
   },
   {
    "code": "CENTA",
    "name": "Central Garden & Pet Company",
    "date": "2026-12-04",
    "close": 31.3,
-   "rsi": 23.6
+   "rsi": 23.6,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
   },
   {
    "code": "CIM/PA",
    "name": "Chimera Investment Corporation 8.00% Series A Cumulative Redeemable Preferred Stock",
    "date": "2026-12-04",
    "close": 15.4,
-   "rsi": 23.3
+   "rsi": 23.3,
+   "risk": "Weak earnings",
+   "shape": "Downtrend"
   },
   {
    "code": "CIM/PB",
    "name": "Chimera Investment Corporation 8.00% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
    "date": "2026-12-04",
    "close": 17.87,
-   "rsi": 20.3
+   "rsi": 20.3,
+   "risk": "Weak earnings",
+   "shape": "Downtrend"
   },
   {
    "code": "CIM/PC",
    "name": "Chimera Investment Corporation 7.75% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
    "date": "2026-12-04",
    "close": 16.56,
-   "rsi": 18.9
+   "rsi": 18.9,
+   "risk": "Weak earnings",
+   "shape": "Stabilizing"
   },
   {
    "code": "CIM/PD",
    "name": "Chimera Investment Corporation 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
    "date": "2026-12-04",
    "close": 17.71,
-   "rsi": 22.9
+   "rsi": 22.9,
+   "risk": "Weak earnings",
+   "shape": "Downtrend"
   },
   {
    "code": "CSIQ",
    "name": "Canadian Solar Inc.",
    "date": "2026-12-04",
    "close": 3.94,
-   "rsi": 24.0
+   "rsi": 24.0,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
   },
   {
    "code": "EGY",
    "name": "VAALCO Energy, Inc.",
    "date": "2026-12-04",
    "close": 4.41,
-   "rsi": 20.8
+   "rsi": 20.8,
+   "risk": "Weak earnings",
+   "shape": "Downtrend"
   },
   {
    "code": "ELRY",
    "name": "Elroy Air, Inc.",
    "date": "2026-12-04",
    "close": 3.9,
-   "rsi": 7.1
+   "rsi": 7.1,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   },
   {
    "code": "FBP",
    "name": "First BanCorp. New",
    "date": "2026-12-04",
    "close": 23.13,
-   "rsi": 21.5
+   "rsi": 21.5,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "FBRT/PE",
    "name": "Franklin BSP Realty Trust, Inc. 7.50% Series E Cumulative Redeemable Preferred Stock",
    "date": "2026-12-04",
    "close": 15.37,
-   "rsi": 21.9
+   "rsi": 21.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "FC",
    "name": "Franklin Covey Company",
    "date": "2026-12-04",
    "close": 12.11,
-   "rsi": 18.6
+   "rsi": 18.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "FCBC",
    "name": "First Community Bankshares, Inc.",
    "date": "2026-12-04",
    "close": 42.28,
-   "rsi": 23.7
+   "rsi": 23.7,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "FRME",
    "name": "First Merchants Corporation",
    "date": "2026-12-04",
    "close": 36.55,
-   "rsi": 25.0
+   "rsi": 25.0,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "GSBD",
    "name": "Goldman Sachs BDC, Inc.",
    "date": "2026-12-04",
    "close": 7.37,
-   "rsi": 22.6
+   "rsi": 22.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "HOV",
    "name": "Hovnanian Enterprises, Inc.",
    "date": "2026-12-04",
    "close": 67.96,
-   "rsi": 24.3
+   "rsi": 24.3,
+   "risk": "No major red flags",
+   "shape": "Sharp drop"
   },
   {
    "code": "HOVNP",
    "name": "Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock",
    "date": "2026-12-04",
    "close": 6.4,
-   "rsi": 11.8
+   "rsi": 11.8,
+   "risk": "No major red flags",
+   "shape": "Sharp drop"
   },
   {
    "code": "HWC",
    "name": "Hancock Whitney Corporation",
    "date": "2026-12-04",
    "close": 57.23,
-   "rsi": 21.5
+   "rsi": 21.5,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "IEP",
    "name": "Icahn Enterprises L.P.",
    "date": "2026-12-04",
    "close": 2.33,
-   "rsi": 23.1
+   "rsi": 23.1,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
   },
   {
    "code": "MDXG",
    "name": "MiMedx Group, Inc",
    "date": "2026-12-04",
    "close": 2.9,
-   "rsi": 24.6
+   "rsi": 24.6,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   },
   {
    "code": "MFA/PC",
    "name": "MFA Financial, Inc. 6.50% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
    "date": "2026-12-04",
    "close": 18.52,
-   "rsi": 23.1
+   "rsi": 23.1,
+   "risk": "Weak earnings",
+   "shape": "Downtrend"
   },
   {
    "code": "MNSB",
    "name": "MainStreet Bancshares, Inc.",
    "date": "2026-12-04",
    "close": 17.82,
-   "rsi": 15.2
+   "rsi": 15.2,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   },
   {
    "code": "NBHC",
    "name": "National Bank Holdings Corporation",
    "date": "2026-12-04",
    "close": 32.38,
-   "rsi": 19.6
+   "rsi": 19.6,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   },
   {
    "code": "OEC",
    "name": "Orion S.A.",
    "date": "2026-12-04",
    "close": 2.58,
-   "rsi": 20.8
+   "rsi": 20.8,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   },
   {
    "code": "OFG",
    "name": "OFG Bancorp",
    "date": "2026-12-04",
    "close": 45.67,
-   "rsi": 24.9
+   "rsi": 24.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "PFBC",
    "name": "Preferred Bank",
    "date": "2026-12-04",
    "close": 93.32,
-   "rsi": 22.8
+   "rsi": 22.8,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "QNBC",
    "name": "QNB Corp.",
    "date": "2026-12-04",
    "close": 44.2,
-   "rsi": 20.5
+   "rsi": 20.5,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "QSPC",
    "name": "Quantum Space, Inc.",
    "date": "2026-12-04",
    "close": 4.37,
-   "rsi": 12.9
+   "rsi": 12.9,
+   "risk": "Financial caution",
+   "shape": null
   },
   {
    "code": "SATA",
    "name": "Strive, Inc. - Variable Rate Series A Perpetual Preferred Stock",
    "date": "2026-12-04",
    "close": 75.65,
-   "rsi": 21.8
+   "rsi": 21.8,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
   },
   {
    "code": "SBR",
    "name": "Sabine Royalty Trust",
    "date": "2026-12-04",
    "close": 60.32,
-   "rsi": 23.3
+   "rsi": 23.3,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
   },
   {
    "code": "SFNC",
    "name": "Simmons First National Corporation",
    "date": "2026-12-04",
    "close": 20.59,
-   "rsi": 23.5
+   "rsi": 23.5,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "SRI",
    "name": "Stoneridge, Inc.",
    "date": "2026-12-04",
    "close": 3.72,
-   "rsi": 19.4
+   "rsi": 19.4,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
   },
   {
    "code": "STRC",
    "name": "Strategy Inc - Variable Rate Series A Perpetual Stretch Preferred Stock",
    "date": "2026-12-04",
    "close": 87.06,
-   "rsi": 23.5
+   "rsi": 23.5,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
   },
   {
    "code": "SVIA",
    "name": "Silvia, Inc.",
    "date": "2026-12-04",
    "close": 1.6,
-   "rsi": 24.9
+   "rsi": 24.9,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   },
   {
    "code": "TTGT",
    "name": "TechTarget, Inc.",
    "date": "2026-12-04",
    "close": 1.69,
-   "rsi": 22.1
+   "rsi": 22.1,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   },
   {
    "code": "VRRM",
    "name": "Verra Mobility Corporation",
    "date": "2026-12-04",
    "close": 1.36,
-   "rsi": 21.0
+   "rsi": 21.0,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   },
   {
    "code": "WAFD",
    "name": "WaFd, Inc.",
    "date": "2026-12-04",
    "close": 25.46,
-   "rsi": 21.5
+   "rsi": 21.5,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   },
   {
    "code": "WHG",
    "name": "Westwood Holdings Group Inc",
    "date": "2026-12-04",
    "close": 15.45,
-   "rsi": 23.1
+   "rsi": 23.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   }
  ]
 }
