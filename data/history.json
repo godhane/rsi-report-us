@@ -1,0 +1,67 @@
+{
+ "entries": [
+  {
+   "code": "AMSF",
+   "name": "AMERISAFE, Inc.",
+   "date": "2026-12-04",
+   "close": 17.74,
+   "rsi": 18.1
+  },
+  {
+   "code": "CIM/PC",
+   "name": "Chimera Investment Corporation 7.75% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-04",
+   "close": 16.56,
+   "rsi": 18.9
+  },
+  {
+   "code": "ELRY",
+   "name": "Elroy Air, Inc.",
+   "date": "2026-12-04",
+   "close": 3.9,
+   "rsi": 7.1
+  },
+  {
+   "code": "FC",
+   "name": "Franklin Covey Company",
+   "date": "2026-12-04",
+   "close": 12.11,
+   "rsi": 18.6
+  },
+  {
+   "code": "HOVNP",
+   "name": "Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock",
+   "date": "2026-12-04",
+   "close": 6.4,
+   "rsi": 11.8
+  },
+  {
+   "code": "MNSB",
+   "name": "MainStreet Bancshares, Inc.",
+   "date": "2026-12-04",
+   "close": 17.82,
+   "rsi": 15.2
+  },
+  {
+   "code": "NBHC",
+   "name": "National Bank Holdings Corporation",
+   "date": "2026-12-04",
+   "close": 32.38,
+   "rsi": 19.6
+  },
+  {
+   "code": "QSPC",
+   "name": "Quantum Space, Inc.",
+   "date": "2026-12-04",
+   "close": 4.37,
+   "rsi": 12.9
+  },
+  {
+   "code": "SRI",
+   "name": "Stoneridge, Inc.",
+   "date": "2026-12-04",
+   "close": 3.72,
+   "rsi": 19.4
+  }
+ ]
+}
