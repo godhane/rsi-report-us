@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/data.json data/history.json data/archives.json index.html sitemap.xml report
+          git add data/data.json data/history.json data/archives.json index.html stats.html sitemap.xml report
           if git diff --cached --quiet; then
             echo "No changes"
           else
