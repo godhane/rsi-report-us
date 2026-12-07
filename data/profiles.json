@@ -1,4 +1,20 @@
 {
+ "AB": {
+  "employees": 4468,
+  "exchange": "NYSE",
+  "industry": "Investment Managers",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "AllianceBernstein Holding L.P. (AB) is an American asset-management firm providing investment-management and research services worldwide to institutional…"
+ },
+ "AI": {
+  "employees": 764,
+  "exchange": "NYSE",
+  "industry": "Packaged Software",
+  "sector": "Technology Services",
+  "source": "wikipedia",
+  "summary": "C3.ai is an American information technology company specializing in enterprise artificial intelligence."
+ },
  "AMSF": {
   "employees": 370,
   "exchange": "NASDAQ",
@@ -6,6 +22,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Property/Casualty Insurance (Sector: Finance)"
+ },
+ "AMTB": {
+  "employees": 694,
+  "exchange": "NYSE",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Amerant Bank is an American bank based in Coral Gables, Florida that is chartered in Florida, with 19 branches in Florida and 55,000 automated teller machines…"
  },
  "AUB/PA": {
   "employees": 3064,
@@ -15,6 +39,30 @@
   "source": "wikipedia",
   "summary": "Atlantic Union Bankshares Corporation is a bank holding company based in Richmond, Virginia and is the parent company of Atlantic Union Bank, a regional bank."
  },
+ "BANC": {
+  "employees": 1904,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Banc of California is an American bank with 80 branches in California, as well as locations in Denver, Colorado, and Durham, North Carolina."
+ },
+ "BKV": {
+  "employees": 452,
+  "exchange": "NYSE",
+  "industry": "Integrated Oil",
+  "sector": "Energy Minerals",
+  "source": "fallback",
+  "summary": "Industry: Integrated Oil (Sector: Energy Minerals)"
+ },
+ "BLBD": {
+  "employees": 2748,
+  "exchange": "NASDAQ",
+  "industry": "Motor Vehicles",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "The Blue Bird Corporation is an American bus manufacturer."
+ },
  "BOKF": {
   "employees": 5034,
   "exchange": "NASDAQ",
@@ -22,6 +70,22 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "BOK Financial Corporation — pronounced as letters, \"B-O-K\" — is a financial services holding company headquartered in Tulsa, Oklahoma."
+ },
+ "CAL": {
+  "employees": 10000,
+  "exchange": "NYSE",
+  "industry": "Apparel/Footwear Retail",
+  "sector": "Retail Trade",
+  "source": "wikipedia",
+  "summary": "Caleres Inc. is an American footwear company that owns and operates a variety of footwear brands."
+ },
+ "CCNE": {
+  "employees": 950,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "CENT": {
   "employees": 5200,
@@ -38,6 +102,14 @@
   "sector": "Consumer Non-Durables",
   "source": "fallback",
   "summary": "Industry: Consumer Sundries (Sector: Consumer Non-Durables)"
+ },
+ "CHMG": {
+  "employees": 348,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Chemung Canal Trust Company is a full-service community bank headquartered in Elmira, New York."
  },
  "CIM/PA": {
   "employees": 423,
@@ -79,6 +151,22 @@
   "source": "wikipedia",
   "summary": "Canadian Solar Inc. is a global renewable energy company."
  },
+ "CVI": {
+  "employees": 1532,
+  "exchange": "NYSE",
+  "industry": "Oil Refining/Marketing",
+  "sector": "Energy Minerals",
+  "source": "fallback",
+  "summary": "Industry: Oil Refining/Marketing (Sector: Energy Minerals)"
+ },
+ "CYH": {
+  "employees": 57000,
+  "exchange": "NYSE",
+  "industry": "Hospital/Nursing Management",
+  "sector": "Health Services",
+  "source": "wikipedia",
+  "summary": "Community Health Systems, Inc. (CHS) is an American Fortune 500 company based in Franklin, Tennessee, United States."
+ },
  "EGY": {
   "employees": 281,
   "exchange": "NYSE",
@@ -94,6 +182,22 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Financial Conglomerates (Sector: Finance)"
+ },
+ "EPRX": {
+  "employees": 49,
+  "exchange": "NASDAQ",
+  "industry": "Biotechnology",
+  "sector": "Health Technology",
+  "source": "fallback",
+  "summary": "Industry: Biotechnology (Sector: Health Technology)"
+ },
+ "EQBK": {
+  "employees": 909,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Equity Bank is a $7.6 billion community bank with more than 80 locations across Kansas, Missouri, Oklahoma, Nebraska and Arkansas."
  },
  "FBP": {
   "employees": 3218,
@@ -127,6 +231,30 @@
   "source": "wikipedia",
   "summary": "First Community Bankshares, Inc. is a $2.43 billion bank holding company and the parent company of First Community Bank of Bluefield, Virginia, in the United States."
  },
+ "FFBC": {
+  "employees": 2199,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Financial Bancorp is a regional bank headquartered in Cincinnati, Ohio, with its operations centers in the northern Cincinnati suburb of Springdale, and…"
+ },
+ "FFIN": {
+  "employees": 1600,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Financial Bank is a regional bank operated by First Financial Corporation and based in Terre Haute, Indiana."
+ },
+ "FMNB": {
+  "employees": 706,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
+ },
  "FRME": {
   "employees": 2086,
   "exchange": "NASDAQ",
@@ -135,6 +263,22 @@
   "source": "wikipedia",
   "summary": "First Merchants Corporation is a financial holding company in Central Indiana, headquartered in Muncie, Indiana."
  },
+ "FRST": {
+  "employees": 593,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "GDRX": {
+  "employees": 697,
+  "exchange": "NASDAQ",
+  "industry": "Medical/Nursing Services",
+  "sector": "Health Services",
+  "source": "wikipedia",
+  "summary": "GoodRx Holdings, Inc. is an American healthcare company that operates a telemedicine platform and free-to-use website and mobile app that track prescription…"
+ },
  "GSBD": {
   "employees": null,
   "exchange": "NYSE",
@@ -142,6 +286,38 @@
   "sector": "Miscellaneous",
   "source": "fallback",
   "summary": "Industry: Investment Trusts/Mutual Funds (Sector: Miscellaneous)"
+ },
+ "HBCP": {
+  "employees": 486,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "HFWA": {
+  "employees": 755,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Heritage Bank Plc., usually called Heritage Bank, was a financial services institution."
+ },
+ "HNVR": {
+  "employees": 194,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "HOPE": {
+  "employees": 1434,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
  },
  "HOV": {
   "employees": null,
@@ -159,6 +335,14 @@
   "source": "wikipedia",
   "summary": "Hovnanian Enterprises, Inc. is an American real estate company which is involved in every aspect of marketing homes, including design, construction and sales."
  },
+ "HTB": {
+  "employees": 574,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "HomeTrust Bancshares Inc. is an Asheville, North Carolina–based bank holding company with $4.3 billion in assets and 33 branches in North and South Carolina…"
+ },
  "HWC": {
   "employees": 3627,
   "exchange": "NASDAQ",
@@ -174,6 +358,46 @@
   "sector": "Energy Minerals",
   "source": "wikipedia",
   "summary": "Icahn Enterprises L.P. is an American publicly traded master limited partnership and conglomerate headquartered at Milton Tower in Sunny Isles Beach, Florida."
+ },
+ "INBK": {
+  "employees": 354,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Internet Bank of Indiana (First IB) is the sole subsidiary of First Internet Bancorp, an American bank holding company headquartered in Fishers, Indiana."
+ },
+ "ISTR": {
+  "employees": 327,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "JILL": {
+  "employees": 3140,
+  "exchange": "NYSE",
+  "industry": "Apparel/Footwear Retail",
+  "sector": "Retail Trade",
+  "source": "fallback",
+  "summary": "Industry: Apparel/Footwear Retail (Sector: Retail Trade)"
+ },
+ "LOB/PB": {
+  "employees": 1027,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "MCY": {
+  "employees": 4300,
+  "exchange": "NYSE",
+  "industry": "Property/Casualty Insurance",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Mercury General Corporation is a multiple-line insurance organization that offers personal automobiles, homeowners, renters, and business insurance."
  },
  "MDXG": {
   "employees": 808,
@@ -199,6 +423,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "MRBK": {
+  "employees": 327,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "NBHC": {
   "employees": 1302,
   "exchange": "NYSE",
@@ -206,6 +438,38 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "NOW": {
+  "employees": 29187,
+  "exchange": "NYSE",
+  "industry": "Packaged Software",
+  "sector": "Technology Services",
+  "source": "wikipedia",
+  "summary": "ServiceNow, Inc. is an American software company that supplies cloud computing platforms for the creation and management of automated business workflows."
+ },
+ "NPB": {
+  "employees": 483,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "NREF": {
+  "employees": 0,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "NWBI": {
+  "employees": 2169,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Northwest Bank is a bank headquartered in Warren, Pennsylvania."
  },
  "OEC": {
   "employees": 1639,
@@ -223,6 +487,30 @@
   "source": "wikipedia",
   "summary": "OFG Bancorp, founded in 1964, is the financial holding company for Oriental Bank, located in San Juan, Puerto Rico."
  },
+ "OVBC": {
+  "employees": 269,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "PBAM": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "PEBK": {
+  "employees": 268,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "PFBC": {
   "employees": 324,
   "exchange": "NASDAQ",
@@ -230,6 +518,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Preferred Bank is a California state-chartered bank founded in 1991 to serve the Chinese American community in Southern California."
+ },
+ "PKBK": {
+  "employees": 103,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "QNBC": {
   "employees": 197,
@@ -247,7 +543,23 @@
   "source": "wikipedia",
   "summary": "Quantum Space is a company founded in 2022 that plans to develop a line of spacecraft called Ranger that will operate in geosynchronous and cislunar space."
  },
+ "RBB": {
+  "employees": 369,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "SATA": {
+  "employees": 28,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Strive Asset Management is an American Bitcoin Treasury and investment management firm founded in 2022."
+ },
+ "SATS": {
   "employees": 28,
   "exchange": "NASDAQ",
   "industry": "Financial Conglomerates",
@@ -270,6 +582,30 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Simmons Bank is a bank with operations in Arkansas, Kansas, Missouri, Oklahoma, Tennessee, and Texas."
+ },
+ "SMBC": {
+  "employees": 739,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
+ "SMBK": {
+  "employees": 589,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "SPFI": {
+  "employees": 603,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "SRI": {
   "employees": 4200,
@@ -295,6 +631,22 @@
   "source": "fallback",
   "summary": "Industry: Internet Software/Services (Sector: Technology Services)"
  },
+ "SYBT": {
+  "employees": 1123,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "TCBX": {
+  "employees": 412,
+  "exchange": "NYSE",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
  "TTGT": {
   "employees": 1850,
   "exchange": "NASDAQ",
@@ -303,6 +655,14 @@
   "source": "wikipedia",
   "summary": "TechTarget, Inc. is an American company that offers data-driven marketing services to business-to-business technology vendors."
  },
+ "USCB": {
+  "employees": 205,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "VRRM": {
   "employees": 1901,
   "exchange": "NASDAQ",
@@ -310,6 +670,14 @@
   "sector": "Transportation",
   "source": "fallback",
   "summary": "Industry: Other Transportation (Sector: Transportation)"
+ },
+ "VWAV": {
+  "employees": 12,
+  "exchange": "NASDAQ",
+  "industry": "Packaged Software",
+  "sector": "Technology Services",
+  "source": "fallback",
+  "summary": "Industry: Packaged Software (Sector: Technology Services)"
  },
  "WAFD": {
   "employees": 2014,
@@ -326,5 +694,21 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Investment Managers (Sector: Finance)"
+ },
+ "WSBF": {
+  "employees": 593,
+  "exchange": "NASDAQ",
+  "industry": "Finance/Rental/Leasing",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Finance/Rental/Leasing (Sector: Finance)"
+ },
+ "XIFR": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Alternative Power Generation",
+  "sector": "Utilities",
+  "source": "wikipedia",
+  "summary": "XPLR Infrastructure is a publicly traded subsidiary of NextEra Energy, a Juno Beach, Florida-based renewable energy company."
  }
 }
