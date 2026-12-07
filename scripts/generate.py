@@ -11,6 +11,9 @@ RSI Report (US edition) data generation script
   (risk badges use financial metrics only; no exchange delisting watchlist)
 - Accumulates daily screening results in data/history.json and computes
   the "rebounds" section (2-week tracking from each stock's bottom)
+- Aggregates the tracking records into stats.html ("What happens after
+  RSI falls below 25?"): rebound rates overall and by RSI band / risk
+  badge / chart-shape badge, from completed 2-week tracks only
 
 Standard library only (urllib). Proxy env vars (http_proxy/https_proxy) are
 picked up by urllib automatically, so this runs as-is locally and on
@@ -31,6 +34,7 @@ DATA_DIR = os.path.join(ROOT, "data")
 HISTORY_PATH = os.path.join(DATA_DIR, "history.json")
 OUT_PATH = os.path.join(DATA_DIR, "data.json")
 INDEX_PATH = os.path.join(ROOT, "index.html")
+STATS_PATH = os.path.join(ROOT, "stats.html")
 SITEMAP_PATH = os.path.join(ROOT, "sitemap.xml")
 SITE_URL = "https://godhane.github.io/rsi-report-us/"
 REPORT_DIR = os.path.join(ROOT, "report")
@@ -297,6 +301,301 @@ def attach_rebound_series(rebounds, stocks):
 
 
 # ---------------------------------------------------------------------------
+# Rebound statistics (stats.html)
+# Aggregates every tracked stock's 2-week outcome from history.json.
+# Only completed tracks (report date past the 14-day window end) enter the
+# rates; stocks still being tracked are counted separately. Risk/shape
+# badges are those recorded at the stock's bottom appearance (stored in
+# history entries; early entries are backfilled from the previous report).
+# ---------------------------------------------------------------------------
+RISK_ORDER = ["No major red flags", "Financial caution", "Weak earnings", "Survival risk"]
+SHAPE_ORDER = ["Sharp drop", "Downtrend", "Stabilizing", "Bottoming rebound",
+               "Recovering", "Sideways", "No data"]
+
+
+def load_prev_badges():
+    """Risk/shape labels from the previous data.json, keyed by ticker.
+
+    Used to backfill history entries recorded before badges were stored
+    in history.json, so bottom-time badge breakdowns stay accurate.
+    """
+    if not os.path.exists(OUT_PATH):
+        return {}
+    try:
+        with open(OUT_PATH, encoding="utf-8") as f:
+            prev = json.load(f)
+    except Exception:
+        return {}
+    badges = {}
+    for st in prev.get("stocks", []):
+        badges[st["code"]] = ((st.get("risk") or {}).get("label"),
+                              (st.get("shape") or {}).get("label"))
+    return badges
+
+
+def compute_stats(history, daily_by_code, today):
+    """One record per tracked stock: bottom, window, outcome."""
+    by_code = {}
+    for e in history["entries"]:
+        by_code.setdefault(e["code"], []).append(e)
+    records = []
+    for code, entries in by_code.items():
+        entries.sort(key=lambda x: x["date"])
+        bottom_e = min(entries, key=lambda x: x["close"])
+        bottom_date = date.fromisoformat(bottom_e["date"])
+        bottom = bottom_e["close"]
+        window_end = bottom_date + timedelta(days=14)
+        series = daily_by_code.get(code)
+        if series is None:
+            series = fetch_history(code, "1y", "1d")
+            time.sleep(0.1)
+            daily_by_code[code] = series
+        window = [c for d, c, _ in series
+                  if bottom_date <= date.fromisoformat(d) <= window_end]
+        max_rise = None
+        if window and bottom and bottom > 0:
+            max_rise = (max(window) / bottom - 1) * 100
+        if "shape" in bottom_e:
+            shape = bottom_e.get("shape") or "No data"
+        else:
+            shape = "Not recorded"
+        records.append({
+            "code": code, "name": bottom_e["name"],
+            "bottom_date": bottom_e["date"], "bottom_close": bottom,
+            "bottom_rsi": bottom_e.get("rsi"),
+            "band": band_of(bottom_e["rsi"]) if bottom_e.get("rsi") is not None else "Unknown",
+            "risk": bottom_e.get("risk") or "Not recorded",
+            "shape": shape,
+            "window_end": window_end.isoformat(),
+            "completed": today > window_end,
+            "max_rise_pct": round(max_rise, 1) if max_rise is not None else None,
+            "rebounded": bool(max_rise is not None and max_rise >= 5),
+            "has_data": max_rise is not None,
+        })
+    records.sort(key=lambda r: (r["bottom_date"], r["code"]))
+    return records
+
+
+def _agg(records):
+    done = [r for r in records if r["completed"] and r["has_data"]]
+    n = len(done)
+    reb = sum(1 for r in done if r["rebounded"])
+    return {
+        "completed": n,
+        "rebounded": reb,
+        "rate": round(reb / n * 100, 1) if n else None,
+        "avg": round(sum(r["max_rise_pct"] for r in done) / n, 1) if n else None,
+        "tracking": sum(1 for r in records if not r["completed"]),
+        "nodata": sum(1 for r in records if r["completed"] and not r["has_data"]),
+    }
+
+
+def _stats_table_html(title, rows):
+    """rows: [(group_label, agg_dict), ...]"""
+    parts = [f"<h3>{html.escape(title)}</h3>"]
+    parts.append("<table><thead><tr>"
+                 "<th>Group</th><th class=\"num\">Completed tracks</th>"
+                 "<th class=\"num\">Rebounded ≥5%</th><th class=\"num\">Rebound rate</th>"
+                 "<th class=\"num\">Avg max rise</th><th class=\"num\">Still tracking</th>"
+                 "</tr></thead><tbody>")
+    for label, a in rows:
+        rate = f"{a['rate']:.1f}%" if a["rate"] is not None else "—"
+        avg = f"{a['avg']:+.1f}%" if a["avg"] is not None else "—"
+        parts.append(
+            "<tr>"
+            f"<td>{html.escape(label)}</td>"
+            f"<td class=\"num\">{a['completed']}</td>"
+            f"<td class=\"num\">{a['rebounded']}</td>"
+            f"<td class=\"num\">{rate}</td>"
+            f"<td class=\"num\">{avg}</td>"
+            f"<td class=\"num\">{a['tracking']}</td>"
+            "</tr>")
+    parts.append("</tbody></table>")
+    return parts
+
+
+def _root_page_head(title, description, canonical):
+    """<head> for root-level generated pages (stats.html)."""
+    ga = ga_snippet()
+    ga_block = ga + "\n" if ga else ""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(description)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:title" content="{html.escape(title)}">
+<meta property="og:description" content="{html.escape(description)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{canonical}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Noto+Sans+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261207-2">
+{ga_block}</head>"""
+
+
+def write_stats_page(records, report_date, generated_at, tracking_since):
+    overall = _agg(records)
+    since_en = _en_date(tracking_since) if tracking_since else _en_date(report_date)
+    report_en = _en_date(report_date)
+    n_done, n_reb = overall["completed"], overall["rebounded"]
+
+    if n_done:
+        summary = (
+            f"Of the {n_done} US stocks that completed two-week tracking after appearing "
+            f"at RSI(14) of 25 or below since {since_en}, {n_reb} ({overall['rate']:.1f}%) "
+            f"rebounded 5% or more from their bottom within two weeks. "
+            f"The average maximum rise from the bottom was {overall['avg']:+.1f}%. "
+            f"As of {report_en}, {overall['tracking']} more stocks are still being tracked."
+        )
+    else:
+        first_end = min((r["window_end"] for r in records), default=None)
+        first_end_txt = f" The first tracking windows end on {_en_date(first_end)}." if first_end else ""
+        summary = (
+            f"Tracking began on {since_en}. As of {report_en}, {overall['tracking']} US stocks "
+            f"that appeared at RSI(14) of 25 or below are being tracked for two weeks from "
+            f"their bottom, and none has completed the two-week window yet, so rebound rates "
+            f"are not yet available.{first_end_txt}"
+        )
+
+    if n_done and n_done < 30:
+        sample_note = (
+            f"These rates are based on only {n_done} completed tracks. With such a small "
+            "sample they are preliminary reference values, not stable statistics, and will "
+            "shift as more tracks complete."
+        )
+    elif not n_done:
+        sample_note = (
+            "No track has completed yet, so every rate on this page is still blank. "
+            "The tables below show how many stocks are being tracked in each group; "
+            "rates will appear as the first two-week windows close."
+        )
+    else:
+        sample_note = (
+            f"Rates are based on {n_done} completed tracks. Even so, they describe this "
+            "site's screening universe and period only, and can shift as more tracks complete."
+        )
+
+    band_rows = [(title, _agg([r for r in records if r["band"] == key]))
+                 for key, title in BAND_TITLES]
+    if any(r["band"] == "Unknown" for r in records):
+        band_rows.append(("RSI not recorded", _agg([r for r in records if r["band"] == "Unknown"])))
+    risk_rows = [(label, _agg([r for r in records if r["risk"] == label]))
+                 for label in RISK_ORDER
+                 if any(r["risk"] == label for r in records)]
+    if any(r["risk"] == "Not recorded" for r in records):
+        risk_rows.append(("Not recorded", _agg([r for r in records if r["risk"] == "Not recorded"])))
+    shape_rows = [(label, _agg([r for r in records if r["shape"] == label]))
+                  for label in SHAPE_ORDER
+                  if any(r["shape"] == label for r in records)]
+    if any(r["shape"] == "Not recorded" for r in records):
+        shape_rows.append(("Not recorded", _agg([r for r in records if r["shape"] == "Not recorded"])))
+
+    title = "What Happens After RSI Falls Below 25? (Tracked Results) | RSI Report"
+    desc = ("Tracked outcomes of US stocks screened at RSI(14) of 25 or below: how many "
+            "rebounded 5% or more within two weeks of their bottom, broken down by RSI "
+            "band, risk badge, and chart shape. Measured results, updated daily.")
+    canonical = SITE_URL + "stats.html"
+    gen_str = generated_at.replace("T", " ")[:16]
+
+    parts = [_root_page_head(title, desc, canonical)]
+    parts.append("<body>")
+    parts.append('<header class="site-header">')
+    parts.append("  <h1>RSI Report</h1>")
+    parts.append('  <p class="sub">What happens after RSI falls below 25? — tracked rebound results</p>')
+    parts.append(f'  <p class="meta">Data as of {report_en} / Generated: {gen_str} (ET)</p>')
+    parts.append("</header>")
+    parts.append("<main>")
+    parts.append('<section class="daily-summary">')
+    parts.append("  <h2>Summary</h2>")
+    parts.append(f"  <p>{html.escape(summary)}</p>")
+    parts.append("</section>")
+
+    parts.append('<section class="seo-snapshot">')
+    parts.append("<h2>Rebound rates (completed two-week tracks)</h2>")
+    parts.append(f"<p>{html.escape(sample_note)}</p>")
+    parts.extend(_stats_table_html("Overall", [("All tracked stocks", overall)]))
+    parts.extend(_stats_table_html("By RSI band at the bottom", band_rows))
+    parts.extend(_stats_table_html("By risk badge at the bottom", risk_rows))
+    parts.extend(_stats_table_html("By chart shape at the bottom", shape_rows))
+    if overall["nodata"]:
+        parts.append(f"<p>{overall['nodata']} completed track(s) had no retrievable price "
+                     "history and are excluded from the rates above.</p>")
+    parts.append("</section>")
+
+    completed = [r for r in records if r["completed"]]
+    parts.append('<section class="seo-snapshot">')
+    parts.append("<h2>Completed tracks</h2>")
+    if completed:
+        parts.append("<table><thead><tr>"
+                     "<th>Ticker</th><th>Company</th><th>Bottom date</th>"
+                     "<th class=\"num\">RSI at bottom</th><th class=\"num\">Bottom (USD)</th>"
+                     "<th class=\"num\">Max rise in 2 weeks</th><th>Rebounded ≥5%</th>"
+                     "</tr></thead><tbody>")
+        for r in sorted(completed, key=lambda x: -(x["max_rise_pct"] if x["max_rise_pct"] is not None else -999)):
+            rise = f"{r['max_rise_pct']:+.1f}%" if r["max_rise_pct"] is not None else "No data"
+            parts.append(
+                "<tr>"
+                f"<td>{html.escape(str(r['code']))}</td>"
+                f"<td>{html.escape(str(r['name']))}</td>"
+                f"<td>{_en_date(r['bottom_date'])}</td>"
+                f"<td class=\"num\">{_fmt_num(r['bottom_rsi'], 1)}</td>"
+                f"<td class=\"num\">{_fmt_num(r['bottom_close'], 2)}</td>"
+                f"<td class=\"num\">{rise}</td>"
+                f"<td>{'Yes' if r['rebounded'] else 'No'}</td>"
+                "</tr>")
+        parts.append("</tbody></table>")
+    else:
+        parts.append("<p>No stock has completed its two-week tracking window yet. "
+                     "Completed tracks will be listed here with their maximum rise.</p>")
+    parts.append("</section>")
+
+    parts.append('<section class="article">')
+    parts.append("<h2>How these statistics are computed</h2>")
+    parts.append(
+        "<p>Every stock that appears in a daily report at RSI(14) of 25 or below is tracked "
+        "from its bottom — the lowest close recorded while appearing in reports. The tracking "
+        "window is the 14 calendar days starting on the bottom date. The maximum rise is the "
+        "highest daily close inside that window compared with the bottom close, and a stock "
+        "counts as rebounded when that maximum rise reaches 5% or more. A track is complete "
+        "once the report date has passed the end of its window; stocks still inside their "
+        "window are counted as \"still tracking\" and do not enter the rates. Each stock is "
+        "counted once, at its bottom, even if it appeared on several days.</p>")
+    parts.append(
+        "<p>The RSI band, risk badge, and chart-shape badge in the breakdowns are the values "
+        "recorded at the stock's bottom appearance. Risk badges are rule-based assessments "
+        "from financial metrics only (no exchange delisting watchlist is applied), and chart "
+        "shapes are computed mechanically from daily closes; see the "
+        "<a href=\"about.html\">About &amp; RSI guide</a> for the definitions. "
+        "Price history comes from Yahoo Finance; completed tracks whose history cannot be "
+        "retrieved are excluded from the rates and counted separately above.</p>")
+    parts.append("<h2>Disclaimer</h2>")
+    parts.append(
+        "<p>These are measured past outcomes for this site's screening universe "
+        "(NASDAQ/NYSE/AMEX stocks with a market cap of at least $100 million and a price "
+        "of at least $1). Past rebound rates do not predict or guarantee future results: "
+        "an oversold RSI reading often reflects real business deterioration, and many "
+        "tracked stocks kept falling. This page is for information only and is not "
+        "investment advice or a recommendation to buy or sell any security.</p>")
+    parts.append('<p><a href="index.html">Top page (today\'s report)</a> / '
+                 '<a href="about.html">About &amp; RSI guide</a> / '
+                 '<a href="report/">Past reports (archive)</a></p>')
+    parts.append("</section>")
+    parts.append("</main>")
+    parts.append("</body>")
+    parts.append("</html>")
+    with open(STATS_PATH, "w", encoding="utf-8") as f:
+        f.write("\n".join(parts) + "\n")
+    print(f"  stats.html generated (completed={n_done}, rebounded={n_reb}, tracking={overall['tracking']})")
+    return overall
+
+
+# ---------------------------------------------------------------------------
 # SEO: sitemap.xml generation and a static snapshot embedded in index.html
 # (so search/AI crawlers that do not run JS can still read the stock list)
 # ---------------------------------------------------------------------------
@@ -312,6 +611,7 @@ def write_sitemap(report_date):
     rows = [
         (SITE_URL, report_date, "daily", "1.0"),
         (SITE_URL + "about.html", report_date, "monthly", "0.6"),
+        (SITE_URL + "stats.html", report_date, "daily", "0.7"),
         (SITE_URL + "report/", report_date, "daily", "0.7"),
     ]
     for entry in load_archives():
@@ -649,6 +949,7 @@ def update_archive_index():
 
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
+    prev_badges = load_prev_badges()
     print("Fetching screening results...")
     screened = fetch_screen()
     print(f"  RSI<=25: {len(screened)} stocks")
@@ -692,8 +993,14 @@ def main():
             history["entries"].append({
                 "code": st["code"], "name": st["name"], "date": report_date,
                 "close": st["close"], "rsi": st["rsi"],
+                "risk": (st.get("risk") or {}).get("label"),
+                "shape": (st.get("shape") or {}).get("label"),
             })
             seen.add(key)
+    # Backfill badge labels for entries recorded before they were stored
+    for e in history["entries"]:
+        if "risk" not in e and e["code"] in prev_badges:
+            e["risk"], e["shape"] = prev_badges[e["code"]]
     history["entries"].sort(key=lambda x: (x["date"], x["code"]))
     with open(HISTORY_PATH, "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=1)
@@ -703,20 +1010,34 @@ def main():
 
     summary_text = build_daily_summary(stocks, report_date, history)
 
+    stats_records = compute_stats(history, daily_by_code, today)
+    stats_overall = _agg(stats_records)
+    tracking_since = min((e["date"] for e in history["entries"]), default=report_date)
+
+    generated_at = datetime.now(ET).isoformat(timespec="seconds")
     out = {
-        "generated_at": datetime.now(ET).isoformat(timespec="seconds"),
+        "generated_at": generated_at,
         "report_date": report_date,
         "count": len(stocks),
         "summary": summary_text,
         "stocks": stocks,
         "rebounds": rebounds,
         "tracking_count": tracking_count,
+        "stats_summary": {
+            "since": tracking_since,
+            "completed": stats_overall["completed"],
+            "rebounded": stats_overall["rebounded"],
+            "rebound_rate_pct": stats_overall["rate"],
+            "avg_max_rise_pct": stats_overall["avg"],
+            "tracking": stats_overall["tracking"],
+        },
     }
     with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     write_archive_page(report_date, stocks)
     update_archives(report_date, len(stocks), [st["code"] for st in stocks])
     update_archive_index()
+    write_stats_page(stats_records, report_date, generated_at, tracking_since)
     write_sitemap(report_date)
     update_daily_summary(summary_text)
     update_seo_snapshot(stocks, report_date, out["generated_at"], summary_text)
