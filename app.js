@@ -21,6 +21,18 @@ function fmtChange(c) {
 function fmtPrice(v) {
   return v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function fmtShortDate(iso) {
+  if (!iso) return "";
+  const [, m, d] = iso.split("-").map(Number);
+  return `${MONTHS[m - 1]} ${d}`;
+}
+function rankLine(s) {
+  if (s.isNew) return `<span class="rank-line rank-new"><span class="rank-dot">●</span>New today</span>`;
+  if (s.rankedIn) return `<span class="rank-line">Ranked in ${fmtShortDate(s.rankedIn)} · Day ${s.daysListed || 1}</span>`;
+  return "";
+}
 function niceStep(raw) {
   const p = Math.pow(10, Math.floor(Math.log10(raw)));
   const m = raw / p;
@@ -155,6 +167,29 @@ function drawSpark(canvas, values) {
   ctx.stroke();
 }
 
+function escHtml(v) {
+  return String(v == null ? "" : v)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function profileHtml(s) {
+  const p = s.profile;
+  if (!p || !p.summary) return "";
+  const meta = [];
+  // The industry fallback summary already names the industry/sector,
+  // so the meta line then only adds exchange and headcount.
+  if (p.source !== "fallback") {
+    if (p.industry) meta.push(p.industry);
+    else if (p.sector) meta.push(p.sector);
+  }
+  if (p.exchange) meta.push(p.exchange);
+  if (p.employees) meta.push(`${Number(p.employees).toLocaleString("en-US")} employees`);
+  const metaLine = meta.length
+    ? `<p class="profile-meta">${meta.map(escHtml).join(" · ")}</p>` : "";
+  return `<h4>Company profile</h4><p class="profile-summary">${escHtml(p.summary)}</p>${metaLine}`;
+}
+
 function stockDetail(s) {
   const shape = s.shape
     ? `<h4>Chart shape: ${s.shape.label}</h4><p>5-day change ${s.shape.change5}% / 20-day change ${s.shape.change20}% / rebound from 20-day low ${s.shape.rebound_from_low}%</p>`
@@ -162,7 +197,7 @@ function stockDetail(s) {
   const chart = (s.daily && s.daily.length > 1)
     ? `<div class="tabs"><button class="tab active" data-t="daily">Daily (~6M)</button><button class="tab" data-t="weekly">Weekly (~2Y)</button></div><canvas class="chart"></canvas><p class="stats mono"></p>`
     : "";
-  return `<h4>Risk assessment: ${s.risk.label}</h4><p>${s.risk.basis}</p>${shape}${chart}`;
+  return `${profileHtml(s)}<h4>Risk assessment: ${s.risk.label}</h4><p>${s.risk.basis}</p>${shape}${chart}`;
 }
 
 const RISK_FILTERS = [
@@ -182,7 +217,7 @@ const SHAPE_FILTERS = [
   { value: "Sideways", label: "Sideways", level: "shape" },
 ];
 const RISK_RANK = { "No major red flags": 0, "Financial caution": 1, "Weak earnings": 2, "Survival risk": 3 };
-const SORT_LABELS = { rsi: "RSI", change: "Change %", volume: "Volume", risk: "Risk" };
+const SORT_LABELS = { rsi: "RSI", change: "Change %", volume: "Volume", risk: "Risk", newest: "Newest first", longest: "Longest listed" };
 
 let allData = null;
 const viewState = { risk: "all", shape: "all", sort: "rsi" };
@@ -202,6 +237,22 @@ function sortStocks(list) {
     arr.sort((a, b) => num(b.volume, -1) - num(a.volume, -1) || a.rsi - b.rsi);
   } else if (viewState.sort === "risk") {
     arr.sort((a, b) => (RISK_RANK[a.risk.label] ?? 9) - (RISK_RANK[b.risk.label] ?? 9) || a.rsi - b.rsi);
+  } else if (viewState.sort === "newest") {
+    arr.sort((a, b) => {
+      const da = a.daysListed, db = b.daysListed;
+      if (da == null && db == null) return a.rsi - b.rsi;
+      if (da == null) return 1;
+      if (db == null) return -1;
+      return da - db || a.rsi - b.rsi;
+    });
+  } else if (viewState.sort === "longest") {
+    arr.sort((a, b) => {
+      const da = a.daysListed, db = b.daysListed;
+      if (da == null && db == null) return a.rsi - b.rsi;
+      if (da == null) return 1;
+      if (db == null) return -1;
+      return db - da || a.rsi - b.rsi;
+    });
   } else {
     arr.sort((a, b) => a.rsi - b.rsi);
   }
@@ -285,7 +336,7 @@ function buildStockEl(s) {
   el.innerHTML = `
         <button class="stock-row" aria-expanded="false">
           <span class="code">${s.code}</span>
-          <span class="name">${s.name}</span>
+          <span class="name-wrap"><span class="name">${s.name}</span>${rankLine(s)}</span>
           <span class="badge ${s.risk.level}">${s.risk.label}</span>
           ${shapeBadge}
           <span class="rsi"><small>RSI</small> ${s.rsi}</span>
