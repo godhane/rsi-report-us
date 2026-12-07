@@ -1,0 +1,330 @@
+{
+ "AMSF": {
+  "employees": 370,
+  "exchange": "NASDAQ",
+  "industry": "Property/Casualty Insurance",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Property/Casualty Insurance (Sector: Finance)"
+ },
+ "AUB/PA": {
+  "employees": 3064,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Atlantic Union Bankshares Corporation is a bank holding company based in Richmond, Virginia and is the parent company of Atlantic Union Bank, a regional bank."
+ },
+ "BOKF": {
+  "employees": 5034,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "BOK Financial Corporation — pronounced as letters, \"B-O-K\" — is a financial services holding company headquartered in Tulsa, Oklahoma."
+ },
+ "CENT": {
+  "employees": 5200,
+  "exchange": "NASDAQ",
+  "industry": "Consumer Sundries",
+  "sector": "Consumer Non-Durables",
+  "source": "fallback",
+  "summary": "Industry: Consumer Sundries (Sector: Consumer Non-Durables)"
+ },
+ "CENTA": {
+  "employees": 5200,
+  "exchange": "NASDAQ",
+  "industry": "Consumer Sundries",
+  "sector": "Consumer Non-Durables",
+  "source": "fallback",
+  "summary": "Industry: Consumer Sundries (Sector: Consumer Non-Durables)"
+ },
+ "CIM/PA": {
+  "employees": 423,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "CIM/PB": {
+  "employees": 423,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "CIM/PC": {
+  "employees": 423,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "CIM/PD": {
+  "employees": 423,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "CSIQ": {
+  "employees": 12587,
+  "exchange": "NASDAQ",
+  "industry": "Semiconductors",
+  "sector": "Electronic Technology",
+  "source": "wikipedia",
+  "summary": "Canadian Solar Inc. is a global renewable energy company."
+ },
+ "EGY": {
+  "employees": 281,
+  "exchange": "NYSE",
+  "industry": "Integrated Oil",
+  "sector": "Energy Minerals",
+  "source": "wikipedia",
+  "summary": "VAALCO Energy is a company engaged in hydrocarbon exploration."
+ },
+ "ELRY": {
+  "employees": 2,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Financial Conglomerates (Sector: Finance)"
+ },
+ "FBP": {
+  "employees": 3218,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First BanCorp is a publicly traded financial holding company located in San Juan, Puerto Rico."
+ },
+ "FBRT/PE": {
+  "employees": 223,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "FC": {
+  "employees": 1010,
+  "exchange": "NYSE",
+  "industry": "Miscellaneous Commercial Services",
+  "sector": "Commercial Services",
+  "source": "wikipedia",
+  "summary": "Franklin Covey Co., trading as FranklinCovey and based in Salt Lake City, Utah, is a coaching company that provides training and assessment services in the…"
+ },
+ "FCBC": {
+  "employees": 650,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Community Bankshares, Inc. is a $2.43 billion bank holding company and the parent company of First Community Bank of Bluefield, Virginia, in the United States."
+ },
+ "FRME": {
+  "employees": 2086,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Merchants Corporation is a financial holding company in Central Indiana, headquartered in Muncie, Indiana."
+ },
+ "GSBD": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Investment Trusts/Mutual Funds",
+  "sector": "Miscellaneous",
+  "source": "fallback",
+  "summary": "Industry: Investment Trusts/Mutual Funds (Sector: Miscellaneous)"
+ },
+ "HOV": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Homebuilding",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "Hovnanian Enterprises, Inc. is an American real estate company which is involved in every aspect of marketing homes, including design, construction and sales."
+ },
+ "HOVNP": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Homebuilding",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "Hovnanian Enterprises, Inc. is an American real estate company which is involved in every aspect of marketing homes, including design, construction and sales."
+ },
+ "HWC": {
+  "employees": 3627,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Hancock Whitney Corp. is an American bank holding company headquartered in Gulfport, Mississippi."
+ },
+ "IEP": {
+  "employees": 13547,
+  "exchange": "NASDAQ",
+  "industry": "Oil Refining/Marketing",
+  "sector": "Energy Minerals",
+  "source": "wikipedia",
+  "summary": "Icahn Enterprises L.P. is an American publicly traded master limited partnership and conglomerate headquartered at Milton Tower in Sunny Isles Beach, Florida."
+ },
+ "MDXG": {
+  "employees": 808,
+  "exchange": "NASDAQ",
+  "industry": "Medical Specialties",
+  "sector": "Health Technology",
+  "source": "wikipedia",
+  "summary": "MiMedx is an American biomedical company based in Marietta, Georgia, founded in 2008."
+ },
+ "MFA/PC": {
+  "employees": 307,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "MNSB": {
+  "employees": 171,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "NBHC": {
+  "employees": 1302,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "OEC": {
+  "employees": 1639,
+  "exchange": "NYSE",
+  "industry": "Chemicals: Specialty",
+  "sector": "Process Industries",
+  "source": "fallback",
+  "summary": "Industry: Chemicals: Specialty (Sector: Process Industries)"
+ },
+ "OFG": {
+  "employees": 2185,
+  "exchange": "NYSE",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "OFG Bancorp, founded in 1964, is the financial holding company for Oriental Bank, located in San Juan, Puerto Rico."
+ },
+ "PFBC": {
+  "employees": 324,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Preferred Bank is a California state-chartered bank founded in 1991 to serve the Chinese American community in Southern California."
+ },
+ "QNBC": {
+  "employees": 197,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "QSPC": {
+  "employees": 2,
+  "exchange": "NYSE",
+  "industry": "Aerospace & Defense",
+  "sector": "Electronic Technology",
+  "source": "wikipedia",
+  "summary": "Quantum Space is a company founded in 2022 that plans to develop a line of spacecraft called Ranger that will operate in geosynchronous and cislunar space."
+ },
+ "SATA": {
+  "employees": 28,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Strive Asset Management is an American Bitcoin Treasury and investment management firm founded in 2022."
+ },
+ "SBR": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Investment Trusts/Mutual Funds",
+  "sector": "Miscellaneous",
+  "source": "fallback",
+  "summary": "Industry: Investment Trusts/Mutual Funds (Sector: Miscellaneous)"
+ },
+ "SFNC": {
+  "employees": 2917,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Simmons Bank is a bank with operations in Arkansas, Kansas, Missouri, Oklahoma, Tennessee, and Texas."
+ },
+ "SRI": {
+  "employees": 4200,
+  "exchange": "NYSE",
+  "industry": "Auto Parts: OEM",
+  "sector": "Producer Manufacturing",
+  "source": "fallback",
+  "summary": "Industry: Auto Parts: OEM (Sector: Producer Manufacturing)"
+ },
+ "STRC": {
+  "employees": 1539,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Strategy Inc., stylized as Strategy₿ and formerly known as MicroStrategy, is an American Bitcoin treasury company that also provides business intelligence (BI)…"
+ },
+ "SVIA": {
+  "employees": 5,
+  "exchange": "NASDAQ",
+  "industry": "Internet Software/Services",
+  "sector": "Technology Services",
+  "source": "fallback",
+  "summary": "Industry: Internet Software/Services (Sector: Technology Services)"
+ },
+ "TTGT": {
+  "employees": 1850,
+  "exchange": "NASDAQ",
+  "industry": "Data Processing Services",
+  "sector": "Technology Services",
+  "source": "wikipedia",
+  "summary": "TechTarget, Inc. is an American company that offers data-driven marketing services to business-to-business technology vendors."
+ },
+ "VRRM": {
+  "employees": 1901,
+  "exchange": "NASDAQ",
+  "industry": "Other Transportation",
+  "sector": "Transportation",
+  "source": "fallback",
+  "summary": "Industry: Other Transportation (Sector: Transportation)"
+ },
+ "WAFD": {
+  "employees": 2014,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "WaFd Bank is a regional bank based in Seattle, Washington."
+ },
+ "WHG": {
+  "employees": 148,
+  "exchange": "NYSE",
+  "industry": "Investment Managers",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Investment Managers (Sector: Finance)"
+ }
+}
