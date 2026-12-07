@@ -8,11 +8,74 @@
    "rsi": 18.1
   },
   {
+   "code": "AUB/PA",
+   "name": "Atlantic Union Bankshares Corporation Depositary Shares each representing a 1/400th ownership interest in a share of 6.875% Perpetual Non-Cumulative Preferred S",
+   "date": "2026-12-04",
+   "close": 20.4,
+   "rsi": 22.9
+  },
+  {
+   "code": "BOKF",
+   "name": "BOK Financial Corporation",
+   "date": "2026-12-04",
+   "close": 117.31,
+   "rsi": 22.7
+  },
+  {
+   "code": "CENT",
+   "name": "Central Garden & Pet Company",
+   "date": "2026-12-04",
+   "close": 35.31,
+   "rsi": 21.5
+  },
+  {
+   "code": "CENTA",
+   "name": "Central Garden & Pet Company",
+   "date": "2026-12-04",
+   "close": 31.3,
+   "rsi": 23.6
+  },
+  {
+   "code": "CIM/PA",
+   "name": "Chimera Investment Corporation 8.00% Series A Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-04",
+   "close": 15.4,
+   "rsi": 23.3
+  },
+  {
+   "code": "CIM/PB",
+   "name": "Chimera Investment Corporation 8.00% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-04",
+   "close": 17.87,
+   "rsi": 20.3
+  },
+  {
    "code": "CIM/PC",
    "name": "Chimera Investment Corporation 7.75% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
    "date": "2026-12-04",
    "close": 16.56,
    "rsi": 18.9
+  },
+  {
+   "code": "CIM/PD",
+   "name": "Chimera Investment Corporation 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-04",
+   "close": 17.71,
+   "rsi": 22.9
+  },
+  {
+   "code": "CSIQ",
+   "name": "Canadian Solar Inc.",
+   "date": "2026-12-04",
+   "close": 3.94,
+   "rsi": 24.0
+  },
+  {
+   "code": "EGY",
+   "name": "VAALCO Energy, Inc.",
+   "date": "2026-12-04",
+   "close": 4.41,
+   "rsi": 20.8
   },
   {
    "code": "ELRY",
@@ -22,6 +85,20 @@
    "rsi": 7.1
   },
   {
+   "code": "FBP",
+   "name": "First BanCorp. New",
+   "date": "2026-12-04",
+   "close": 23.13,
+   "rsi": 21.5
+  },
+  {
+   "code": "FBRT/PE",
+   "name": "Franklin BSP Realty Trust, Inc. 7.50% Series E Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-04",
+   "close": 15.37,
+   "rsi": 21.9
+  },
+  {
    "code": "FC",
    "name": "Franklin Covey Company",
    "date": "2026-12-04",
@@ -29,11 +106,67 @@
    "rsi": 18.6
   },
   {
+   "code": "FCBC",
+   "name": "First Community Bankshares, Inc.",
+   "date": "2026-12-04",
+   "close": 42.28,
+   "rsi": 23.7
+  },
+  {
+   "code": "FRME",
+   "name": "First Merchants Corporation",
+   "date": "2026-12-04",
+   "close": 36.55,
+   "rsi": 25.0
+  },
+  {
+   "code": "GSBD",
+   "name": "Goldman Sachs BDC, Inc.",
+   "date": "2026-12-04",
+   "close": 7.37,
+   "rsi": 22.6
+  },
+  {
+   "code": "HOV",
+   "name": "Hovnanian Enterprises, Inc.",
+   "date": "2026-12-04",
+   "close": 67.96,
+   "rsi": 24.3
+  },
+  {
    "code": "HOVNP",
    "name": "Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock",
    "date": "2026-12-04",
    "close": 6.4,
    "rsi": 11.8
+  },
+  {
+   "code": "HWC",
+   "name": "Hancock Whitney Corporation",
+   "date": "2026-12-04",
+   "close": 57.23,
+   "rsi": 21.5
+  },
+  {
+   "code": "IEP",
+   "name": "Icahn Enterprises L.P.",
+   "date": "2026-12-04",
+   "close": 2.33,
+   "rsi": 23.1
+  },
+  {
+   "code": "MDXG",
+   "name": "MiMedx Group, Inc",
+   "date": "2026-12-04",
+   "close": 2.9,
+   "rsi": 24.6
+  },
+  {
+   "code": "MFA/PC",
+   "name": "MFA Financial, Inc. 6.50% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-04",
+   "close": 18.52,
+   "rsi": 23.1
   },
   {
    "code": "MNSB",
@@ -50,6 +183,34 @@
    "rsi": 19.6
   },
   {
+   "code": "OEC",
+   "name": "Orion S.A.",
+   "date": "2026-12-04",
+   "close": 2.58,
+   "rsi": 20.8
+  },
+  {
+   "code": "OFG",
+   "name": "OFG Bancorp",
+   "date": "2026-12-04",
+   "close": 45.67,
+   "rsi": 24.9
+  },
+  {
+   "code": "PFBC",
+   "name": "Preferred Bank",
+   "date": "2026-12-04",
+   "close": 93.32,
+   "rsi": 22.8
+  },
+  {
+   "code": "QNBC",
+   "name": "QNB Corp.",
+   "date": "2026-12-04",
+   "close": 44.2,
+   "rsi": 20.5
+  },
+  {
    "code": "QSPC",
    "name": "Quantum Space, Inc.",
    "date": "2026-12-04",
@@ -57,11 +218,74 @@
    "rsi": 12.9
   },
   {
+   "code": "SATA",
+   "name": "Strive, Inc. - Variable Rate Series A Perpetual Preferred Stock",
+   "date": "2026-12-04",
+   "close": 75.65,
+   "rsi": 21.8
+  },
+  {
+   "code": "SBR",
+   "name": "Sabine Royalty Trust",
+   "date": "2026-12-04",
+   "close": 60.32,
+   "rsi": 23.3
+  },
+  {
+   "code": "SFNC",
+   "name": "Simmons First National Corporation",
+   "date": "2026-12-04",
+   "close": 20.59,
+   "rsi": 23.5
+  },
+  {
    "code": "SRI",
    "name": "Stoneridge, Inc.",
    "date": "2026-12-04",
    "close": 3.72,
    "rsi": 19.4
+  },
+  {
+   "code": "STRC",
+   "name": "Strategy Inc - Variable Rate Series A Perpetual Stretch Preferred Stock",
+   "date": "2026-12-04",
+   "close": 87.06,
+   "rsi": 23.5
+  },
+  {
+   "code": "SVIA",
+   "name": "Silvia, Inc.",
+   "date": "2026-12-04",
+   "close": 1.6,
+   "rsi": 24.9
+  },
+  {
+   "code": "TTGT",
+   "name": "TechTarget, Inc.",
+   "date": "2026-12-04",
+   "close": 1.69,
+   "rsi": 22.1
+  },
+  {
+   "code": "VRRM",
+   "name": "Verra Mobility Corporation",
+   "date": "2026-12-04",
+   "close": 1.36,
+   "rsi": 21.0
+  },
+  {
+   "code": "WAFD",
+   "name": "WaFd, Inc.",
+   "date": "2026-12-04",
+   "close": 25.46,
+   "rsi": 21.5
+  },
+  {
+   "code": "WHG",
+   "name": "Westwood Holdings Group Inc",
+   "date": "2026-12-04",
+   "close": 15.45,
+   "rsi": 23.1
   }
  ]
 }
