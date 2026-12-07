@@ -14,6 +14,16 @@ RSI Report (US edition) data generation script
 - Aggregates the tracking records into stats.html ("What happens after
   RSI falls below 25?"): rebound rates overall and by RSI band / risk
   badge / chart-shape badge, from completed 2-week tracks only
+- Marks each stock with rankedIn (the first date of its current unbroken
+  run in the daily reports), daysListed (length of that run in report
+  days) and isNew (ranked in today), shown as a small line under the
+  stock name: "Ranked in Dec 4 · Day 4", or "New today" for new entries
+- Attaches a short company profile to each stock for the detail panel:
+  a one-sentence summary from English Wikipedia (strict title match
+  against the company name), falling back to an industry/sector line
+  from the scanner when Wikipedia has no matching company article.
+  Profiles are cached in data/profiles.json so each company is fetched
+  only once
 
 Standard library only (urllib). Proxy env vars (http_proxy/https_proxy) are
 picked up by urllib automatically, so this runs as-is locally and on
@@ -25,6 +35,8 @@ import os
 import re
 import sys
 import time
+import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -40,6 +52,7 @@ SITEMAP_PATH = os.path.join(ROOT, "sitemap.xml")
 SITE_URL = "https://godhane.github.io/rsi-report-us/"
 REPORT_DIR = os.path.join(ROOT, "report")
 ARCHIVES_PATH = os.path.join(DATA_DIR, "archives.json")
+PROFILES_PATH = os.path.join(DATA_DIR, "profiles.json")
 
 # Google Analytics 4 measurement ID (e.g. "G-XXXXXXXXXX"). Empty = GA disabled.
 # Put an ID here and re-run to embed the tag on every page.
@@ -68,7 +81,7 @@ TV_COLUMNS = [
     "name", "description", "close", "change", "RSI", "volume",
     "market_cap_basic", "debt_to_equity", "current_ratio",
     "net_income_ttm", "earnings_per_share_diluted_ttm", "return_on_equity",
-    "exchange",
+    "exchange", "sector", "industry", "number_of_employees",
 ]
 
 
@@ -223,6 +236,374 @@ def band_of(rsi):
     if rsi <= 20:
         return "15-20"
     return "20-25"
+
+
+# ---------------------------------------------------------------------------
+# Company profiles (detail panel)
+# A one-sentence summary from English Wikipedia, matched strictly against
+# the company name so an unrelated article is never adopted. When
+# Wikipedia has no matching company article, the summary falls back to an
+# industry/sector line from the scanner. Results are cached per ticker in
+# data/profiles.json; a cached summary is never re-fetched. A transient
+# network failure falls back for that run only and is not cached, so the
+# next run retries Wikipedia.
+# ---------------------------------------------------------------------------
+WIKI_UA = {"User-Agent": "RSIReportUS/1.0 (https://godhane.github.io/rsi-report-us/; daily stock screening report)"}
+_LEGAL_SUFFIXES = {"inc", "corp", "corporation", "company", "co", "ltd", "llc",
+                   "lp", "llp", "plc", "sa", "nv", "ag", "gmbh", "kk", "gk",
+                   "pte", "pty", "bv", "srl", "spa", "ab", "oy", "as"}
+_SENTENCE_ABBREV = {"inc", "corp", "co", "ltd", "u.s", "u.k", "u.s.a", "no",
+                    "dr", "mr", "mrs", "ms", "st", "jr", "sr", "vs", "e.g",
+                    "i.e", "approx", "fig", "gen", "sen", "rep", "gov",
+                    "l.p", "s.a", "n.v", "a.g", "b.v", "s.p.a", "k.k", "g.k",
+                    "p.l.c", "l.l.c"}
+# Single-token company names that are also common words: many unrelated
+# articles can share them, so these need an industry-consistency check
+# on top of the title/subject/keyword guards.
+_GENERIC_SINGLE_TOKENS = {
+    "orion", "strategy", "strive", "preferred", "national", "first",
+    "central", "american", "united", "global", "quantum", "summit",
+    "liberty", "pioneer", "heritage", "premier", "alliance", "capital",
+    "vanguard", "atlas", "titan", "phoenix", "falcon", "eagle", "beacon",
+    "compass", "meridian", "crescent", "vertex", "apex", "zenith", "nova",
+    "river", "stone", "bridge", "harbor", "diamond", "pearl", "ruby",
+    "onyx", "crown", "royal", "imperial", "federal", "republic", "freedom",
+    "victory", "empire", "metro", "urban", "coastal", "western", "eastern",
+    "northern", "southern", "pacific", "atlantic", "alpine", "peak",
+    "crest", "ridge", "valley", "canyon", "sterling", "standard",
+}
+_COMPANY_WORDS = ("company", "companies", "inc.", "corp", "corporation",
+                  "headquartered", "based", "bank", "holding", "manufacturer",
+                  "manufactures", "provider", "provides", "operates", "operator",
+                  "firm", "conglomerate", "insurer", "insurance", "retailer",
+                  "chain", "airline", "pharmaceutical", "biotech", "software",
+                  "developer", "producer", "supplier", "distributor", "utility",
+                  "multinational", "enterprise", "business")
+
+
+class _WikiTransient(Exception):
+    """A Wikipedia request failed transiently (timeout / 5xx); retry next run."""
+
+
+def _wiki_get_json(url):
+    req = urllib.request.Request(url, headers=WIKI_UA)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise _WikiTransient(str(e))
+    except Exception as e:
+        raise _WikiTransient(str(e))
+
+
+def _core_tokens(name):
+    """Name tokens for strict comparison.
+
+    Dots are removed first so dotted abbreviations collapse ("L.P." ->
+    "lp", "S.A." -> "sa") and can be dropped as legal suffixes.
+    Parentheticals and the token "the" are dropped.
+    """
+    n = re.sub(r"\([^)]*\)", " ", (name or "").lower().replace(".", ""))
+    tokens = re.findall(r"[a-z0-9&]+", n)
+    return [t for t in tokens if t not in _LEGAL_SUFFIXES and t != "the"]
+
+
+def _core_name(name):
+    """Space-insensitive core name, so "Franklin Covey Company" matches
+    the article "FranklinCovey"."""
+    return "".join(_core_tokens(name))
+
+
+def _clean_company_name(description):
+    """Company name from the scanner description, minus security descriptors.
+
+    Preferred-share descriptions append terms like "- Depositary Share
+    representing...", "Depositary Shares each representing...", or
+    "7.75% Series C..."; the issuing company is the part before them.
+    TradingView also appends a trailing "New" to renamed securities.
+    """
+    name = (description or "").strip()
+    name = name.split(" - ")[0]
+    name = re.split(r"\s+Depositary\b", name)[0]
+    name = re.split(r"\s+representing\b", name)[0]
+    name = re.split(r"\s+\d+(?:\.\d+)?%\s", name)[0]
+    name = re.sub(r"\s+New$", "", name.strip())
+    return name.strip().rstrip(",.").strip()
+
+
+def _first_sentence(text):
+    """First sentence of a Wikipedia extract (abbreviation-aware), ~160 chars max."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    if not text:
+        return ""
+    sentence = text
+    for m in re.finditer(r"\.\s", text):
+        last = text[:m.start()].rstrip().rsplit(" ", 1)[-1].lower().strip("(),\"'")
+        if last in _SENTENCE_ABBREV or len(last) == 1 or re.fullmatch(r"([a-z]\.)+[a-z]", last):
+            continue
+        sentence = text[:m.start() + 1].strip()
+        break
+    if len(sentence) > 170:
+        sentence = sentence[:160].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return sentence
+
+
+# Tokens that may legitimately follow the company name when it is the
+# subject of the lead sentence ("X Inc. is...", "X, founded in...", "X Bank is...").
+_SUBJECT_CONTINUATIONS = {
+    "is", "was", "are", "were", "inc", "corp", "corporation", "company",
+    "co", "ltd", "llc", "lp", "llp", "plc", "sa", "nv", "formerly",
+    "stylized", "founded", "trading", "pronounced", "also", "known",
+    "bank", "group", "holdings", "bancorp", "trust", "fund",
+}
+
+
+# Trailing name tokens a lead sentence may drop ("MiMedx Group, Inc." ->
+# "MiMedx is..."), so the subject check also tries the name without them.
+_NAME_TAIL_DESCRIPTORS = {"group", "holdings", "bancorp", "bank", "trust",
+                          "fund", "asset", "management", "financial",
+                          "energy", "technologies", "systems", "solutions",
+                          "services", "international"}
+
+
+def _subject_spans(company_name, title):
+    """Token spans a lead sentence may start with to count as company-subject:
+    the company name's core tokens, the same with trailing descriptors
+    dropped, and the article title's core tokens (operating-name articles
+    such as "Simmons Bank" or "Orion Engineered Carbons")."""
+    core = _core_tokens(company_name)
+    spans = []
+    trimmed = list(core)
+    while len(trimmed) > 1 and trimmed[-1] in _NAME_TAIL_DESCRIPTORS:
+        trimmed.pop()
+    for span in (core, trimmed, _core_tokens(title)):
+        if span and span not in spans:
+            spans.append(span)
+    return spans
+
+
+def _sentence_starts_with_company(sentence, company_name, title=""):
+    """(matched, via_title_only) for the lead sentence's subject.
+
+    The sentence must start with one of the subject spans (an optional
+    leading "The" aside), followed by a verb, legal suffix, or generic
+    descriptor. This rejects articles about a company's product
+    ("The Elroy Air Chaparral, developed by...") and look-alike names
+    ("Strategy& is the strategy consulting..."). via_title_only is True
+    when only the article-title span matched (operating-name articles),
+    which _accept_wiki treats as weaker evidence.
+    """
+    text = re.sub(r"\([^)]*\)", " ", (sentence or "").lower().replace(".", ""))
+    tokens = re.findall(r"[a-z0-9&]+", text)
+    if tokens and tokens[0] == "the":
+        tokens = tokens[1:]
+    name_spans = _subject_spans(company_name, "")
+    title_span = _core_tokens(title)
+    ordered = [(span, False) for span in name_spans]
+    if title_span and title_span not in name_spans:
+        ordered.append((title_span, True))
+    for span, via_title in ordered:
+        if tokens[:len(span)] == span:
+            rest = tokens[len(span):]
+            if not rest or rest[0] in _SUBJECT_CONTINUATIONS:
+                return True, via_title
+    return False, False
+
+
+def _title_matches(title, company_name):
+    """True when the article title plausibly names this company.
+
+    Exact core match; one core a prefix/suffix of the other (shorter side
+    at least 4 chars, covering "WaFd Bank" for WaFd and the former-name
+    article "MicroStrategy" for Strategy); or a shared distinctive first
+    token (operating-name articles such as "Simmons Bank"). The subject
+    check in _accept_wiki remains the primary guard against wrong articles.
+    """
+    t, n = _core_name(title), _core_name(company_name)
+    if not t or not n:
+        return False
+    if t == n:
+        return True
+    short, long_ = (t, n) if len(t) <= len(n) else (n, t)
+    if len(short) >= 4 and (long_.startswith(short) or long_.endswith(short)):
+        return True
+    t_toks, n_toks = _core_tokens(title), _core_tokens(company_name)
+    return bool(t_toks and n_toks and t_toks[0] == n_toks[0] and len(t_toks[0]) >= 5)
+
+
+def _industry_keywords(industry, sector):
+    """Keywords a lead sentence should contain for a generic-named company."""
+    toks = set()
+    for text in (industry, sector):
+        for t in re.findall(r"[a-z]+", (text or "").lower()):
+            if t in {"other", "miscellaneous", "services", "service",
+                     "industry", "industries", "and", "of", "major"}:
+                continue
+            toks.add(t[:-1] if len(t) > 3 and t.endswith("s") else t)
+    if toks & {"finance", "financial", "bank", "banking", "insurance"}:
+        toks |= {"financial", "finance", "investment", "bank", "banking",
+                 "capital", "fund", "asset", "treasury", "insurance",
+                 "mortgage", "lending", "securities", "wealth", "credit"}
+    if toks & {"chemical", "process"}:
+        toks |= {"chemical", "specialty", "industrial", "materials",
+                 "manufacturing"}
+    return toks
+
+
+def _accept_wiki(data, company_name, industry=None, sector=None):
+    """Return the one-sentence summary if this article is the company, else None."""
+    if not data or data.get("type") != "standard":
+        return None
+    title = data.get("title") or ""
+    if not _title_matches(title, company_name):
+        return None
+    sentence = _first_sentence(data.get("extract") or "")
+    if not sentence:
+        return None
+    matched, via_title_only = _sentence_starts_with_company(sentence, company_name, title)
+    if not matched:
+        return None
+    low = sentence.lower()
+    if not any(w in low for w in _COMPANY_WORDS):
+        return None
+    core = _core_tokens(company_name)
+    # Weaker-evidence cases need the sentence to agree with the scanner's
+    # industry/sector: a generic one-word name ("Orion" the chemicals
+    # maker vs "Orion Group" the oil trader), or a subject match that
+    # rests only on the article title sharing a single token with the
+    # company name ("Westwood One" the radio network vs Westwood
+    # Holdings Group; "Simmons Bedding" vs Simmons First National).
+    shared = len(set(_core_tokens(title)) & set(core))
+    need_industry = (
+        (len(core) == 1 and core[0] in _GENERIC_SINGLE_TOKENS)
+        or (via_title_only and shared < 2)
+    )
+    if need_industry:
+        keywords = _industry_keywords(industry, sector)
+        sent_toks = {t[:-1] if len(t) > 3 and t.endswith("s") else t
+                     for t in re.findall(r"[a-z]+", low)}
+        if keywords:
+            if not (keywords & sent_toks):
+                return None
+        elif via_title_only and shared < 2:
+            return None
+    return sentence
+
+
+def _wiki_summary(title):
+    url = ("https://en.wikipedia.org/api/rest_v1/page/summary/"
+           + urllib.parse.quote(title.replace(" ", "_"), safe=""))
+    return _wiki_get_json(url)
+
+
+def fetch_wiki_summary(company_name, industry=None, sector=None):
+    """One-sentence Wikipedia summary for a company.
+
+    Returns (sentence_or_None, definitive). definitive=False means a
+    transient failure: fall back for this run but do not cache, so the
+    next run retries. A definitive miss (no matching company article)
+    is safe to cache as a fallback.
+    """
+    cleaned = _clean_company_name(company_name)
+    if not cleaned:
+        return None, True
+    stripped = re.sub(r",?\s+(Inc\.?|Corp\.?|Corporation|Company|Co\.?|Ltd\.?|LLC|L\.P\.?|PLC|S\.A\.?|N\.V\.?|A\.G\.?|B\.V\.?)$",
+                      "", cleaned).strip().rstrip(",.").strip()
+    candidates = [cleaned]
+    if stripped and stripped != cleaned:
+        candidates.append(stripped)
+    if stripped:
+        candidates.append(stripped + " (company)")
+    try:
+        for title in candidates:
+            data = _wiki_summary(title)
+            time.sleep(0.2)
+            sentence = _accept_wiki(data, cleaned, industry, sector)
+            if sentence:
+                return sentence, True
+        # Direct titles missed (404 / disambiguation / wrong article):
+        # search and apply the same strict acceptance to each result.
+        qs = urllib.parse.urlencode({
+            "action": "query", "list": "search",
+            "srsearch": (stripped or cleaned) + " company", "format": "json", "srlimit": 5,
+        })
+        found = _wiki_get_json("https://en.wikipedia.org/w/api.php?" + qs)
+        time.sleep(0.2)
+        for hit in ((found or {}).get("query") or {}).get("search") or []:
+            data = _wiki_summary(hit["title"])
+            time.sleep(0.2)
+            sentence = _accept_wiki(data, cleaned, industry, sector)
+            if sentence:
+                return sentence, True
+        return None, True
+    except _WikiTransient:
+        return None, False
+
+
+def _fallback_summary(sector, industry):
+    if industry and sector:
+        return f"Industry: {industry} (Sector: {sector})"
+    if industry:
+        return f"Industry: {industry}"
+    if sector:
+        return f"Sector: {sector}"
+    return None
+
+
+def load_profiles():
+    if os.path.exists(PROFILES_PATH):
+        try:
+            with open(PROFILES_PATH, encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
+
+
+def attach_profiles(stocks):
+    """Attach st["profile"] to each stock, using/updating the profile cache."""
+    cache = load_profiles()
+    wiki_n = fallback_n = cached_n = transient_n = 0
+    for st in stocks:
+        code = st["code"]
+        sector = st.pop("_sector", None)
+        industry = st.pop("_industry", None)
+        employees_raw = st.pop("_employees", None)
+        employees = int(employees_raw) if employees_raw is not None else None
+        exchange = st.get("exchange")
+
+        entry = cache.get(code)
+        if entry and entry.get("summary"):
+            summary, source = entry["summary"], entry.get("source", "fallback")
+            cached_n += 1
+        else:
+            sentence, definitive = fetch_wiki_summary(st["name"], industry, sector)
+            if sentence:
+                summary, source = sentence, "wikipedia"
+                wiki_n += 1
+            else:
+                summary, source = _fallback_summary(sector, industry), "fallback"
+                fallback_n += 1
+                if not definitive:
+                    transient_n += 1
+            if definitive and summary:
+                entry = {"summary": summary, "source": source}
+                cache[code] = entry
+        if entry is not None:
+            entry.update({"sector": sector, "industry": industry,
+                          "employees": employees, "exchange": exchange})
+        if summary:
+            st["profile"] = {"summary": summary, "source": source,
+                             "sector": sector, "industry": industry,
+                             "employees": employees, "exchange": exchange}
+        else:
+            st["profile"] = None
+    with open(PROFILES_PATH, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=1, sort_keys=True)
+    print(f"  profiles: wikipedia={wiki_n} fallback={fallback_n} "
+          f"cached={cached_n} transient-retry={transient_n}")
 
 
 # ---------------------------------------------------------------------------
@@ -436,7 +817,7 @@ def _root_page_head(title, description, canonical):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Noto+Sans+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207-7">
+<link rel="stylesheet" href="styles.css?v=20261207-9">
 {ga_block}</head>"""
 
 
@@ -667,10 +1048,11 @@ def _band_tables_html(stocks):
             chg_str = f"{chg:+.2f}" if chg is not None else "-"
             risk_label = (st.get("risk") or {}).get("label") or "-"
             shape_label = (st.get("shape") or {}).get("label") or "No data"
+            name_str = html.escape(str(st["name"])) + (" (NEW)" if st.get("isNew") else "")
             parts.append(
                 "<tr>"
                 f"<td>{html.escape(str(st['code']))}</td>"
-                f"<td>{html.escape(str(st['name']))}</td>"
+                f"<td>{name_str}</td>"
                 f"<td class=\"num\">{_fmt_num(st.get('rsi'), 1)}</td>"
                 f"<td class=\"num\">{_fmt_num(st.get('close'), 2)}</td>"
                 f"<td class=\"num\">{chg_str}</td>"
@@ -680,6 +1062,68 @@ def _band_tables_html(stocks):
                 "</tr>")
         parts.append("</tbody></table>")
     return parts
+
+
+def _report_codes_by_date(report_date, history):
+    """Map of report date -> set of tickers, for reports before report_date.
+
+    archives.json codes (each day's final list) take precedence; the daily
+    archive HTML is the next fallback, and history.json entries fill in
+    dates that have no archive record (e.g. before archiving began).
+    Entries for report_date itself (same-day re-run leftovers) are excluded.
+    """
+    by_date = {}
+    for e in load_archives():
+        d = e.get("date")
+        if not d or d >= report_date:
+            continue
+        codes = e.get("codes")
+        if isinstance(codes, list) and codes:
+            by_date[d] = {str(c) for c in codes}
+            continue
+        archive_path = os.path.join(REPORT_DIR, f"{d}.html")
+        if os.path.exists(archive_path):
+            with open(archive_path, encoding="utf-8") as f:
+                found = re.findall(r"<tr><td>([^<]+)</td>", f.read())
+            if found:
+                by_date[d] = set(found)
+    archive_dates = set(by_date)
+    for e in (history or {}).get("entries", []):
+        d = e.get("date")
+        if d and d < report_date and d not in archive_dates:
+            by_date.setdefault(d, set()).add(e["code"])
+    return by_date
+
+
+def assign_ranked_in(stocks, report_date, history):
+    """Set rankedIn / daysListed / isNew on each stock, in place.
+
+    rankedIn is the first date of the stock's current unbroken run in the
+    daily reports: report dates are walked backwards from today while the
+    ticker keeps appearing. daysListed is the length of that run counted
+    in report days (the rank-in day itself is Day 1). isNew marks stocks
+    whose run starts today (daysListed == 1, i.e. they were not in the
+    previous report); on the very first report, with no previous day to
+    compare against, nothing is marked new. Returns the number of new
+    stocks.
+    """
+    by_date = _report_codes_by_date(report_date, history)
+    dates = sorted(by_date) + [report_date]
+    by_date[report_date] = {st["code"] for st in stocks}
+    has_previous = len(dates) > 1
+    for st in stocks:
+        ranked_in = report_date
+        days_listed = 0
+        for d in reversed(dates):
+            if st["code"] in by_date[d]:
+                ranked_in = d
+                days_listed += 1
+            else:
+                break
+        st["rankedIn"] = ranked_in
+        st["daysListed"] = days_listed
+        st["isNew"] = bool(has_previous and days_listed == 1)
+    return sum(1 for st in stocks if st["isNew"])
 
 
 def _previous_report_codes(report_date, history):
@@ -1103,6 +1547,8 @@ def main():
             "band": band_of(s["RSI"]) if s.get("RSI") is not None else "20-25",
             "risk": judge_risk(s),
             "shape": judge_shape(daily_full),
+            "_sector": s.get("sector"), "_industry": s.get("industry"),
+            "_employees": s.get("number_of_employees"),
             "daily": [[d, c, v] for d, c, v in daily],
             "weekly": [[d, c] for d, c, _ in weekly],
         })
@@ -1131,6 +1577,11 @@ def main():
     history["entries"].sort(key=lambda x: (x["date"], x["code"]))
     with open(HISTORY_PATH, "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=1)
+
+    new_count = assign_ranked_in(stocks, report_date, history)
+    print(f"  ranked-in dates assigned ({new_count} new today)")
+
+    attach_profiles(stocks)
 
     rebounds, tracking_count = compute_rebounds(history, daily_by_code, today)
     attach_rebound_series(rebounds, stocks)
