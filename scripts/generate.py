@@ -37,7 +37,7 @@ ARCHIVES_PATH = os.path.join(DATA_DIR, "archives.json")
 
 # Google Analytics 4 measurement ID (e.g. "G-XXXXXXXXXX"). Empty = GA disabled.
 # Put an ID here and re-run to embed the tag on every page.
-GA_ID = ""
+GA_ID = "G-5KGK21FG8X"
 
 
 def ga_snippet():
