@@ -817,7 +817,7 @@ def _root_page_head(title, description, canonical):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Noto+Sans+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207-12">
+<link rel="stylesheet" href="styles.css?v=20261207-13">
 {ga_block}</head>"""
 
 
@@ -967,6 +967,8 @@ def write_stats_page(records, report_date, generated_at, tracking_since):
     parts.append('<p><a href="index.html">Top page (today\'s report)</a> / '
                  '<a href="about.html">About &amp; RSI guide</a> / '
                  '<a href="report/">Past reports (archive)</a></p>')
+    parts.append('<p>Related site: <a href="https://godhane.github.io/rsi-report/">'
+                 'RSI Report Japan (oversold Japanese stocks)</a></p>')
     parts.append("</section>")
     parts.append("</main>")
     parts.append("</body>")
