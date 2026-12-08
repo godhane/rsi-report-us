@@ -7,6 +7,14 @@
   "source": "wikipedia",
   "summary": "AllianceBernstein Holding L.P. (AB) is an American asset-management firm providing investment-management and research services worldwide to institutional…"
  },
+ "ABR/PF": {
+  "employees": 653,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
  "AI": {
   "employees": 764,
   "exchange": "NYSE",
@@ -31,6 +39,30 @@
   "source": "wikipedia",
   "summary": "Amerant Bank is an American bank based in Coral Gables, Florida that is chartered in Florida, with 19 branches in Florida and 55,000 automated teller machines…"
  },
+ "ANDE": {
+  "employees": 2137,
+  "exchange": "NASDAQ",
+  "industry": "Miscellaneous Commercial Services",
+  "sector": "Commercial Services",
+  "source": "wikipedia",
+  "summary": "The Andersons, Inc. is an American agribusiness established in 1947, that began as Andersons Truck Terminal (ATT) in the 1940s for the grain industry…"
+ },
+ "ANNX": {
+  "employees": 96,
+  "exchange": "NASDAQ",
+  "industry": "Pharmaceuticals: Major",
+  "sector": "Health Technology",
+  "source": "fallback",
+  "summary": "Industry: Pharmaceuticals: Major (Sector: Health Technology)"
+ },
+ "ASST": {
+  "employees": 28,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Strive Asset Management is an American Bitcoin Treasury and investment management firm founded in 2022."
+ },
  "AUB/PA": {
   "employees": 3064,
   "exchange": "NYSE",
@@ -47,6 +79,14 @@
   "source": "wikipedia",
   "summary": "Banc of California is an American bank with 80 branches in California, as well as locations in Denver, Colorado, and Durham, North Carolina."
  },
+ "BFC": {
+  "employees": 380,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Bank First, formerly known as Victoria Teachers Mutual Bank, is an Australian financial institution based in the state of Victoria."
+ },
  "BKV": {
   "employees": 452,
   "exchange": "NYSE",
@@ -62,6 +102,14 @@
   "sector": "Consumer Durables",
   "source": "wikipedia",
   "summary": "The Blue Bird Corporation is an American bus manufacturer."
+ },
+ "BOH": {
+  "employees": 1877,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "The Bank of Hawaii Corporation is an American regional commercial bank headquartered in Honolulu, Hawaii."
  },
  "BOKF": {
   "employees": 5034,
@@ -167,6 +215,14 @@
   "source": "wikipedia",
   "summary": "Community Health Systems, Inc. (CHS) is an American Fortune 500 company based in Franklin, Tennessee, United States."
  },
+ "EFSC": {
+  "employees": 1370,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "EGY": {
   "employees": 281,
   "exchange": "NYSE",
@@ -271,6 +327,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "FWDI": {
+  "employees": 60,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Financial Conglomerates (Sector: Finance)"
+ },
  "GDRX": {
   "employees": 697,
   "exchange": "NASDAQ",
@@ -278,6 +342,14 @@
   "sector": "Health Services",
   "source": "wikipedia",
   "summary": "GoodRx Holdings, Inc. is an American healthcare company that operates a telemedicine platform and free-to-use website and mobile app that track prescription…"
+ },
+ "GOOD": {
+  "employees": 75,
+  "exchange": "NASDAQ",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
  },
  "GSBD": {
   "employees": null,
@@ -351,6 +423,14 @@
   "source": "wikipedia",
   "summary": "Hancock Whitney Corp. is an American bank holding company headquartered in Gulfport, Mississippi."
  },
+ "HYNE": {
+  "employees": 61,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
  "IEP": {
   "employees": 13547,
   "exchange": "NASDAQ",
@@ -358,6 +438,14 @@
   "sector": "Energy Minerals",
   "source": "wikipedia",
   "summary": "Icahn Enterprises L.P. is an American publicly traded master limited partnership and conglomerate headquartered at Milton Tower in Sunny Isles Beach, Florida."
+ },
+ "IMUX": {
+  "employees": 92,
+  "exchange": "NASDAQ",
+  "industry": "Pharmaceuticals: Major",
+  "sector": "Health Technology",
+  "source": "fallback",
+  "summary": "Industry: Pharmaceuticals: Major (Sector: Health Technology)"
  },
  "INBK": {
   "employees": 354,
@@ -431,6 +519,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "MVBF": {
+  "employees": 403,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "NBHC": {
   "employees": 1302,
   "exchange": "NYSE",
@@ -438,6 +534,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "NKSH": {
+  "employees": 254,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
  },
  "NOW": {
   "employees": 29187,
@@ -470,6 +574,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Northwest Bank is a bank headquartered in Warren, Pennsylvania."
+ },
+ "NWCL": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Industrial Machinery",
+  "sector": "Producer Manufacturing",
+  "source": "fallback",
+  "summary": "Industry: Industrial Machinery (Sector: Producer Manufacturing)"
  },
  "OEC": {
   "employees": 1639,
@@ -551,6 +663,30 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "RITM/PC": {
+  "employees": 7240,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Rithm Capital Corp. (Rithm) is an American investment management company headquartered in New York that focuses on real estate and alternative investments."
+ },
+ "RITM/PE": {
+  "employees": 7240,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Rithm Capital Corp. (Rithm) is an American investment management company headquartered in New York that focuses on real estate and alternative investments."
+ },
+ "RITM/PF": {
+  "employees": 7240,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Rithm Capital Corp. (Rithm) is an American investment management company headquartered in New York that focuses on real estate and alternative investments."
+ },
  "SATA": {
   "employees": 28,
   "exchange": "NASDAQ",
@@ -616,6 +752,14 @@
   "summary": "Industry: Auto Parts: OEM (Sector: Producer Manufacturing)"
  },
  "STRC": {
+  "employees": 1539,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Strategy Inc., stylized as Strategy₿ and formerly known as MicroStrategy, is an American Bitcoin treasury company that also provides business intelligence (BI)…"
+ },
+ "STRF": {
   "employees": 1539,
   "exchange": "NASDAQ",
   "industry": "Financial Conglomerates",
@@ -702,6 +846,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Finance/Rental/Leasing (Sector: Finance)"
+ },
+ "WTBA": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "XIFR": {
   "employees": null,
