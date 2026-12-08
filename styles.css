@@ -147,7 +147,7 @@ html{scroll-behavior:smooth}
 .showing{color:var(--muted);font-size:13px;margin-left:auto;white-space:nowrap}
 .no-matches{margin-bottom:8px}
 @media (max-width:600px){ .filter-row{flex-direction:column;gap:6px} .filter-label{padding-top:0;min-width:0} .filter-row:last-child{flex-direction:row;flex-wrap:wrap} .showing{margin-left:0} }
-@media (max-width:600px){ .vol{display:none} canvas.chart{height:180px} .site-nav{position:static;max-width:none;justify-content:flex-start;margin-bottom:10px} }
+@media (max-width:600px){ .vol{order:10;flex:1 1 90px;text-align:right;font-size:11px} .caret{order:11} canvas.chart{height:180px} .site-nav{position:static;max-width:none;justify-content:flex-start;margin-bottom:10px} }
 /* --- PC two-column layout (top page only): filters in a sticky left sidebar --- */
 @media (min-width:1024px){
   .page-home .site-header{max-width:1200px;padding-left:12px;padding-right:12px}
