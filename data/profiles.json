@@ -7,9 +7,25 @@
   "source": "wikipedia",
   "summary": "AllianceBernstein Holding L.P. (AB) is an American asset-management firm providing investment-management and research services worldwide to institutional…"
  },
+ "ABCB": {
+  "employees": 2673,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Ameris Bancorp is an American bank holding company headquartered in Atlanta, Georgia."
+ },
  "ABR/PF": {
   "employees": 653,
   "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "ADAML": {
+  "employees": 221,
+  "exchange": "NASDAQ",
   "industry": "Real Estate Investment Trusts",
   "sector": "Finance",
   "source": "fallback",
@@ -63,6 +79,14 @@
   "source": "wikipedia",
   "summary": "Strive Asset Management is an American Bitcoin Treasury and investment management firm founded in 2022."
  },
+ "ATLCP": {
+  "employees": 576,
+  "exchange": "NASDAQ",
+  "industry": "Finance/Rental/Leasing",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Finance/Rental/Leasing (Sector: Finance)"
+ },
  "AUB/PA": {
   "employees": 3064,
   "exchange": "NYSE",
@@ -86,6 +110,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Bank First, formerly known as Victoria Teachers Mutual Bank, is an Australian financial institution based in the state of Victoria."
+ },
+ "BFH/PB": {
+  "employees": 6000,
+  "exchange": "NYSE",
+  "industry": "Finance/Rental/Leasing",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Bread Financial Holdings, Inc. is an American publicly traded provider of private label credit cards, coalition loyalty programs, and direct marketing, derived…"
  },
  "BKV": {
   "employees": 452,
@@ -119,6 +151,22 @@
   "source": "wikipedia",
   "summary": "BOK Financial Corporation — pronounced as letters, \"B-O-K\" — is a financial services holding company headquartered in Tulsa, Oklahoma."
  },
+ "BPOP": {
+  "employees": 9238,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Popular Holdings Limited, more commonly known as just Popular or colloquially as the Popular Bookstore, is a Singaporean multinational bookstore chain."
+ },
+ "BRBS": {
+  "employees": 302,
+  "exchange": "AMEX",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
+ },
  "CAL": {
   "employees": 10000,
   "exchange": "NYSE",
@@ -150,6 +198,14 @@
   "sector": "Consumer Non-Durables",
   "source": "fallback",
   "summary": "Industry: Consumer Sundries (Sector: Consumer Non-Durables)"
+ },
+ "CFR": {
+  "employees": 6008,
+  "exchange": "AMEX",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "CHMG": {
   "employees": 348,
@@ -215,6 +271,14 @@
   "source": "wikipedia",
   "summary": "Community Health Systems, Inc. (CHS) is an American Fortune 500 company based in Franklin, Tennessee, United States."
  },
+ "DCOM": {
+  "employees": 902,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "EFSC": {
   "employees": 1370,
   "exchange": "NASDAQ",
@@ -222,6 +286,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "EFSI": {
+  "employees": 254,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Eagle Investment Systems is an American global provider of financial services technology and a subsidiary of BNY Mellon."
  },
  "EGY": {
   "employees": 281,
@@ -255,6 +327,14 @@
   "source": "wikipedia",
   "summary": "Equity Bank is a $7.6 billion community bank with more than 80 locations across Kansas, Missouri, Oklahoma, Nebraska and Arkansas."
  },
+ "FBK": {
+  "employees": 1594,
+  "exchange": "NYSE",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
+ },
  "FBP": {
   "employees": 3218,
   "exchange": "NYSE",
@@ -286,6 +366,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "First Community Bankshares, Inc. is a $2.43 billion bank holding company and the parent company of First Community Bank of Bluefield, Virginia, in the United States."
+ },
+ "FCF": {
+  "employees": 1522,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Trust is an American financial services firm based in Wheaton, Illinois."
  },
  "FFBC": {
   "employees": 2199,
@@ -351,6 +439,14 @@
   "source": "fallback",
   "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
  },
+ "GSBC": {
+  "employees": 1075,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "GSBD": {
   "employees": null,
   "exchange": "NYSE",
@@ -382,6 +478,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "HOMB": {
+  "employees": 2543,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Home BancShares, Inc., operating as Centennial Bank, is a bank holding company based in Conway, Arkansas."
  },
  "HOPE": {
   "employees": 1434,
@@ -479,6 +583,22 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "LOVI": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Financial Conglomerates (Sector: Finance)"
+ },
+ "MAMA": {
+  "employees": 581,
+  "exchange": "NASDAQ",
+  "industry": "Food: Meat/Fish/Dairy",
+  "sector": "Consumer Non-Durables",
+  "source": "fallback",
+  "summary": "Industry: Food: Meat/Fish/Dairy (Sector: Consumer Non-Durables)"
+ },
  "MCY": {
   "employees": 4300,
   "exchange": "NYSE",
@@ -505,6 +625,14 @@
  },
  "MNSB": {
   "employees": 171,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "MPB": {
+  "employees": 723,
   "exchange": "NASDAQ",
   "industry": "Regional Banks",
   "sector": "Finance",
@@ -623,6 +751,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "PEBO": {
+  "employees": 1454,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "PFBC": {
   "employees": 324,
   "exchange": "NASDAQ",
@@ -631,6 +767,22 @@
   "source": "wikipedia",
   "summary": "Preferred Bank is a California state-chartered bank founded in 1991 to serve the Chinese American community in Southern California."
  },
+ "PFS": {
+  "employees": 1866,
+  "exchange": "NYSE",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Provident Financial Services, Inc. is the holding company for Provident Bank."
+ },
+ "PGC": {
+  "employees": 682,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "PKBK": {
   "employees": 103,
   "exchange": "NASDAQ",
@@ -638,6 +790,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "PRZO": {
+  "employees": 22,
+  "exchange": "NASDAQ",
+  "industry": "Electronic Equipment/Instruments",
+  "sector": "Electronic Technology",
+  "source": "fallback",
+  "summary": "Industry: Electronic Equipment/Instruments (Sector: Electronic Technology)"
  },
  "QNBC": {
   "employees": 197,
@@ -686,6 +846,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Rithm Capital Corp. (Rithm) is an American investment management company headquartered in New York that focuses on real estate and alternative investments."
+ },
+ "RMBI": {
+  "employees": 180,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
  },
  "SATA": {
   "employees": 28,
@@ -751,6 +919,14 @@
   "source": "fallback",
   "summary": "Industry: Auto Parts: OEM (Sector: Producer Manufacturing)"
  },
+ "SSB": {
+  "employees": 6190,
+  "exchange": "NYSE",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "SouthState Bank, based in Winter Haven, Florida, is an American bank and a subsidiary of SouthState Corporation, a bank holding company."
+ },
  "STRC": {
   "employees": 1539,
   "exchange": "NASDAQ",
@@ -799,6 +975,22 @@
   "source": "wikipedia",
   "summary": "TechTarget, Inc. is an American company that offers data-driven marketing services to business-to-business technology vendors."
  },
+ "UBSI": {
+  "employees": 2694,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "United Bankshares, Inc. is a bank holding company dual-headquartered in Charleston, West Virginia and Fairfax, Virginia with operations in West Virginia…"
+ },
+ "UCB": {
+  "employees": 3070,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "United Fidelity Bank was an American regional bank headquartered in Evansville, Indiana."
+ },
  "USCB": {
   "employees": 205,
   "exchange": "NASDAQ",
@@ -839,6 +1031,14 @@
   "source": "fallback",
   "summary": "Industry: Investment Managers (Sector: Finance)"
  },
+ "WSBC": {
+  "employees": 2969,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "WesBanco, Inc., is a bank holding company headquartered in Wheeling, West Virginia, United States."
+ },
  "WSBF": {
   "employees": 593,
   "exchange": "NASDAQ",
@@ -862,5 +1062,13 @@
   "sector": "Utilities",
   "source": "wikipedia",
   "summary": "XPLR Infrastructure is a publicly traded subsidiary of NextEra Energy, a Juno Beach, Florida-based renewable energy company."
+ },
+ "ZOAR": {
+  "employees": 8,
+  "exchange": "AMEX",
+  "industry": "Electronic Equipment/Instruments",
+  "sector": "Electronic Technology",
+  "source": "fallback",
+  "summary": "Industry: Electronic Equipment/Instruments (Sector: Electronic Technology)"
  }
 }
