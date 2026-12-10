@@ -2636,6 +2636,906 @@
    "rsi": 7.9,
    "risk": "Financial caution",
    "shape": null
+  },
+  {
+   "code": "AB",
+   "name": "AllianceBernstein Holding L.P.",
+   "date": "2026-12-10",
+   "close": 28.86,
+   "rsi": 17.6,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "ABCB",
+   "name": "Ameris Bancorp",
+   "date": "2026-12-10",
+   "close": 72.99,
+   "rsi": 21.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "ABR/PF",
+   "name": "Arbor Realty Trust 6.25% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, Liquidation Preference $25.00 per share",
+   "date": "2026-12-10",
+   "close": 6.57,
+   "rsi": 21.8,
+   "risk": "Weak earnings",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "AI",
+   "name": "C3.ai, Inc.",
+   "date": "2026-12-10",
+   "close": 5.28,
+   "rsi": 21.1,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "AMSF",
+   "name": "AMERISAFE, Inc.",
+   "date": "2026-12-10",
+   "close": 16.92,
+   "rsi": 14.0,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "AMTB",
+   "name": "Amerant Bancorp Inc.",
+   "date": "2026-12-10",
+   "close": 25.87,
+   "rsi": 20.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "ASB",
+   "name": "Associated Banc-Corp",
+   "date": "2026-12-10",
+   "close": 26.57,
+   "rsi": 22.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "ATLO",
+   "name": "Ames National Corporation",
+   "date": "2026-12-10",
+   "close": 29.85,
+   "rsi": 21.8,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "AUB",
+   "name": "Atlantic Union Bankshares Corporation",
+   "date": "2026-12-10",
+   "close": 33.44,
+   "rsi": 21.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "AUB/PA",
+   "name": "Atlantic Union Bankshares Corporation Depositary Shares each representing a 1/400th ownership interest in a share of 6.875% Perpetual Non-Cumulative Preferred S",
+   "date": "2026-12-10",
+   "close": 19.99,
+   "rsi": 18.4,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BFC",
+   "name": "Bank First Corporation",
+   "date": "2026-12-10",
+   "close": 129.38,
+   "rsi": 20.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BFH/PB",
+   "name": "Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of 8.875% Fixed Rate Reset Non-Cumulative Perpetual Preferred S",
+   "date": "2026-12-10",
+   "close": 19.45,
+   "rsi": 18.9,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BKV",
+   "name": "BKV Corporation",
+   "date": "2026-12-10",
+   "close": 10.99,
+   "rsi": 17.8,
+   "risk": "No major red flags",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "BOH",
+   "name": "Bank of Hawaii Corporation",
+   "date": "2026-12-10",
+   "close": 60.76,
+   "rsi": 20.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BOKF",
+   "name": "BOK Financial Corporation",
+   "date": "2026-12-10",
+   "close": 111.78,
+   "rsi": 16.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BPOP",
+   "name": "Popular, Inc.",
+   "date": "2026-12-10",
+   "close": 136.42,
+   "rsi": 21.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BRBS",
+   "name": "Blue Ridge Bankshares, Inc.",
+   "date": "2026-12-10",
+   "close": 3.53,
+   "rsi": 20.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "CAPL",
+   "name": "CrossAmerica Partners LP",
+   "date": "2026-12-10",
+   "close": 16.75,
+   "rsi": 18.9,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "CBSH",
+   "name": "Commerce Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 47.12,
+   "rsi": 22.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "CCNE",
+   "name": "CNB Financial Corporation",
+   "date": "2026-12-10",
+   "close": 31.02,
+   "rsi": 20.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "CENT",
+   "name": "Central Garden & Pet Company",
+   "date": "2026-12-10",
+   "close": 34.51,
+   "rsi": 21.7,
+   "risk": "No major red flags",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "CFR",
+   "name": "Cullen/Frost Bankers, Inc.",
+   "date": "2026-12-10",
+   "close": 128.64,
+   "rsi": 19.4,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "CHMG",
+   "name": "Chemung Financial Corp",
+   "date": "2026-12-10",
+   "close": 72.765,
+   "rsi": 21.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "CIM/PB",
+   "name": "Chimera Investment Corporation 8.00% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-10",
+   "close": 17.55,
+   "rsi": 19.0,
+   "risk": "Weak earnings",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "CIM/PD",
+   "name": "Chimera Investment Corporation 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-10",
+   "close": 17.48,
+   "rsi": 20.8,
+   "risk": "Weak earnings",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "CIVB",
+   "name": "Civista Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 25.24,
+   "rsi": 22.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "COLB",
+   "name": "Columbia Banking System, Inc.",
+   "date": "2026-12-10",
+   "close": 26.24,
+   "rsi": 22.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "CVI",
+   "name": "CVR Energy Inc.",
+   "date": "2026-12-10",
+   "close": 28.77,
+   "rsi": 22.5,
+   "risk": "No major red flags",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "DCOM",
+   "name": "Dime Commercial Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 34.93,
+   "rsi": 19.8,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "EFSC",
+   "name": "Enterprise Financial Services Corporation",
+   "date": "2026-12-10",
+   "close": 54.55,
+   "rsi": 21.8,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "EFSI",
+   "name": "Eagle Financial Services Inc",
+   "date": "2026-12-10",
+   "close": 41.84,
+   "rsi": 21.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FBK",
+   "name": "FB Financial Corporation",
+   "date": "2026-12-10",
+   "close": 46.97,
+   "rsi": 21.7,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FBP",
+   "name": "First BanCorp. New",
+   "date": "2026-12-10",
+   "close": 22.38,
+   "rsi": 16.8,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FC",
+   "name": "Franklin Covey Company",
+   "date": "2026-12-10",
+   "close": 11.8,
+   "rsi": 21.7,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FCBC",
+   "name": "First Community Bankshares, Inc.",
+   "date": "2026-12-10",
+   "close": 39.92,
+   "rsi": 15.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FCF",
+   "name": "First",
+   "date": "2026-12-10",
+   "close": 18.59,
+   "rsi": 20.4,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FFBC",
+   "name": "First Financial Bancorp.",
+   "date": "2026-12-10",
+   "close": 28.14,
+   "rsi": 20.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FFIN",
+   "name": "First Financial Bankshares, Inc.",
+   "date": "2026-12-10",
+   "close": 26.845,
+   "rsi": 18.7,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FMBH",
+   "name": "First Mid Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 44.91,
+   "rsi": 22.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FMNB",
+   "name": "Farmers National Banc Corp.",
+   "date": "2026-12-10",
+   "close": 13.58,
+   "rsi": 21.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FNWD",
+   "name": "Finward Bancorp",
+   "date": "2026-12-10",
+   "close": 38.01,
+   "rsi": 22.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FRME",
+   "name": "First Merchants Corporation",
+   "date": "2026-12-10",
+   "close": 35.09,
+   "rsi": 20.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "FULT",
+   "name": "Fulton Financial Corporation",
+   "date": "2026-12-10",
+   "close": 20.68,
+   "rsi": 22.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "GABC",
+   "name": "German American Bancorp, Inc.",
+   "date": "2026-12-10",
+   "close": 44.51,
+   "rsi": 21.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "GDRX",
+   "name": "GoodRx Holdings, Inc.",
+   "date": "2026-12-10",
+   "close": 1.95,
+   "rsi": 21.6,
+   "risk": "No major red flags",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "GSBC",
+   "name": "Great Southern Bancorp, Inc.",
+   "date": "2026-12-10",
+   "close": 72,
+   "rsi": 22.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "HOMB",
+   "name": "Home BancShares, Inc.",
+   "date": "2026-12-10",
+   "close": 26.65,
+   "rsi": 21.0,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "HOPE",
+   "name": "Hope Bancorp, Inc.",
+   "date": "2026-12-10",
+   "close": 10.995,
+   "rsi": 18.8,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "HOVNP",
+   "name": "Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock",
+   "date": "2026-12-10",
+   "close": 6.05,
+   "rsi": 12.4,
+   "risk": "No major red flags",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "HTB",
+   "name": "HomeTrust Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 41.1,
+   "rsi": 16.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "HWC",
+   "name": "Hancock Whitney Corporation",
+   "date": "2026-12-10",
+   "close": 53.82,
+   "rsi": 16.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "ISTR",
+   "name": "Investar Holding Corporation",
+   "date": "2026-12-10",
+   "close": 24.92,
+   "rsi": 20.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "JILL",
+   "name": "J. Jill, Inc.",
+   "date": "2026-12-10",
+   "close": 11.96,
+   "rsi": 14.8,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "KRNY",
+   "name": "Kearny Financial",
+   "date": "2026-12-10",
+   "close": 8.02,
+   "rsi": 21.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "LOB",
+   "name": "Live Oak Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 28.88,
+   "rsi": 20.1,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "LOB/PB",
+   "name": "Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non-Cumulative Perpetual Preferred Sto",
+   "date": "2026-12-10",
+   "close": 20.5,
+   "rsi": 18.0,
+   "risk": "No major red flags",
+   "shape": null
+  },
+  {
+   "code": "LOVE",
+   "name": "The Lovesac Company",
+   "date": "2026-12-10",
+   "close": 5.83,
+   "rsi": 13.6,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "LOVI",
+   "name": "Live Oak Acquisition Corp. VI",
+   "date": "2026-12-10",
+   "close": 9.8,
+   "rsi": 21.6,
+   "risk": "Financial caution",
+   "shape": null
+  },
+  {
+   "code": "MAMA",
+   "name": "Mama's Creations, Inc.",
+   "date": "2026-12-10",
+   "close": 8.47,
+   "rsi": 22.2,
+   "risk": "No major red flags",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "MDXG",
+   "name": "MiMedx Group, Inc",
+   "date": "2026-12-10",
+   "close": 2.79,
+   "rsi": 21.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "MED",
+   "name": "MEDIFAST INC",
+   "date": "2026-12-10",
+   "close": 10.19,
+   "rsi": 22.3,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "MNSB",
+   "name": "MainStreet Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 16.8,
+   "rsi": 12.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "MPB",
+   "name": "Mid Penn Bancorp",
+   "date": "2026-12-10",
+   "close": 31.02,
+   "rsi": 20.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "MVBF",
+   "name": "MVB Financial Corp.",
+   "date": "2026-12-10",
+   "close": 21.04,
+   "rsi": 21.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "NBHC",
+   "name": "National Bank Holdings Corporation",
+   "date": "2026-12-10",
+   "close": 30.12,
+   "rsi": 13.9,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "NBTB",
+   "name": "NBT Bancorp Inc.",
+   "date": "2026-12-10",
+   "close": 46.57,
+   "rsi": 22.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "NKSH",
+   "name": "National Bankshares, Inc.",
+   "date": "2026-12-10",
+   "close": 34.56,
+   "rsi": 21.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "NWBI",
+   "name": "Northwest Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 13.35,
+   "rsi": 20.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "NWCL",
+   "name": "newcleo plc",
+   "date": "2026-12-10",
+   "close": 2.17,
+   "rsi": 22.1,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "OFG",
+   "name": "OFG Bancorp",
+   "date": "2026-12-10",
+   "close": 44.59,
+   "rsi": 20.7,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "OSBC",
+   "name": "Old Second Bancorp, Inc.",
+   "date": "2026-12-10",
+   "close": 22.31,
+   "rsi": 22.5,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "PEBO",
+   "name": "Peoples Bancorp Inc.",
+   "date": "2026-12-10",
+   "close": 34.15,
+   "rsi": 21.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "PFBC",
+   "name": "Preferred Bank",
+   "date": "2026-12-10",
+   "close": 89.79,
+   "rsi": 18.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "PFS",
+   "name": "Provident Financial Services, Inc",
+   "date": "2026-12-10",
+   "close": 19.88,
+   "rsi": 20.7,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "PGC",
+   "name": "Peapack-Gladstone Financial Corporation",
+   "date": "2026-12-10",
+   "close": 39.76,
+   "rsi": 22.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "PKBK",
+   "name": "Parke Bancorp, Inc.",
+   "date": "2026-12-10",
+   "close": 28.73,
+   "rsi": 19.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "PROV",
+   "name": "Provident Financial Holdings, Inc.",
+   "date": "2026-12-10",
+   "close": 17.32,
+   "rsi": 21.8,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "QNBC",
+   "name": "QNB Corp.",
+   "date": "2026-12-10",
+   "close": 42.78,
+   "rsi": 21.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "QSPC",
+   "name": "Quantum Space, Inc.",
+   "date": "2026-12-10",
+   "close": 4.5,
+   "rsi": 21.9,
+   "risk": "Financial caution",
+   "shape": null
+  },
+  {
+   "code": "RMBI",
+   "name": "Richmond Mutual Bancorporation, Inc.",
+   "date": "2026-12-10",
+   "close": 14.26,
+   "rsi": 21.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "SBCF",
+   "name": "Seacoast Banking Corporation of Florida",
+   "date": "2026-12-10",
+   "close": 28.935,
+   "rsi": 22.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "SFNC",
+   "name": "Simmons First National Corporation",
+   "date": "2026-12-10",
+   "close": 18.97,
+   "rsi": 14.8,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "SMBC",
+   "name": "Southern Missouri Bancorp, Inc.",
+   "date": "2026-12-10",
+   "close": 61.79,
+   "rsi": 19.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "SMBK",
+   "name": "SmartFinancial, Inc.",
+   "date": "2026-12-10",
+   "close": 41.38,
+   "rsi": 19.6,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "SPFI",
+   "name": "South Plains Financial, Inc.",
+   "date": "2026-12-10",
+   "close": 37.76,
+   "rsi": 21.4,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "SSB",
+   "name": "SouthState Bank Corporation",
+   "date": "2026-12-10",
+   "close": 90.83,
+   "rsi": 20.7,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "SYBT",
+   "name": "Stock Yards Bancorp, Inc.",
+   "date": "2026-12-10",
+   "close": 68.33,
+   "rsi": 20.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "TCBX",
+   "name": "Third Coast Bancshares, Inc.",
+   "date": "2026-12-10",
+   "close": 33.94,
+   "rsi": 20.0,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "TFIN",
+   "name": "Triumph Financial, Inc.",
+   "date": "2026-12-10",
+   "close": 49.11,
+   "rsi": 22.6,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "TRLN",
+   "name": "Treeline Biosciences, Inc.",
+   "date": "2026-12-10",
+   "close": 26.52,
+   "rsi": 19.1,
+   "risk": "Weak earnings",
+   "shape": "Recovering"
+  },
+  {
+   "code": "UBSI",
+   "name": "United Bankshares, Inc.",
+   "date": "2026-12-10",
+   "close": 42.58,
+   "rsi": 20.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "UCB",
+   "name": "United Community Banks, Inc.",
+   "date": "2026-12-10",
+   "close": 31.67,
+   "rsi": 20.0,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "USCB",
+   "name": "USCB Financial Holdings, Inc.",
+   "date": "2026-12-10",
+   "close": 17.74,
+   "rsi": 18.8,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "WAFD",
+   "name": "WaFd, Inc.",
+   "date": "2026-12-10",
+   "close": 24.675,
+   "rsi": 19.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "WHG",
+   "name": "Westwood Holdings Group Inc",
+   "date": "2026-12-10",
+   "close": 13.2,
+   "rsi": 13.7,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "WHR/PA",
+   "name": "Whirlpool Corporation Depositary Shares, each representing a 1/20th interest in a share of 8.50% Series A Mandatory Convertible Preferred Stock",
+   "date": "2026-12-10",
+   "close": 19.04,
+   "rsi": 22.5,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "WSBC",
+   "name": "WesBanco, Inc.",
+   "date": "2026-12-10",
+   "close": 33.16,
+   "rsi": 21.8,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "WTBA",
+   "name": "West Bancorporation",
+   "date": "2026-12-10",
+   "close": 26.38,
+   "rsi": 21.7,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "XIFR",
+   "name": "XPLR Infrastructure, LP",
+   "date": "2026-12-10",
+   "close": 5.61,
+   "rsi": 19.0,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "ZOAR",
+   "name": "Zoar Limited",
+   "date": "2026-12-10",
+   "close": 2.58,
+   "rsi": 10.4,
+   "risk": "Financial caution",
+   "shape": null
   }
  ]
 }

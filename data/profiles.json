@@ -71,6 +71,14 @@
   "source": "fallback",
   "summary": "Industry: Pharmaceuticals: Major (Sector: Health Technology)"
  },
+ "ASB": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Associated Banc-Corp is a U.S. regional bank holding company providing retail banking, commercial banking, commercial real estate lending, private banking and…"
+ },
  "ASST": {
   "employees": 28,
   "exchange": "NASDAQ",
@@ -86,6 +94,22 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Finance/Rental/Leasing (Sector: Finance)"
+ },
+ "ATLO": {
+  "employees": 260,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "AUB": {
+  "employees": 3064,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Atlantic Union Bankshares Corporation is a bank holding company based in Richmond, Virginia and is the parent company of Atlantic Union Bank, a regional bank."
  },
  "AUB/PA": {
   "employees": 3064,
@@ -175,6 +199,22 @@
   "source": "wikipedia",
   "summary": "Caleres Inc. is an American footwear company that owns and operates a variety of footwear brands."
  },
+ "CAPL": {
+  "employees": 3047,
+  "exchange": "NYSE",
+  "industry": "Wholesale Distributors",
+  "sector": "Distribution Services",
+  "source": "fallback",
+  "summary": "Industry: Wholesale Distributors (Sector: Distribution Services)"
+ },
+ "CBSH": {
+  "employees": 4667,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Commerce Bancshares, Inc. is a regional bank holding company headquartered in Missouri, with principal offices in Kansas City and St. Louis."
+ },
  "CCNE": {
   "employees": 950,
   "exchange": "NASDAQ",
@@ -246,6 +286,22 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "CIVB": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "COLB": {
+  "employees": 6005,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Columbia Bank is a bank based in Portland, Oregon."
  },
  "CSIQ": {
   "employees": 12587,
@@ -391,6 +447,14 @@
   "source": "wikipedia",
   "summary": "First Financial Bank is a regional bank operated by First Financial Corporation and based in Terre Haute, Indiana."
  },
+ "FMBH": {
+  "employees": 1170,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Commerce Bancshares Inc. was a banking company whose main subsidiary, National Bank of Commerce (NBC), was the largest bank in Lincoln, Nebraska."
+ },
  "FMNB": {
   "employees": 706,
   "exchange": "NASDAQ",
@@ -398,6 +462,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Major Banks (Sector: Finance)"
+ },
+ "FNWD": {
+  "employees": 318,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Savings Banks (Sector: Finance)"
  },
  "FRME": {
   "employees": 2086,
@@ -415,6 +487,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "FULT": {
+  "employees": 3400,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Fulton Financial Corporation is an American regional financial services holding company, headquartered in Lancaster, Pennsylvania."
+ },
  "FWDI": {
   "employees": 60,
   "exchange": "NASDAQ",
@@ -422,6 +502,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Financial Conglomerates (Sector: Finance)"
+ },
+ "GABC": {
+  "employees": 984,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "GDRX": {
   "employees": 697,
@@ -575,6 +663,22 @@
   "source": "fallback",
   "summary": "Industry: Apparel/Footwear Retail (Sector: Retail Trade)"
  },
+ "KRNY": {
+  "employees": 502,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
+ "LOB": {
+  "employees": 1027,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "LOB/PB": {
   "employees": 1027,
   "exchange": "NYSE",
@@ -582,6 +686,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "LOVE": {
+  "employees": 1900,
+  "exchange": "NASDAQ",
+  "industry": "Home Furnishings",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "The Lovesac Company is an American furniture retailer, specializing in a patented modular furniture system called Sactionals."
  },
  "LOVI": {
   "employees": null,
@@ -614,6 +726,14 @@
   "sector": "Health Technology",
   "source": "wikipedia",
   "summary": "MiMedx is an American biomedical company based in Marietta, Georgia, founded in 2008."
+ },
+ "MED": {
+  "employees": 380,
+  "exchange": "NYSE",
+  "industry": "Miscellaneous Commercial Services",
+  "sector": "Commercial Services",
+  "source": "wikipedia",
+  "summary": "Medifast, Inc. is an American nutrition and weight loss company based in Baltimore, Maryland."
  },
  "MFA/PC": {
   "employees": 307,
@@ -662,6 +782,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "NBTB": {
+  "employees": 2303,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
  },
  "NKSH": {
   "employees": 254,
@@ -727,6 +855,14 @@
   "source": "wikipedia",
   "summary": "OFG Bancorp, founded in 1964, is the financial holding company for Oriental Bank, located in San Juan, Puerto Rico."
  },
+ "OSBC": {
+  "employees": 1062,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
+ },
  "OVBC": {
   "employees": 269,
   "exchange": "NASDAQ",
@@ -790,6 +926,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "PROV": {
+  "employees": 158,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Savings Banks (Sector: Finance)"
  },
  "PRZO": {
   "employees": 22,
@@ -870,6 +1014,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Strive Asset Management is an American Bitcoin Treasury and investment management firm founded in 2022."
+ },
+ "SBCF": {
+  "employees": 1962,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "SBR": {
   "employees": null,
@@ -967,6 +1119,22 @@
   "source": "fallback",
   "summary": "Industry: Savings Banks (Sector: Finance)"
  },
+ "TFIN": {
+  "employees": 1450,
+  "exchange": "NYSE",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
+ "TRLN": {
+  "employees": 389,
+  "exchange": "NASDAQ",
+  "industry": "Biotechnology",
+  "sector": "Health Technology",
+  "source": "fallback",
+  "summary": "Industry: Biotechnology (Sector: Health Technology)"
+ },
  "TTGT": {
   "employees": 1850,
   "exchange": "NASDAQ",
@@ -1030,6 +1198,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Investment Managers (Sector: Finance)"
+ },
+ "WHR/PA": {
+  "employees": 41000,
+  "exchange": "NYSE",
+  "industry": "Electronics/Appliances",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "Whirlpool Corporation is an American multinational manufacturer and marketer of home appliances headquartered in Benton Charter Township, Michigan, United States."
  },
  "WSBC": {
   "employees": 2969,
