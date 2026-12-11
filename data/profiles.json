@@ -31,6 +31,14 @@
   "source": "fallback",
   "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
  },
+ "AGO": {
+  "employees": 367,
+  "exchange": "NYSE",
+  "industry": "Specialty Insurance",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Assured Investment Management (AIM) was an institutional asset management firm with a heritage in credit strategies, managing approximately $15.2 billion as of…"
+ },
  "AI": {
   "employees": 764,
   "exchange": "NYSE",
@@ -127,6 +135,14 @@
   "source": "wikipedia",
   "summary": "Banc of California is an American bank with 80 branches in California, as well as locations in Denver, Colorado, and Durham, North Carolina."
  },
+ "BCML": {
+  "employees": 327,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "BFC": {
   "employees": 380,
   "exchange": "NASDAQ",
@@ -136,6 +152,14 @@
   "summary": "Bank First, formerly known as Victoria Teachers Mutual Bank, is an Australian financial institution based in the state of Victoria."
  },
  "BFH/PB": {
+  "employees": 6000,
+  "exchange": "NYSE",
+  "industry": "Finance/Rental/Leasing",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Bread Financial Holdings, Inc. is an American publicly traded provider of private label credit cards, coalition loyalty programs, and direct marketing, derived…"
+ },
+ "BFH/PC": {
   "employees": 6000,
   "exchange": "NYSE",
   "industry": "Finance/Rental/Leasing",
@@ -183,6 +207,14 @@
   "source": "wikipedia",
   "summary": "Popular Holdings Limited, more commonly known as just Popular or colloquially as the Popular Bookstore, is a Singaporean multinational bookstore chain."
  },
+ "BPRN": {
+  "employees": 241,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "BRBS": {
   "employees": 302,
   "exchange": "AMEX",
@@ -214,6 +246,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Commerce Bancshares, Inc. is a regional bank holding company headquartered in Missouri, with principal offices in Kansas City and St. Louis."
+ },
+ "CBU": {
+  "employees": 3001,
+  "exchange": "NYSE",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Community Bank, N.A. (CBNA) is a commercial bank in the United States serving customers in Upstate New York, Northeastern Pennsylvania, Lehigh Valley, Vermont…"
  },
  "CCNE": {
   "employees": 950,
@@ -511,6 +551,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "GBCI": {
+  "employees": 4087,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Glacier Bancorp, Inc. is a regional multi-bank holding company headquartered in Kalispell, Montana, United States."
+ },
  "GDRX": {
   "employees": 697,
   "exchange": "NASDAQ",
@@ -543,6 +591,14 @@
   "source": "fallback",
   "summary": "Industry: Investment Trusts/Mutual Funds (Sector: Miscellaneous)"
  },
+ "HBAN": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Huntington Bancshares Incorporated is an American bank holding company headquartered in Columbus, Ohio."
+ },
  "HBCP": {
   "employees": 486,
   "exchange": "NASDAQ",
@@ -550,6 +606,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "HCAC": {
+  "employees": 3,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Financial Conglomerates (Sector: Finance)"
  },
  "HFWA": {
   "employees": 755,
@@ -663,6 +727,14 @@
   "source": "fallback",
   "summary": "Industry: Apparel/Footwear Retail (Sector: Retail Trade)"
  },
+ "JOUT": {
+  "employees": 1300,
+  "exchange": "NASDAQ",
+  "industry": "Recreational Products",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "Johnson Outdoors Inc. produces outdoor recreational products such as watercraft, diving equipment, camping gear, and outdoor clothing."
+ },
  "KRNY": {
   "employees": 502,
   "exchange": "NASDAQ",
@@ -710,6 +782,14 @@
   "sector": "Consumer Non-Durables",
   "source": "fallback",
   "summary": "Industry: Food: Meat/Fish/Dairy (Sector: Consumer Non-Durables)"
+ },
+ "MBWM": {
+  "employees": 744,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Mercantile Discount Bank is a major commercial bank in Israel and is a subsidiary of Israel Discount Bank."
  },
  "MCY": {
   "employees": 4300,
@@ -927,6 +1007,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "PLBC": {
+  "employees": 234,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "PROV": {
   "employees": 158,
   "exchange": "NASDAQ",
@@ -967,6 +1055,22 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "RBCAA": {
+  "employees": 973,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Republic Bank & Trust Company is a Louisville, Kentucky-based bank."
+ },
+ "RH": {
+  "employees": 7230,
+  "exchange": "NYSE",
+  "industry": "Specialty Stores",
+  "sector": "Retail Trade",
+  "source": "wikipedia",
+  "summary": "RH is an American home furnishings company headquartered in Corte Madera, California."
+ },
  "RITM/PC": {
   "employees": 7240,
   "exchange": "NYSE",
@@ -998,6 +1102,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Major Banks (Sector: Finance)"
+ },
+ "RNST": {
+  "employees": 3000,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Renasant Bank is an American regional commercial financial institution based in Tupelo, Mississippi."
  },
  "SATA": {
   "employees": 28,
@@ -1143,6 +1255,14 @@
   "source": "wikipedia",
   "summary": "TechTarget, Inc. is an American company that offers data-driven marketing services to business-to-business technology vendors."
  },
+ "TXCP": {
+  "employees": 1785,
+  "exchange": "AMEX",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Texas Capital Bank is a bank headquartered in Dallas, Texas."
+ },
  "UBSI": {
   "employees": 2694,
   "exchange": "NASDAQ",
@@ -1238,6 +1358,14 @@
   "sector": "Utilities",
   "source": "wikipedia",
   "summary": "XPLR Infrastructure is a publicly traded subsidiary of NextEra Energy, a Juno Beach, Florida-based renewable energy company."
+ },
+ "ZION": {
+  "employees": 9195,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Zions Bancorporation is an American national bank headquartered in Salt Lake City, Utah."
  },
  "ZOAR": {
   "employees": 8,
