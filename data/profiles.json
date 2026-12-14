@@ -223,6 +223,22 @@
   "source": "fallback",
   "summary": "Industry: Major Banks (Sector: Finance)"
  },
+ "BUSE": {
+  "employees": 1914,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "BWB": {
+  "employees": 322,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "CAL": {
   "employees": 10000,
   "exchange": "NYSE",
@@ -238,6 +254,14 @@
   "sector": "Distribution Services",
   "source": "fallback",
   "summary": "Industry: Wholesale Distributors (Sector: Distribution Services)"
+ },
+ "CATY": {
+  "employees": 1268,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Cathay Bank is a Chinese American bank founded in 1962."
  },
  "CBSH": {
   "employees": 4667,
@@ -487,6 +511,14 @@
   "source": "wikipedia",
   "summary": "First Financial Bank is a regional bank operated by First Financial Corporation and based in Terre Haute, Indiana."
  },
+ "FLNG": {
+  "employees": 9,
+  "exchange": "NYSE",
+  "industry": "Marine Shipping",
+  "sector": "Transportation",
+  "source": "fallback",
+  "summary": "Industry: Marine Shipping (Sector: Transportation)"
+ },
  "FMBH": {
   "employees": 1170,
   "exchange": "NASDAQ",
@@ -727,6 +759,14 @@
   "source": "fallback",
   "summary": "Industry: Apparel/Footwear Retail (Sector: Retail Trade)"
  },
+ "JMSB": {
+  "employees": 140,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "JOUT": {
   "employees": 1300,
   "exchange": "NASDAQ",
@@ -790,6 +830,22 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Mercantile Discount Bank is a major commercial bank in Israel and is a subsidiary of Israel Discount Bank."
+ },
+ "MCB": {
+  "employees": 326,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "MCBS": {
+  "employees": 317,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Metro City Bank (Korean: 메트로시티은행) is a Korean-American bank based in Doraville, Georgia and offers personal and commercial banking services."
  },
  "MCY": {
   "employees": 4300,
@@ -871,6 +927,14 @@
   "source": "fallback",
   "summary": "Industry: Major Banks (Sector: Finance)"
  },
+ "NIC": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Nicolet Bankshares, Inc. is a U.S. regional bank holding company based in Green Bay, Wisconsin."
+ },
  "NKSH": {
   "employees": 254,
   "exchange": "NASDAQ",
@@ -934,6 +998,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "OFG Bancorp, founded in 1964, is the financial holding company for Oriental Bank, located in San Juan, Puerto Rico."
+ },
+ "ONB": {
+  "employees": 4971,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
  },
  "OSBC": {
   "employees": 1062,
@@ -1175,6 +1247,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "SRCE": {
+  "employees": 1190,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "1st Source Corporation is a financial services company headquartered in South Bend, Indiana."
+ },
  "SRI": {
   "employees": 4200,
   "exchange": "NYSE",
@@ -1281,6 +1361,14 @@
  },
  "USCB": {
   "employees": 205,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "UVSP": {
+  "employees": 960,
   "exchange": "NASDAQ",
   "industry": "Regional Banks",
   "sector": "Finance",
