@@ -151,6 +151,14 @@
   "source": "wikipedia",
   "summary": "Bank First, formerly known as Victoria Teachers Mutual Bank, is an Australian financial institution based in the state of Victoria."
  },
+ "BFH/PA": {
+  "employees": 6000,
+  "exchange": "NYSE",
+  "industry": "Finance/Rental/Leasing",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Bread Financial Holdings, Inc. is an American publicly traded provider of private label credit cards, coalition loyalty programs, and direct marketing, derived…"
+ },
  "BFH/PB": {
   "employees": 6000,
   "exchange": "NYSE",
@@ -703,6 +711,14 @@
   "source": "wikipedia",
   "summary": "HomeTrust Bancshares Inc. is an Asheville, North Carolina–based bank holding company with $4.3 billion in assets and 33 branches in North and South Carolina…"
  },
+ "HTH": {
+  "employees": 3550,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Hilltop Holdings Inc. is a financial holding company based in Dallas, Texas."
+ },
  "HWC": {
   "employees": 3627,
   "exchange": "NASDAQ",
@@ -743,6 +759,14 @@
   "source": "wikipedia",
   "summary": "First Internet Bank of Indiana (First IB) is the sole subsidiary of First Internet Bancorp, an American bank holding company headquartered in Fishers, Indiana."
  },
+ "INDB": {
+  "employees": 2294,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Independent Bank is a bank headquartered in Grand Rapids, Michigan."
+ },
  "ISTR": {
   "employees": 327,
   "exchange": "NASDAQ",
@@ -768,7 +792,7 @@
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "JOUT": {
-  "employees": 1300,
+  "employees": 1400,
   "exchange": "NASDAQ",
   "industry": "Recreational Products",
   "sector": "Consumer Durables",
@@ -1023,6 +1047,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "PB": {
+  "employees": 3941,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Prosperity Bancshares, Inc. is a bank holding company headquartered in Houston, Texas with operations in Texas and central Oklahoma."
+ },
  "PBAM": {
   "employees": null,
   "exchange": "NASDAQ",
@@ -1271,6 +1303,14 @@
   "source": "wikipedia",
   "summary": "SouthState Bank, based in Winter Haven, Florida, is an American bank and a subsidiary of SouthState Corporation, a bank holding company."
  },
+ "STBA": {
+  "employees": 1209,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "STRC": {
   "employees": 1539,
   "exchange": "NASDAQ",
@@ -1390,6 +1430,14 @@
   "sector": "Technology Services",
   "source": "fallback",
   "summary": "Industry: Packaged Software (Sector: Technology Services)"
+ },
+ "WABC": {
+  "employees": 627,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "WAFD": {
   "employees": 2014,
