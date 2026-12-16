@@ -688,7 +688,9 @@ def attach_rebound_series(rebounds, stocks):
 # Only completed tracks (report date past the 14-day window end) enter the
 # rates; stocks still being tracked are counted separately. Risk/shape
 # badges are those recorded at the stock's bottom appearance (stored in
-# history entries; early entries are backfilled from the previous report).
+# history entries; early entries are backfilled from the previous report,
+# then from the daily archive pages, and shape badges are recomputed from
+# the daily closes up to the bottom date when no record remains).
 # ---------------------------------------------------------------------------
 RISK_ORDER = ["No major red flags", "Financial caution", "Weak earnings", "Survival risk"]
 SHAPE_ORDER = ["Sharp drop", "Downtrend", "Stabilizing", "Bottoming rebound",
@@ -715,11 +717,38 @@ def load_prev_badges():
     return badges
 
 
+def _archive_badge_lookup():
+    """(date, ticker) -> (risk, shape) read from the daily archive pages.
+
+    Used for history entries recorded before badges were stored in
+    history.json, so their bottom-time badges can still be recovered.
+    """
+    lookup = {}
+    if not os.path.isdir(REPORT_DIR):
+        return lookup
+    for fn in sorted(os.listdir(REPORT_DIR)):
+        m = re.match(r"(\d{4}-\d{2}-\d{2})\.html$", fn)
+        if not m:
+            continue
+        d = m.group(1)
+        with open(os.path.join(REPORT_DIR, fn), encoding="utf-8") as f:
+            text = f.read()
+        for row in re.findall(r"<tr>(.*?)</tr>", text, re.S):
+            cells = re.findall(r"<td[^>]*>(.*?)</td>", row)
+            if len(cells) >= 8:
+                code = html.unescape(cells[0]).strip()
+                risk = html.unescape(cells[6]).strip()
+                shape = html.unescape(cells[7]).strip()
+                lookup[(d, code)] = (risk, None if shape == "No data" else shape)
+    return lookup
+
+
 def compute_stats(history, daily_by_code, today):
     """One record per tracked stock: bottom, window, outcome."""
     by_code = {}
     for e in history["entries"]:
         by_code.setdefault(e["code"], []).append(e)
+    archive_badges = _archive_badge_lookup()
     records = []
     for code, entries in by_code.items():
         entries.sort(key=lambda x: x["date"])
@@ -737,16 +766,31 @@ def compute_stats(history, daily_by_code, today):
         max_rise = None
         if window and bottom and bottom > 0:
             max_rise = (max(window) / bottom - 1) * 100
-        if "shape" in bottom_e:
-            shape = bottom_e.get("shape") or "No data"
-        else:
-            shape = "Not recorded"
+        risk = bottom_e.get("risk")
+        shape = bottom_e.get("shape")
+        if risk is None or shape is None:
+            ab = archive_badges.get((bottom_e["date"], code))
+            if ab:
+                if risk is None:
+                    risk = ab[0]
+                if shape is None:
+                    shape = ab[1]
+        if shape is None and "shape" not in bottom_e:
+            # The shape badge is a deterministic function of daily closes,
+            # so recomputing judge_shape on the series truncated at the
+            # bottom date restores the bottom-time assessment.
+            past = [x for x in series if x[0] <= bottom_e["date"]]
+            past_shape = judge_shape(past)
+            if past_shape:
+                shape = past_shape.get("label")
+        if shape is None:
+            shape = "No data" if "shape" in bottom_e else "Not recorded"
         records.append({
             "code": code, "name": bottom_e["name"],
             "bottom_date": bottom_e["date"], "bottom_close": bottom,
             "bottom_rsi": bottom_e.get("rsi"),
             "band": band_of(bottom_e["rsi"]) if bottom_e.get("rsi") is not None else "Unknown",
-            "risk": bottom_e.get("risk") or "Not recorded",
+            "risk": risk or "Not recorded",
             "shape": shape,
             "window_end": window_end.isoformat(),
             "completed": today > window_end,
@@ -817,7 +861,7 @@ def _root_page_head(title, description, canonical):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Noto+Sans+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261207-13">
+<link rel="stylesheet" href="styles.css?v=20261207-14">
 {ga_block}</head>"""
 
 
