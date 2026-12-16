@@ -5365,6 +5365,15 @@
    "shape": "Downtrend"
   },
   {
+   "code": "AOMC",
+   "name": "American Ocean Minerals Corporation",
+   "date": "2026-12-15",
+   "close": 7.02,
+   "rsi": 15.4,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
+  },
+  {
    "code": "ASB",
    "name": "Associated Banc-Corp",
    "date": "2026-12-15",

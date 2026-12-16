@@ -79,6 +79,14 @@
   "source": "fallback",
   "summary": "Industry: Pharmaceuticals: Major (Sector: Health Technology)"
  },
+ "AOMC": {
+  "employees": 12,
+  "exchange": "NASDAQ",
+  "industry": "Other Metals/Minerals",
+  "sector": "Non-Energy Minerals",
+  "source": "fallback",
+  "summary": "Industry: Other Metals/Minerals (Sector: Non-Energy Minerals)"
+ },
  "ASB": {
   "employees": null,
   "exchange": "NYSE",
