@@ -47,6 +47,14 @@
   "source": "wikipedia",
   "summary": "C3.ai is an American information technology company specializing in enterprise artificial intelligence."
  },
+ "AMAL": {
+  "employees": 450,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Amalgamated Bank is an American financial institution."
+ },
  "AMSF": {
   "employees": 370,
   "exchange": "NASDAQ",
@@ -135,6 +143,14 @@
   "source": "wikipedia",
   "summary": "Atlantic Union Bankshares Corporation is a bank holding company based in Richmond, Virginia and is the parent company of Atlantic Union Bank, a regional bank."
  },
+ "BALY": {
+  "employees": 11700,
+  "exchange": "NYSE",
+  "industry": "Casinos/Gaming",
+  "sector": "Consumer Services",
+  "source": "wikipedia",
+  "summary": "Bally's Corporation is an American gambling, betting, and interactive entertainment company headquartered in Providence, Rhode Island."
+ },
  "BANC": {
   "employees": 1904,
   "exchange": "NYSE",
@@ -142,6 +158,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Banc of California is an American bank with 80 branches in California, as well as locations in Denver, Colorado, and Durham, North Carolina."
+ },
+ "BANF": {
+  "employees": 2260,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "BancFirst Corporation is an Oklahoma-based financial services holding company."
  },
  "BCML": {
   "employees": 327,
@@ -182,6 +206,22 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Bread Financial Holdings, Inc. is an American publicly traded provider of private label credit cards, coalition loyalty programs, and direct marketing, derived…"
+ },
+ "BFST": {
+  "employees": 842,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "BIII": {
+  "employees": 3,
+  "exchange": "NYSE",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Financial Conglomerates (Sector: Finance)"
  },
  "BKV": {
   "employees": 452,
@@ -279,6 +319,14 @@
   "source": "wikipedia",
   "summary": "Cathay Bank is a Chinese American bank founded in 1962."
  },
+ "CBNK": {
+  "employees": 459,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Pacific Capital Bancorp was a bank headquartered in Santa Barbara, California."
+ },
  "CBSH": {
   "employees": 4667,
   "exchange": "NASDAQ",
@@ -319,6 +367,14 @@
   "source": "fallback",
   "summary": "Industry: Consumer Sundries (Sector: Consumer Non-Durables)"
  },
+ "CFFN": {
+  "employees": 665,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Capitol Federal Savings Bank (CapFed) is a federally chartered and insured savings bank founded in 1893 and headquartered in Topeka, Kansas."
+ },
  "CFR": {
   "employees": 6008,
   "exchange": "AMEX",
@@ -326,6 +382,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "CHCO": {
+  "employees": 934,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
  },
  "CHMG": {
   "employees": 348,
@@ -375,6 +439,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "CLBK": {
+  "employees": 796,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Columbia Bank is a bank based in Portland, Oregon."
+ },
  "COLB": {
   "employees": 6005,
   "exchange": "NASDAQ",
@@ -382,6 +454,22 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Columbia Bank is a bank based in Portland, Oregon."
+ },
+ "COSO": {
+  "employees": 196,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "CPF": {
+  "employees": 763,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Central Pacific Bank (CPB) is an American regional commercial bank located throughout the state of Hawaii."
  },
  "CSIQ": {
   "employees": 12587,
@@ -407,6 +495,14 @@
   "source": "wikipedia",
   "summary": "Community Health Systems, Inc. (CHS) is an American Fortune 500 company based in Franklin, Tennessee, United States."
  },
+ "CZFS": {
+  "employees": 405,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Citizens Financial Group, Inc. is an American bank holding company, headquartered in Providence, Rhode Island."
+ },
  "DCOM": {
   "employees": 902,
   "exchange": "NYSE",
@@ -414,6 +510,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "EBC": {
+  "employees": 2450,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Eastern Bank is a bank based in Boston, Massachusetts."
  },
  "EFSC": {
   "employees": 1370,
@@ -471,6 +575,14 @@
   "source": "fallback",
   "summary": "Industry: Major Banks (Sector: Finance)"
  },
+ "FBLA": {
+  "employees": 323,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "FBP": {
   "employees": 3218,
   "exchange": "NYSE",
@@ -503,6 +615,14 @@
   "source": "wikipedia",
   "summary": "First Community Bankshares, Inc. is a $2.43 billion bank holding company and the parent company of First Community Bank of Bluefield, Virginia, in the United States."
  },
+ "FCCO": {
+  "employees": 275,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "FCF": {
   "employees": 1522,
   "exchange": "NYSE",
@@ -526,6 +646,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "First Financial Bank is a regional bank operated by First Financial Corporation and based in Terre Haute, Indiana."
+ },
+ "FISI": {
+  "employees": 631,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "FLNG": {
   "employees": 9,
@@ -582,6 +710,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Fulton Financial Corporation is an American regional financial services holding company, headquartered in Lancaster, Pennsylvania."
+ },
+ "FUNC": {
+  "employees": 343,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Trust is an American financial services firm based in Wheaton, Illinois."
  },
  "FWDI": {
   "employees": 60,
@@ -823,6 +959,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "LOB/PA": {
+  "employees": 1027,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "LOB/PB": {
   "employees": 1027,
   "exchange": "NYSE",
@@ -959,6 +1103,14 @@
   "source": "fallback",
   "summary": "Industry: Major Banks (Sector: Finance)"
  },
+ "NEWTP": {
+  "employees": 572,
+  "exchange": "NASDAQ",
+  "industry": "Finance/Rental/Leasing",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Finance/Rental/Leasing (Sector: Finance)"
+ },
  "NIC": {
   "employees": null,
   "exchange": "NYSE",
@@ -1055,6 +1207,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "OVLY": {
+  "employees": 245,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "PB": {
   "employees": 3941,
   "exchange": "NYSE",
@@ -1065,6 +1225,14 @@
  },
  "PBAM": {
   "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "PCB": {
+  "employees": 262,
   "exchange": "NASDAQ",
   "industry": "Regional Banks",
   "sector": "Finance",
@@ -1094,6 +1262,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Preferred Bank is a California state-chartered bank founded in 1991 to serve the Chinese American community in Southern California."
+ },
+ "PFIS": {
+  "employees": 547,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Peoples Trust Company, operating as Peoples Group, is a Canadian financial services company based in Vancouver, British Columbia."
  },
  "PFS": {
   "employees": 1866,
@@ -1255,6 +1431,14 @@
   "source": "fallback",
   "summary": "Industry: Investment Trusts/Mutual Funds (Sector: Miscellaneous)"
  },
+ "SFBS": {
+  "employees": 666,
+  "exchange": "NYSE",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "SFNC": {
   "employees": 2917,
   "exchange": "NASDAQ",
@@ -1262,6 +1446,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Simmons Bank is a bank with operations in Arkansas, Kansas, Missouri, Oklahoma, Tennessee, and Texas."
+ },
+ "SHBI": {
+  "employees": 608,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "SMBC": {
   "employees": 739,
@@ -1367,6 +1559,22 @@
   "source": "fallback",
   "summary": "Industry: Savings Banks (Sector: Finance)"
  },
+ "TMP": {
+  "employees": 813,
+  "exchange": "AMEX",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Tompkins Financial Corporation is a small, diversified financial services company based in Ithaca, New York."
+ },
+ "TOWN": {
+  "employees": 2976,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "TowneBank is a bank headquartered in Suffolk, Virginia with 44 branches in Virginia and North Carolina."
+ },
  "TRLN": {
   "employees": 389,
   "exchange": "NASDAQ",
@@ -1374,6 +1582,14 @@
   "sector": "Health Technology",
   "source": "fallback",
   "summary": "Industry: Biotechnology (Sector: Health Technology)"
+ },
+ "TRST": {
+  "employees": 819,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Trustco Bank is the sole subsidiary of Trustco Bank Corp NY, an American bank holding company based in Glenville, New York."
  },
  "TTGT": {
   "employees": 1850,
@@ -1455,6 +1671,14 @@
   "source": "wikipedia",
   "summary": "WaFd Bank is a regional bank based in Seattle, Washington."
  },
+ "WCCB": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "WHG": {
   "employees": 148,
   "exchange": "NYSE",
@@ -1494,6 +1718,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "WTFC": {
+  "employees": 5902,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Wintrust is a financial holding company in the United States that operates 15 chartered community banks in northern Illinois and southern Wisconsin."
  },
  "XIFR": {
   "employees": null,
