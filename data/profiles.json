@@ -215,6 +215,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "BHB": {
+  "employees": 530,
+  "exchange": "AMEX",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "BIII": {
   "employees": 3,
   "exchange": "NYSE",
@@ -279,6 +287,14 @@
   "source": "fallback",
   "summary": "Industry: Major Banks (Sector: Finance)"
  },
+ "BSRR": {
+  "employees": 469,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "BUSE": {
   "employees": 1914,
   "exchange": "NASDAQ",
@@ -310,6 +326,14 @@
   "sector": "Distribution Services",
   "source": "fallback",
   "summary": "Industry: Wholesale Distributors (Sector: Distribution Services)"
+ },
+ "CASS": {
+  "employees": 860,
+  "exchange": "NASDAQ",
+  "industry": "Miscellaneous Commercial Services",
+  "sector": "Commercial Services",
+  "source": "fallback",
+  "summary": "Industry: Miscellaneous Commercial Services (Sector: Commercial Services)"
  },
  "CATY": {
   "employees": 1268,
@@ -479,6 +503,14 @@
   "source": "wikipedia",
   "summary": "Canadian Solar Inc. is a global renewable energy company."
  },
+ "CTBI": {
+  "employees": 930,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Community Trust Bancorp is an American regional bank holding company that was founded in 1903 as Pikeville National Bank."
+ },
  "CVI": {
   "employees": 1532,
   "exchange": "NYSE",
@@ -647,6 +679,14 @@
   "source": "wikipedia",
   "summary": "First Financial Bank is a regional bank operated by First Financial Corporation and based in Terre Haute, Indiana."
  },
+ "FHB": {
+  "employees": 2000,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Hawaiian, Inc. is an American bank holding company headquartered in Honolulu, Hawaiʻi."
+ },
  "FISI": {
   "employees": 631,
   "exchange": "NASDAQ",
@@ -662,6 +702,14 @@
   "sector": "Transportation",
   "source": "fallback",
   "summary": "Industry: Marine Shipping (Sector: Transportation)"
+ },
+ "FMAO": {
+  "employees": 474,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "FMBH": {
   "employees": 1170,
@@ -743,6 +791,14 @@
   "source": "wikipedia",
   "summary": "Glacier Bancorp, Inc. is a regional multi-bank holding company headquartered in Kalispell, Montana, United States."
  },
+ "GCBC": {
+  "employees": 216,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
  "GDRX": {
   "employees": 697,
   "exchange": "NASDAQ",
@@ -750,6 +806,14 @@
   "sector": "Health Services",
   "source": "wikipedia",
   "summary": "GoodRx Holdings, Inc. is an American healthcare company that operates a telemedicine platform and free-to-use website and mobile app that track prescription…"
+ },
+ "GL": {
+  "employees": 3695,
+  "exchange": "NYSE",
+  "industry": "Multi-Line Insurance",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Globe Life Inc. is an American financial services holding company listed on the New York Stock Exchange which operates through its wholly owned subsidiaries…"
  },
  "GOOD": {
   "employees": 75,
@@ -785,6 +849,14 @@
  },
  "HBCP": {
   "employees": 486,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "HBT": {
+  "employees": 826,
   "exchange": "NASDAQ",
   "industry": "Regional Banks",
   "sector": "Finance",
@@ -911,6 +983,14 @@
   "source": "wikipedia",
   "summary": "Independent Bank is a bank headquartered in Grand Rapids, Michigan."
  },
+ "ISBA": {
+  "employees": 362,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Isabella Bank is a village in Belize District in Belize, Central America."
+ },
  "ISTR": {
   "employees": 327,
   "exchange": "NASDAQ",
@@ -991,6 +1071,14 @@
   "source": "fallback",
   "summary": "Industry: Financial Conglomerates (Sector: Finance)"
  },
+ "LZB": {
+  "employees": 10200,
+  "exchange": "NYSE",
+  "industry": "Home Furnishings",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "La-Z-Boy Inc. is an American furniture manufacturer based in Monroe, Michigan, United States, that makes home furniture, including upholstered recliners…"
+ },
  "MAMA": {
   "employees": 581,
   "exchange": "NASDAQ",
@@ -1054,6 +1142,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "MLKN": {
+  "employees": 10544,
+  "exchange": "NASDAQ",
+  "industry": "Office Equipment/Supplies",
+  "sector": "Producer Manufacturing",
+  "source": "wikipedia",
+  "summary": "Knoll is an American company that manufactures office and storage systems, furniture, textiles, and accessories."
  },
  "MNSB": {
   "employees": 171,
@@ -1399,6 +1495,14 @@
   "source": "wikipedia",
   "summary": "Renasant Bank is an American regional commercial financial institution based in Tupelo, Mississippi."
  },
+ "RRBI": {
+  "employees": 375,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "SATA": {
   "employees": 28,
   "exchange": "NASDAQ",
@@ -1543,6 +1647,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "TCBK": {
+  "employees": 1148,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "TCBX": {
   "employees": 412,
   "exchange": "NYSE",
@@ -1582,6 +1694,14 @@
   "sector": "Health Technology",
   "source": "fallback",
   "summary": "Industry: Biotechnology (Sector: Health Technology)"
+ },
+ "TRMK": {
+  "employees": 2543,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Trustmark is an insurance company."
  },
  "TRST": {
   "employees": 819,
@@ -1647,6 +1767,14 @@
   "source": "fallback",
   "summary": "Industry: Other Transportation (Sector: Transportation)"
  },
+ "VTS": {
+  "employees": 37,
+  "exchange": "NYSE",
+  "industry": "Oil & Gas Production",
+  "sector": "Energy Minerals",
+  "source": "fallback",
+  "summary": "Industry: Oil & Gas Production (Sector: Energy Minerals)"
+ },
  "VWAV": {
   "employees": 12,
   "exchange": "NASDAQ",
@@ -1694,6 +1822,14 @@
   "sector": "Consumer Durables",
   "source": "wikipedia",
   "summary": "Whirlpool Corporation is an American multinational manufacturer and marketer of home appliances headquartered in Benton Charter Township, Michigan, United States."
+ },
+ "WOOF": {
+  "employees": 29000,
+  "exchange": "NASDAQ",
+  "industry": "Internet Retail",
+  "sector": "Retail Trade",
+  "source": "wikipedia",
+  "summary": "Petco Health and Wellness Company, Inc. is an American pet retailer with corporate offices in San Diego and San Antonio."
  },
  "WSBC": {
   "employees": 2969,
