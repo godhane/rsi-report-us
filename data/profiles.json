@@ -543,6 +543,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "DLB": {
+  "employees": 2000,
+  "exchange": "NYSE",
+  "industry": "Packaged Software",
+  "sector": "Technology Services",
+  "source": "wikipedia",
+  "summary": "Dolby Laboratories, Inc. is an American technology corporation specializing in audio noise reduction, audio encoding/compression, spatial audio, and…"
+ },
  "EBC": {
   "employees": 2450,
   "exchange": "NASDAQ",
@@ -1031,6 +1039,14 @@
   "source": "fallback",
   "summary": "Industry: Savings Banks (Sector: Finance)"
  },
+ "LKFN": {
+  "employees": 701,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "LOB": {
   "employees": 1027,
   "exchange": "NYSE",
@@ -1414,6 +1430,22 @@
   "sector": "Electronic Technology",
   "source": "fallback",
   "summary": "Industry: Electronic Equipment/Instruments (Sector: Electronic Technology)"
+ },
+ "PWP": {
+  "employees": 736,
+  "exchange": "NASDAQ",
+  "industry": "Investment Managers",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Perella Weinberg Partners (PWP) is an American global financial services firm focused on investment banking advisory services."
+ },
+ "QCRH": {
+  "employees": 967,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "QCR Holdings, Inc., through its subsidiaries, provides commercial and consumer banking, and trust and asset management services for the Quad City and Cedar…"
  },
  "QNBC": {
   "employees": 197,
