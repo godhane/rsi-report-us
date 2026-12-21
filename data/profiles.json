@@ -167,6 +167,14 @@
   "source": "wikipedia",
   "summary": "BancFirst Corporation is an Oklahoma-based financial services holding company."
  },
+ "BANR": {
+  "employees": 1943,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "BCML": {
   "employees": 327,
   "exchange": "NASDAQ",
@@ -289,6 +297,14 @@
  },
  "BSRR": {
   "employees": 469,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "BSVN": {
+  "employees": 125,
   "exchange": "NASDAQ",
   "industry": "Regional Banks",
   "sector": "Finance",
@@ -471,6 +487,14 @@
   "source": "wikipedia",
   "summary": "Columbia Bank is a bank based in Portland, Oregon."
  },
+ "COFS": {
+  "employees": 598,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "COLB": {
   "employees": 6005,
   "exchange": "NASDAQ",
@@ -494,6 +518,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Central Pacific Bank (CPB) is an American regional commercial bank located throughout the state of Hawaii."
+ },
+ "CRM": {
+  "employees": 83334,
+  "exchange": "NYSE",
+  "industry": "Packaged Software",
+  "sector": "Technology Services",
+  "source": "wikipedia",
+  "summary": "Salesforce, Inc. is an American software company headquartered in San Francisco, California; the company develops customer relationship management (CRM)…"
  },
  "CSIQ": {
   "employees": 12587,
@@ -1039,6 +1071,14 @@
   "source": "fallback",
   "summary": "Industry: Savings Banks (Sector: Finance)"
  },
+ "LEN.B": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Homebuilding",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "Lennar Corporation (LEN), commonly known as Lennar, is an American home construction company based in Miami-Dade County, Florida."
+ },
  "LKFN": {
   "employees": 701,
   "exchange": "NASDAQ",
@@ -1302,6 +1342,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Major Banks (Sector: Finance)"
+ },
+ "ORRF": {
+  "employees": 627,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "OSBC": {
   "employees": 1062,
@@ -1663,6 +1711,14 @@
   "source": "wikipedia",
   "summary": "Strategy Inc., stylized as Strategy₿ and formerly known as MicroStrategy, is an American Bitcoin treasury company that also provides business intelligence (BI)…"
  },
+ "SVAQ": {
+  "employees": 3,
+  "exchange": "NASDAQ",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Silicon Valley Bank (SVB) was an independent commercial bank that now operates as a division of First Citizens BancShares."
+ },
  "SVIA": {
   "employees": 5,
   "exchange": "NASDAQ",
@@ -1742,6 +1798,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Trustco Bank is the sole subsidiary of Trustco Bank Corp NY, an American bank holding company based in Glenville, New York."
+ },
+ "TTC": {
+  "employees": 9678,
+  "exchange": "NYSE",
+  "industry": "Trucks/Construction/Farm Machinery",
+  "sector": "Producer Manufacturing",
+  "source": "wikipedia",
+  "summary": "The Toro Company is an American company based in the Minneapolis suburb of Bloomington, Minnesota, that designs, manufactures, and markets equipment and…"
  },
  "TTGT": {
   "employees": 1850,
@@ -1902,6 +1966,14 @@
   "sector": "Utilities",
   "source": "wikipedia",
   "summary": "XPLR Infrastructure is a publicly traded subsidiary of NextEra Energy, a Juno Beach, Florida-based renewable energy company."
+ },
+ "ZGN": {
+  "employees": 7437,
+  "exchange": "NYSE",
+  "industry": "Apparel/Footwear",
+  "sector": "Consumer Non-Durables",
+  "source": "wikipedia",
+  "summary": "Ermenegildo Zegna N.V., also known as Zegna Group, Ermenegildo Zegna Group, or simply Zegna, is an Italian luxury fashion house headquartered in Milan."
  },
  "ZION": {
   "employees": 9195,
