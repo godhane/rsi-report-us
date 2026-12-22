@@ -23,6 +23,14 @@
   "source": "fallback",
   "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
  },
+ "ACNB": {
+  "employees": 537,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "ADAML": {
   "employees": 221,
   "exchange": "NASDAQ",
@@ -343,6 +351,14 @@
   "source": "fallback",
   "summary": "Industry: Wholesale Distributors (Sector: Distribution Services)"
  },
+ "CARE": {
+  "employees": 687,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "CASS": {
   "employees": 860,
   "exchange": "NASDAQ",
@@ -382,6 +398,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Community Bank, N.A. (CBNA) is a commercial bank in the United States serving customers in Upstate New York, Northeastern Pennsylvania, Lehigh Valley, Vermont…"
+ },
+ "CCBG": {
+  "employees": 902,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "CCNE": {
   "employees": 950,
@@ -1071,6 +1095,14 @@
   "source": "fallback",
   "summary": "Industry: Savings Banks (Sector: Finance)"
  },
+ "LEN": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Homebuilding",
+  "sector": "Consumer Durables",
+  "source": "wikipedia",
+  "summary": "Lennar Corporation (LEN), commonly known as Lennar, is an American home construction company based in Miami-Dade County, Florida."
+ },
  "LEN.B": {
   "employees": null,
   "exchange": "NYSE",
@@ -1614,6 +1646,14 @@
   "sector": "Miscellaneous",
   "source": "fallback",
   "summary": "Industry: Investment Trusts/Mutual Funds (Sector: Miscellaneous)"
+ },
+ "SDHC": {
+  "employees": 510,
+  "exchange": "NYSE",
+  "industry": "Homebuilding",
+  "sector": "Consumer Durables",
+  "source": "fallback",
+  "summary": "Industry: Homebuilding (Sector: Consumer Durables)"
  },
  "SFBS": {
   "employees": 666,
