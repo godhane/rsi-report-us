@@ -39,6 +39,14 @@
   "source": "fallback",
   "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
  },
+ "AFRI": {
+  "employees": 600,
+  "exchange": "NASDAQ",
+  "industry": "Agricultural Commodities/Milling",
+  "sector": "Process Industries",
+  "source": "fallback",
+  "summary": "Industry: Agricultural Commodities/Milling (Sector: Process Industries)"
+ },
  "AGO": {
   "employees": 367,
   "exchange": "NYSE",
@@ -335,6 +343,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "BWMX": {
+  "employees": 2441,
+  "exchange": "NYSE",
+  "industry": "Specialty Stores",
+  "sector": "Retail Trade",
+  "source": "fallback",
+  "summary": "Industry: Specialty Stores (Sector: Retail Trade)"
+ },
  "CAL": {
   "employees": 10000,
   "exchange": "NYSE",
@@ -438,6 +454,14 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Capitol Federal Savings Bank (CapFed) is a federally chartered and insured savings bank founded in 1893 and headquartered in Topeka, Kansas."
+ },
+ "CFG/PI": {
+  "employees": 17398,
+  "exchange": "NYSE",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Citizens Financial Group, Inc. is an American bank holding company, headquartered in Providence, Rhode Island."
  },
  "CFR": {
   "employees": 6008,
@@ -598,6 +622,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "DJT": {
+  "employees": 31,
+  "exchange": "NASDAQ",
+  "industry": "Advertising/Marketing Services",
+  "sector": "Commercial Services",
+  "source": "wikipedia",
+  "summary": "Trump Media & Technology Group Corp. (TMTG) is an American media and technology company headquartered in Sarasota, Florida."
  },
  "DLB": {
   "employees": 2000,
@@ -839,6 +871,14 @@
   "source": "fallback",
   "summary": "Industry: Financial Conglomerates (Sector: Finance)"
  },
+ "FXNC": {
+  "employees": 308,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First National of Nebraska, Inc. is an American interstate bank holding company based in Omaha, Nebraska, United States, and is the parent company of First…"
+ },
  "GABC": {
   "employees": 984,
   "exchange": "NASDAQ",
@@ -968,7 +1008,7 @@
   "summary": "Industry: Major Banks (Sector: Finance)"
  },
  "HOV": {
-  "employees": null,
+  "employees": 1891,
   "exchange": "NYSE",
   "industry": "Homebuilding",
   "sector": "Consumer Durables",
@@ -1199,6 +1239,14 @@
   "source": "wikipedia",
   "summary": "Metro City Bank (Korean: 메트로시티은행) is a Korean-American bank based in Doraville, Georgia and offers personal and commercial banking services."
  },
+ "MCHB": {
+  "employees": 1921,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "The Mechanics and Farmers Bank is an American bank operating in Durham, North Carolina as a division of Optus Financial Corporation."
+ },
  "MCY": {
   "employees": 4300,
   "exchange": "NYSE",
@@ -1350,6 +1398,14 @@
   "sector": "Producer Manufacturing",
   "source": "fallback",
   "summary": "Industry: Industrial Machinery (Sector: Producer Manufacturing)"
+ },
+ "OBT": {
+  "employees": 235,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "OEC": {
   "employees": 1639,
@@ -1806,6 +1862,22 @@
   "sector": "Finance",
   "source": "wikipedia",
   "summary": "Tompkins Financial Corporation is a small, diversified financial services company based in Ithaca, New York."
+ },
+ "TONT": {
+  "employees": 1,
+  "exchange": "AMEX",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Financial Conglomerates (Sector: Finance)"
+ },
+ "TOP": {
+  "employees": 30,
+  "exchange": "NASDAQ",
+  "industry": "Investment Banks/Brokers",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Investment Banks/Brokers (Sector: Finance)"
  },
  "TOWN": {
   "employees": 2976,
