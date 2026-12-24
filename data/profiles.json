@@ -191,6 +191,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "BBWI": {
+  "employees": 60735,
+  "exchange": "NYSE",
+  "industry": "Specialty Stores",
+  "sector": "Retail Trade",
+  "source": "wikipedia",
+  "summary": "Bath & Body Works, Inc. is an American specialty retail company based in Columbus, Ohio."
+ },
  "BCML": {
   "employees": 327,
   "exchange": "NASDAQ",
@@ -1215,6 +1223,14 @@
   "source": "fallback",
   "summary": "Industry: Food: Meat/Fish/Dairy (Sector: Consumer Non-Durables)"
  },
+ "MBINL": {
+  "employees": 735,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "MBWM": {
   "employees": 744,
   "exchange": "NASDAQ",
@@ -1382,6 +1398,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "NTH": {
+  "employees": null,
+  "exchange": "NYSE",
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Financial Conglomerates (Sector: Finance)"
  },
  "NWBI": {
   "employees": 2169,

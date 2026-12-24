@@ -11645,6 +11645,429 @@
    "rsi": 15.3,
    "risk": "Financial caution",
    "shape": "Sharp drop"
+  },
+  {
+   "code": "ABCB",
+   "name": "Ameris Bancorp",
+   "date": "2026-12-24",
+   "close": 69.58,
+   "rsi": 24.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "AI",
+   "name": "C3.ai, Inc.",
+   "date": "2026-12-24",
+   "close": 4.79,
+   "rsi": 23.8,
+   "risk": "Weak earnings",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "AOMC",
+   "name": "American Ocean Minerals Corporation",
+   "date": "2026-12-24",
+   "close": 10.85,
+   "rsi": 23.9,
+   "risk": "Weak earnings",
+   "shape": "Recovering"
+  },
+  {
+   "code": "ATLO",
+   "name": "Ames National Corporation",
+   "date": "2026-12-24",
+   "close": 27.72,
+   "rsi": 22.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "BANF",
+   "name": "BancFirst Corporation",
+   "date": "2026-12-24",
+   "close": 98.59,
+   "rsi": 20.0,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "BBWI",
+   "name": "Bath & Body Works, Inc.",
+   "date": "2026-12-24",
+   "close": 13.55,
+   "rsi": 24.8,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BFC",
+   "name": "Bank First Corporation",
+   "date": "2026-12-24",
+   "close": 117.19,
+   "rsi": 20.0,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "BIII",
+   "name": "Black Spade Acquisition III Co",
+   "date": "2026-12-24",
+   "close": 6.29,
+   "rsi": 5.6,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "CCNE",
+   "name": "CNB Financial Corporation",
+   "date": "2026-12-24",
+   "close": 28.81,
+   "rsi": 19.6,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "CHCO",
+   "name": "City Holding Company",
+   "date": "2026-12-24",
+   "close": 124.14,
+   "rsi": 21.7,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "DJT",
+   "name": "Trump Media & Technology Group Corp.",
+   "date": "2026-12-24",
+   "close": 2.07,
+   "rsi": 23.7,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "FCBC",
+   "name": "First Community Bankshares, Inc.",
+   "date": "2026-12-24",
+   "close": 37.09,
+   "rsi": 16.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "FFIN",
+   "name": "First Financial Bankshares, Inc.",
+   "date": "2026-12-24",
+   "close": 25.29,
+   "rsi": 21.9,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "FMNB",
+   "name": "Farmers National Banc Corp.",
+   "date": "2026-12-24",
+   "close": 12.66,
+   "rsi": 17.5,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "FUNC",
+   "name": "First",
+   "date": "2026-12-24",
+   "close": 38.2,
+   "rsi": 23.5,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "GABC",
+   "name": "German American Bancorp, Inc.",
+   "date": "2026-12-24",
+   "close": 41.82,
+   "rsi": 23.0,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "GSBC",
+   "name": "Great Southern Bancorp, Inc.",
+   "date": "2026-12-24",
+   "close": 68.2,
+   "rsi": 24.6,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "HOV",
+   "name": "Hovnanian Enterprises, Inc.",
+   "date": "2026-12-24",
+   "close": 52.07,
+   "rsi": 24.7,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "HTB",
+   "name": "HomeTrust Bancshares, Inc.",
+   "date": "2026-12-24",
+   "close": 39.86,
+   "rsi": 22.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "HWC",
+   "name": "Hancock Whitney Corporation",
+   "date": "2026-12-24",
+   "close": 51.44,
+   "rsi": 23.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "JOUT",
+   "name": "Johnson Outdoors Inc.",
+   "date": "2026-12-24",
+   "close": 25.94,
+   "rsi": 22.0,
+   "risk": "Financial caution",
+   "shape": "Bottoming rebound"
+  },
+  {
+   "code": "KRNY",
+   "name": "Kearny Financial",
+   "date": "2026-12-24",
+   "close": 7.55,
+   "rsi": 23.9,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "LEN",
+   "name": "Lennar Corporation",
+   "date": "2026-12-24",
+   "close": 63.16,
+   "rsi": 24.9,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "LEN.B",
+   "name": "Lennar Corporation",
+   "date": "2026-12-24",
+   "close": 60.68,
+   "rsi": 22.7,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "LZB",
+   "name": "La-Z-Boy Incorporated",
+   "date": "2026-12-24",
+   "close": 22.33,
+   "rsi": 22.1,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "MBINL",
+   "name": "Merchants Bancorp - Depositary Shares, Each Representing a 1/40th Interest in a Share of 7.625% Fixed Rate Series E Non-Cumulative Perpetual Preferred Stock, wi",
+   "date": "2026-12-24",
+   "close": 20.24,
+   "rsi": 23.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "MCBS",
+   "name": "MetroCity Bankshares, Inc.",
+   "date": "2026-12-24",
+   "close": 30.04,
+   "rsi": 24.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "MNSB",
+   "name": "MainStreet Bancshares, Inc.",
+   "date": "2026-12-24",
+   "close": 15.89,
+   "rsi": 17.2,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "MPB",
+   "name": "Mid Penn Bancorp",
+   "date": "2026-12-24",
+   "close": 29.6,
+   "rsi": 24.7,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "NTH",
+   "name": "Nth Cycle Holdings, Inc.",
+   "date": "2026-12-24",
+   "close": 3.23,
+   "rsi": 15.6,
+   "risk": "Financial caution",
+   "shape": null
+  },
+  {
+   "code": "OVBC",
+   "name": "Ohio Valley Banc Corp.",
+   "date": "2026-12-24",
+   "close": 37.5,
+   "rsi": 17.9,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "PFIS",
+   "name": "Peoples Financial Services Corp.",
+   "date": "2026-12-24",
+   "close": 59.115,
+   "rsi": 22.2,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "PGC",
+   "name": "Peapack-Gladstone Financial Corporation",
+   "date": "2026-12-24",
+   "close": 37.13,
+   "rsi": 21.0,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "PLBC",
+   "name": "Plumas Bancorp",
+   "date": "2026-12-24",
+   "close": 51.25,
+   "rsi": 20.0,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "RBCAA",
+   "name": "Republic Bancorp, Inc.",
+   "date": "2026-12-24",
+   "close": 75.29,
+   "rsi": 21.7,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "RH",
+   "name": "RH",
+   "date": "2026-12-24",
+   "close": 56.89,
+   "rsi": 21.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "SFNC",
+   "name": "Simmons First National Corporation",
+   "date": "2026-12-24",
+   "close": 17.95,
+   "rsi": 23.1,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "SRCE",
+   "name": "1st Source Corporation",
+   "date": "2026-12-24",
+   "close": 75.86,
+   "rsi": 22.5,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "SVAQ",
+   "name": "Silicon Valley Acquisition Corp.",
+   "date": "2026-12-24",
+   "close": 7.19,
+   "rsi": 17.7,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "TMP",
+   "name": "Tompkins Financial Corporation",
+   "date": "2026-12-24",
+   "close": 85.2,
+   "rsi": 23.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "TONT",
+   "name": "Graf Global Corp.",
+   "date": "2026-12-24",
+   "close": 10.8,
+   "rsi": 24.3,
+   "risk": "Financial caution",
+   "shape": "Sideways"
+  },
+  {
+   "code": "TOP",
+   "name": "TOP Financial Group Limited",
+   "date": "2026-12-24",
+   "close": 7.62,
+   "rsi": 18.6,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "TRST",
+   "name": "TrustCo Bank Corp NY",
+   "date": "2026-12-24",
+   "close": 48.37,
+   "rsi": 24.1,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "WOOF",
+   "name": "Petco Health and Wellness Company, Inc.",
+   "date": "2026-12-24",
+   "close": 1.37,
+   "rsi": 22.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "WTBA",
+   "name": "West Bancorporation",
+   "date": "2026-12-24",
+   "close": 24.99,
+   "rsi": 23.7,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "ZGN",
+   "name": "Ermenegildo Zegna N.V.",
+   "date": "2026-12-24",
+   "close": 9.75,
+   "rsi": 22.0,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "ZOAR",
+   "name": "Zoar Limited",
+   "date": "2026-12-24",
+   "close": 2.35,
+   "rsi": 19.3,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
   }
  ]
 }
