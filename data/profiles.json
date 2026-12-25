@@ -1759,6 +1759,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "SLTE": {
+  "employees": 55,
+  "exchange": "NASDAQ",
+  "industry": "Miscellaneous Commercial Services",
+  "sector": "Commercial Services",
+  "source": "fallback",
+  "summary": "Industry: Miscellaneous Commercial Services (Sector: Commercial Services)"
+ },
  "SMBC": {
   "employees": 739,
   "exchange": "NASDAQ",

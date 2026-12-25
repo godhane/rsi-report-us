@@ -11980,6 +11980,15 @@
    "shape": "Stabilizing"
   },
   {
+   "code": "SLTE",
+   "name": "Slate Medicines, Inc.",
+   "date": "2026-12-24",
+   "close": 7.52,
+   "rsi": 6.3,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
+  },
+  {
    "code": "SRCE",
    "name": "1st Source Corporation",
    "date": "2026-12-24",
