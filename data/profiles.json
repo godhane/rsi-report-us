@@ -631,6 +631,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "DJCO": {
+  "employees": 424,
+  "exchange": "NASDAQ",
+  "industry": "Publishing: Newspapers",
+  "sector": "Consumer Services",
+  "source": "fallback",
+  "summary": "Industry: Publishing: Newspapers (Sector: Consumer Services)"
+ },
  "DJT": {
   "employees": 31,
   "exchange": "NASDAQ",
@@ -1367,6 +1375,14 @@
   "source": "wikipedia",
   "summary": "Nicolet Bankshares, Inc. is a U.S. regional bank holding company based in Green Bay, Wisconsin."
  },
+ "NIVF": {
+  "employees": 87,
+  "exchange": "NASDAQ",
+  "industry": "Medical/Nursing Services",
+  "sector": "Health Services",
+  "source": "fallback",
+  "summary": "Industry: Medical/Nursing Services (Sector: Health Services)"
+ },
  "NKSH": {
   "employees": 254,
   "exchange": "NASDAQ",
@@ -1392,6 +1408,14 @@
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "NREF": {
+  "employees": 0,
+  "exchange": "NYSE",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
+ },
+ "NREF/PA": {
   "employees": 0,
   "exchange": "NYSE",
   "industry": "Real Estate Investment Trusts",
