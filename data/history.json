@@ -12446,6 +12446,384 @@
    "rsi": 18.0,
    "risk": "Financial caution",
    "shape": "Sharp drop"
+  },
+  {
+   "code": "ABCB",
+   "name": "Ameris Bancorp",
+   "date": "2026-12-29",
+   "close": 69.21,
+   "rsi": 23.3,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "ABUS",
+   "name": "Arbutus Biopharma Corporation",
+   "date": "2026-12-29",
+   "close": 3.145,
+   "rsi": 19.7,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "ADAMH",
+   "name": "Adamas Trust, Inc. - 9.875% Senior Notes Due 2030",
+   "date": "2026-12-29",
+   "close": 22.7,
+   "rsi": 24.8,
+   "risk": "Weak earnings",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BANF",
+   "name": "BancFirst Corporation",
+   "date": "2026-12-29",
+   "close": 98.66,
+   "rsi": 22.5,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "BFC",
+   "name": "Bank First Corporation",
+   "date": "2026-12-29",
+   "close": 116.44,
+   "rsi": 19.8,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "BIII",
+   "name": "Black Spade Acquisition III Co",
+   "date": "2026-12-29",
+   "close": 6,
+   "rsi": 5.2,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "CASS",
+   "name": "Cass Information Systems, Inc",
+   "date": "2026-12-29",
+   "close": 45,
+   "rsi": 22.6,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "CCNE",
+   "name": "CNB Financial Corporation",
+   "date": "2026-12-29",
+   "close": 28.78,
+   "rsi": 19.9,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "CHCO",
+   "name": "City Holding Company",
+   "date": "2026-12-29",
+   "close": 123.5,
+   "rsi": 20.6,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "CHSCL",
+   "name": "CHS Inc",
+   "date": "2026-12-29",
+   "close": 21.88,
+   "rsi": 24.9,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "DJT",
+   "name": "Trump Media & Technology Group Corp.",
+   "date": "2026-12-29",
+   "close": 1.83,
+   "rsi": 21.7,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "DLB",
+   "name": "Dolby Laboratories",
+   "date": "2026-12-29",
+   "close": 49.18,
+   "rsi": 21.6,
+   "risk": "No major red flags",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "EIGQ",
+   "name": "EigenQ Holdings, Inc.",
+   "date": "2026-12-29",
+   "close": 6.25,
+   "rsi": 13.7,
+   "risk": "Financial caution",
+   "shape": null
+  },
+  {
+   "code": "FCBC",
+   "name": "First Community Bankshares, Inc.",
+   "date": "2026-12-29",
+   "close": 36.865,
+   "rsi": 15.6,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "FFIN",
+   "name": "First Financial Bankshares, Inc.",
+   "date": "2026-12-29",
+   "close": 25.11,
+   "rsi": 21.1,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "FMBH",
+   "name": "First Mid Bancshares, Inc.",
+   "date": "2026-12-29",
+   "close": 42.42,
+   "rsi": 24.2,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "FMNB",
+   "name": "Farmers National Banc Corp.",
+   "date": "2026-12-29",
+   "close": 12.65,
+   "rsi": 17.9,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "GABC",
+   "name": "German American Bancorp, Inc.",
+   "date": "2026-12-29",
+   "close": 41.58,
+   "rsi": 22.0,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "GSBC",
+   "name": "Great Southern Bancorp, Inc.",
+   "date": "2026-12-29",
+   "close": 67.87,
+   "rsi": 23.7,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "HOV",
+   "name": "Hovnanian Enterprises, Inc.",
+   "date": "2026-12-29",
+   "close": 49.86,
+   "rsi": 23.1,
+   "risk": "No major red flags",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "HTB",
+   "name": "HomeTrust Bancshares, Inc.",
+   "date": "2026-12-29",
+   "close": 39.4,
+   "rsi": 22.1,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "HWC",
+   "name": "Hancock Whitney Corporation",
+   "date": "2026-12-29",
+   "close": 50.89,
+   "rsi": 21.9,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "JOUT",
+   "name": "Johnson Outdoors Inc.",
+   "date": "2026-12-29",
+   "close": 26.03,
+   "rsi": 24.5,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "LEN.B",
+   "name": "Lennar Corporation",
+   "date": "2026-12-29",
+   "close": 60.55,
+   "rsi": 23.8,
+   "risk": "No major red flags",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "LZB",
+   "name": "La-Z-Boy Incorporated",
+   "date": "2026-12-29",
+   "close": 22.12,
+   "rsi": 22.1,
+   "risk": "No major red flags",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "NREF/PA",
+   "name": "NexPoint Real Estate Finance, Inc. 8.50% Series A Cumulative Redeemable Preferred Stock",
+   "date": "2026-12-29",
+   "close": 15.55,
+   "rsi": 23.1,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "NTH",
+   "name": "Nth Cycle Holdings, Inc.",
+   "date": "2026-12-29",
+   "close": 3,
+   "rsi": 16.5,
+   "risk": "Financial caution",
+   "shape": null
+  },
+  {
+   "code": "OVBC",
+   "name": "Ohio Valley Banc Corp.",
+   "date": "2026-12-29",
+   "close": 37.9,
+   "rsi": 23.1,
+   "risk": "Financial caution",
+   "shape": "Downtrend"
+  },
+  {
+   "code": "PFIS",
+   "name": "Peoples Financial Services Corp.",
+   "date": "2026-12-29",
+   "close": 59.13,
+   "rsi": 23.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "PGC",
+   "name": "Peapack-Gladstone Financial Corporation",
+   "date": "2026-12-29",
+   "close": 36.97,
+   "rsi": 20.3,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "PLBC",
+   "name": "Plumas Bancorp",
+   "date": "2026-12-29",
+   "close": 51.76,
+   "rsi": 24.4,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "RBCAA",
+   "name": "Republic Bancorp, Inc.",
+   "date": "2026-12-29",
+   "close": 75.14,
+   "rsi": 22.6,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "RH",
+   "name": "RH",
+   "date": "2026-12-29",
+   "close": 54.27,
+   "rsi": 20.1,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "SFNC",
+   "name": "Simmons First National Corporation",
+   "date": "2026-12-29",
+   "close": 17.76,
+   "rsi": 21.6,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "SLTE",
+   "name": "Slate Medicines, Inc.",
+   "date": "2026-12-29",
+   "close": 7.85,
+   "rsi": 6.3,
+   "risk": "Weak earnings",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "SRCE",
+   "name": "1st Source Corporation",
+   "date": "2026-12-29",
+   "close": 75.84,
+   "rsi": 22.8,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "STBA",
+   "name": "S&T Bancorp, Inc.",
+   "date": "2026-12-29",
+   "close": 43.86,
+   "rsi": 24.2,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "TMP",
+   "name": "Tompkins Financial Corporation",
+   "date": "2026-12-29",
+   "close": 84.93,
+   "rsi": 22.7,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "TOP",
+   "name": "TOP Financial Group Limited",
+   "date": "2026-12-29",
+   "close": 7.06,
+   "rsi": 17.7,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "TRST",
+   "name": "TrustCo Bank Corp NY",
+   "date": "2026-12-29",
+   "close": 48.14,
+   "rsi": 23.3,
+   "risk": "Financial caution",
+   "shape": "Stabilizing"
+  },
+  {
+   "code": "ZGN",
+   "name": "Ermenegildo Zegna N.V.",
+   "date": "2026-12-29",
+   "close": 9.58,
+   "rsi": 21.0,
+   "risk": "No major red flags",
+   "shape": "Sharp drop"
+  },
+  {
+   "code": "ZOAR",
+   "name": "Zoar Limited",
+   "date": "2026-12-29",
+   "close": 2.2,
+   "rsi": 19.2,
+   "risk": "Financial caution",
+   "shape": "Sharp drop"
   }
  ]
 }

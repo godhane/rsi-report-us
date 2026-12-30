@@ -23,6 +23,14 @@
   "source": "fallback",
   "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
  },
+ "ABUS": {
+  "employees": 19,
+  "exchange": "NASDAQ",
+  "industry": "Pharmaceuticals: Major",
+  "sector": "Health Technology",
+  "source": "wikipedia",
+  "summary": "Arbutus Biopharma Corporation is a publicly traded Canadian biopharmaceutical company with expertise in liposomal drug delivery and RNA interference, and is…"
+ },
  "ACNB": {
   "employees": 537,
   "exchange": "NASDAQ",
@@ -30,6 +38,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "ADAMH": {
+  "employees": 221,
+  "exchange": "NASDAQ",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Real Estate Investment Trusts (Sector: Finance)"
  },
  "ADAML": {
   "employees": 221,
@@ -495,6 +511,14 @@
   "source": "wikipedia",
   "summary": "Chemung Canal Trust Company is a full-service community bank headquartered in Elmira, New York."
  },
+ "CHSCL": {
+  "employees": 10422,
+  "exchange": "NASDAQ",
+  "industry": "Wholesale Distributors",
+  "sector": "Distribution Services",
+  "source": "wikipedia",
+  "summary": "CHS Inc. is a Fortune 500 secondary cooperative owned by United States agricultural cooperatives, farmers, ranchers, and thousands of preferred stock holders."
+ },
  "CIM/PA": {
   "employees": 423,
   "exchange": "NYSE",
@@ -686,6 +710,14 @@
   "sector": "Energy Minerals",
   "source": "wikipedia",
   "summary": "VAALCO Energy is a company engaged in hydrocarbon exploration."
+ },
+ "EIGQ": {
+  "employees": 3,
+  "exchange": "NASDAQ",
+  "industry": "Miscellaneous",
+  "sector": "Miscellaneous",
+  "source": "fallback",
+  "summary": "Industry: Miscellaneous (Sector: Miscellaneous)"
  },
  "ELRY": {
   "employees": 2,
