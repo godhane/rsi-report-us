@@ -839,6 +839,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "FIVE": {
+  "employees": 24600,
+  "exchange": "NASDAQ",
+  "industry": "Discount Stores",
+  "sector": "Retail Trade",
+  "source": "wikipedia",
+  "summary": "Five Below, Inc. is an American chain of specialty discount gift shops that prices most of its products at up to $5, plus a smaller assortment of products…"
+ },
  "FLNG": {
   "employees": 9,
   "exchange": "NYSE",
@@ -958,6 +966,14 @@
   "sector": "Health Services",
   "source": "wikipedia",
   "summary": "GoodRx Holdings, Inc. is an American healthcare company that operates a telemedicine platform and free-to-use website and mobile app that track prescription…"
+ },
+ "GEF": {
+  "employees": 12000,
+  "exchange": "NYSE",
+  "industry": "Containers/Packaging",
+  "sector": "Process Industries",
+  "source": "wikipedia",
+  "summary": "Greif, Inc. is a global leader in industrial packaging products and services based in Delaware, Ohio."
  },
  "GL": {
   "employees": 3695,
@@ -1102,6 +1118,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
+ "IBRX": {
+  "employees": 691,
+  "exchange": "NASDAQ",
+  "industry": "Pharmaceuticals: Major",
+  "sector": "Health Technology",
+  "source": "fallback",
+  "summary": "Industry: Pharmaceuticals: Major (Sector: Health Technology)"
  },
  "IEP": {
   "employees": 13547,
@@ -1271,6 +1295,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "MBINM": {
+  "employees": 735,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Merchants National Corporation (MNC) was an Indianapolis-based statewide bank holding company that was one of the largest Indiana-based financial institutions…"
+ },
  "MBWM": {
   "employees": 744,
   "exchange": "NASDAQ",
@@ -1375,6 +1407,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "NACB": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Major Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Major Banks (Sector: Finance)"
+ },
  "NBHC": {
   "employees": 1302,
   "exchange": "NYSE",
@@ -1458,8 +1498,8 @@
  "NTH": {
   "employees": null,
   "exchange": "NYSE",
-  "industry": "Financial Conglomerates",
-  "sector": "Finance",
+  "industry": null,
+  "sector": null,
   "source": "fallback",
   "summary": "Industry: Financial Conglomerates (Sector: Finance)"
  },
@@ -1542,6 +1582,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "OZKAP": {
+  "employees": 3280,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Bank OZK is a regional bank headquartered in Little Rock, Arkansas."
  },
  "PB": {
   "employees": 3941,
@@ -1814,6 +1862,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "SLBT": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Pharmaceuticals: Major",
+  "sector": "Health Technology",
+  "source": "fallback",
+  "summary": "Industry: Pharmaceuticals: Major (Sector: Health Technology)"
  },
  "SLTE": {
   "employees": 55,
