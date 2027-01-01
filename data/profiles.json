@@ -783,6 +783,14 @@
   "source": "wikipedia",
   "summary": "Franklin Covey Co., trading as FranklinCovey and based in Salt Lake City, Utah, is a coaching company that provides training and assessment services in the…"
  },
+ "FCAP": {
+  "employees": 176,
+  "exchange": "NASDAQ",
+  "industry": "Savings Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "First Capital Connect (FCC) was a British train operating company, owned by FirstGroup, that operated the Thameslink and Great Northern sectors from April 2006…"
+ },
  "FCBC": {
   "employees": 650,
   "exchange": "NASDAQ",
@@ -886,6 +894,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
+ "FRAF": {
+  "employees": null,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
  },
  "FRME": {
   "employees": 2086,
@@ -1118,6 +1134,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Savings Banks (Sector: Finance)"
+ },
+ "IBCP": {
+  "employees": 826,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "wikipedia",
+  "summary": "Independent Bank is a bank headquartered in Grand Rapids, Michigan."
  },
  "IBRX": {
   "employees": 691,
@@ -1399,6 +1423,14 @@
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
  },
+ "MSBI": {
+  "employees": 861,
+  "exchange": "NASDAQ",
+  "industry": "Regional Banks",
+  "sector": "Finance",
+  "source": "fallback",
+  "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
  "MVBF": {
   "employees": 403,
   "exchange": "NASDAQ",
@@ -1498,8 +1530,8 @@
  "NTH": {
   "employees": null,
   "exchange": "NYSE",
-  "industry": null,
-  "sector": null,
+  "industry": "Financial Conglomerates",
+  "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Financial Conglomerates (Sector: Finance)"
  },
@@ -2158,6 +2190,14 @@
   "sector": "Finance",
   "source": "fallback",
   "summary": "Industry: Regional Banks (Sector: Finance)"
+ },
+ "WEYS": {
+  "employees": 569,
+  "exchange": "NASDAQ",
+  "industry": "Apparel/Footwear",
+  "sector": "Consumer Non-Durables",
+  "source": "wikipedia",
+  "summary": "Weyco Group is an American footwear company that designs, markets and distributes brand names including Florsheim, Nunn Bush, Stacy Adams, BOGS, Rafters and Umi."
  },
  "WHG": {
   "employees": 148,
